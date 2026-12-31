@@ -1,5 +1,9 @@
 # Third-party components
 
+## Current RC2 scope
+
+The application no longer bundles Conscrypt or its BoringSSL JNI library; it uses Android's platform TLS provider. Conscrypt/BoringSSL rows and detailed evidence below are retained historical attribution records for earlier builds, not current shipped dependency claims. Frida's independent component inventory is unaffected. Published RC1 attachments remain immutable.
+
 Apache-2.0 covers original Wear OS Link Bridge code only. Upstream code and binaries retain their own terms. This is a sourced attribution inventory, **not legal clearance or a complete binary notice bundle**. See [DEPENDENCIES.md](DEPENDENCIES.md) for the resolved runtime graph, artifact observations, advisory results and outstanding distribution gates (reviewed 2026-12-30).
 
 ## Gradle runtime dependencies — universal APK

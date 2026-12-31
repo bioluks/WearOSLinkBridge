@@ -149,7 +149,12 @@ public final class AdbTransport implements Closeable {
                         offset += count;
                     }
                 }
-                shellFrame(duplex.out, 4, frame, 0); // CLOSE_STDIN, not ADB CLSE
+                try { shellFrame(duplex.out, 4, frame, 0); } // CLOSE_STDIN, not ADB CLSE
+                catch (IOException failure) {
+                    // A command can exit before this control frame is sent. The reader
+                    // must still validate its exit frame/status; stdin data errors above propagate.
+                    if (!duplex.stream.isClosed()) throw failure;
+                }
                 return null;
             });
             ByteArrayOutputStream result = new ByteArrayOutputStream(Math.min(maxOutputBytes, 8192));
@@ -248,10 +253,10 @@ public final class AdbTransport implements Closeable {
         private final AdbStream stream;
         private final int maxWriteBytes;
         private final AtomicBoolean done = new AtomicBoolean();
-        private Duplex(AdbStream stream, int maxWriteBytes) {
+        private Duplex(AdbStream stream, int maxWriteBytes) throws IOException {
             this.stream = stream;
             this.maxWriteBytes = maxWriteBytes;
-            in = stream.openInputStream();
+            in = new AdbStreamInput(stream);
             OutputStream raw = stream.openOutputStream();
             out = new OutputStream() {
                 @Override public void write(int value) throws IOException { raw.write(value); }

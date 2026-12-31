@@ -1,7 +1,7 @@
 Wear OS WhatsApp Bridge
 Original bridge code: Apache License 2.0. Third-party components retain their own licenses.
 
-Both application variants use libadb-android and its GNU LGPL-3.0 SPAKE2 library,
+The universal application uses libadb-android and its GNU LGPL-3.0 SPAKE2 library,
 including native code with GNU LGPL-2.1-or-later and ISC/MIT notices. The library
 and its use are covered by the applicable GNU licenses. Users may modify those
 library portions and reverse engineer for debugging such modifications.
@@ -12,13 +12,11 @@ directory. GNU GPL and LGPL texts are included there. See REBUILDING.md for the
 exact library source, application recombination, and user signing/install route.
 The companion source bundle must accompany public APK distributions.
 
-This product includes software developed by the OpenSSL Project for use in the
-OpenSSL Toolkit (http://www.openssl.org/).
-This product includes cryptographic software written by Eric Young
-(eay@cryptsoft.com).
-See the complete Conscrypt/BoringSSL texts for additional acknowledgments/terms.
+Bundled Conscrypt was removed for RC2. Android supplies the platform TLS provider.
+Retained Conscrypt/BoringSSL notice records describe historical dependency review,
+not components shipped in the current APK. Frida's separate native inventory remains applicable.
 
-Full APKs additionally include Frida injectors; both variants currently include
+The universal APK additionally includes Frida injectors and
 its Java bridge. See THIRD_PARTY_NOTICES.md and the provenance manifests for
 component-specific notices. JAVA-BRIDGE.md records a byte-identical Java rebuild;
 FRIDA-SOURCE.md documents preserved native sources and regeneration, with the

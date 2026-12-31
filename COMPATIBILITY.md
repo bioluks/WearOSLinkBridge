@@ -1,5 +1,9 @@
 # Compatibility and verification
 
+## RC2 candidate: platform TLS
+
+Bundled Conscrypt removed. On the controlled Android 16 source / Android 14 target setup, provider-free diagnostic authentication, target hooks, request/response delivery, verification-code display and Stop cleanup passed. Platform TLS 1.3 loopback handshakes passed on both devices; source authenticated ADB shell round trip passed. These probes do not establish full ADB STLS coverage or API30 device coverage. Diagnostic linking was intentionally not completed to avoid repeated account registration attempts; RC2 messaging and full pairing are not claimed. Root-mode verification for this candidate remains pending.
+
 ## Proven topology
 
 - Source: OnePlus 9 Pro with system-wide microG Wear OS support, root, Vector, and secondary-account WhatsApp; watch paired to this phone.

@@ -1,5 +1,11 @@
 # Dependency review
 
+## RC2 platform TLS decision — 2027-01-01
+
+Removed the optional bundled Conscrypt dependency. Android API 30+ supplies libadb's platform TLS 1.3 fallback. This supersedes the 2.10.0 runtime graph below; retained Conscrypt/BoringSSL records are historical review evidence, not a current packaged-library claim. Frida's independent native components retain their own inventory.
+
+Controlled observations: RC2 with 2.10.0 failed to show linking codes; RC1 and RC2 with only Conscrypt reverted showed codes. A provider-free diagnostic also showed codes with one request/response, after authenticated ADB and platform TLS handshake checks. The exact failure mechanism is unproven. The operator intentionally did not complete these diagnostic links; do not claim full RC2 linking or messaging verified. Both diagnostic sessions stopped cleanly.
+
 ## RC2 dependency maintenance — 2026-12-31
 
 Published RC1 remains immutable. Development is now 1.0.0-rc2 (versionCode 2).
