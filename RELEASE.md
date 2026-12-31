@@ -2,6 +2,8 @@
 
 ## Version policy
 
+Published RC1 is frozen. Current development version is **1.0.0-rc2**, Android versionCode **2**, with dependency maintenance documented in DEPENDENCIES.md. RC2 has not been signed or released.
+
 The first production release candidate is **1.0.0-rc1**, Android `versionCode` **1**. One universal APK uses package `com.askingmeric.wearoslinkbridge` and includes both root-helper and Vector target methods; there are no packaging flavors or version suffixes. A release candidate is intended for production evaluation, not a claim that every supported Android/app combination has been tested.
 
 Use `1.0.0-rc2` for a subsequent candidate and `1.0.0` for the final release. Increment `versionCode` for EVERY distributed update, including promotion from RC to final. Never reuse a code or change the signing key for an update to the same package. Future tags should match the source version, e.g. `v1.0.0-rc1`; no tag or publication has been created by preparing these files.

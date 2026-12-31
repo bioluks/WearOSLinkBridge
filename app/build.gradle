@@ -2,7 +2,7 @@ plugins { id 'com.android.application' }
 android {
     namespace 'com.askingmeric.wearoslinkbridge'
     compileSdk 35
-    defaultConfig { applicationId 'com.askingmeric.wearoslinkbridge'; minSdk 30; targetSdk 35; versionCode 1; versionName '1.0.0-rc1' }
+    defaultConfig { applicationId 'com.askingmeric.wearoslinkbridge'; minSdk 30; targetSdk 35; versionCode 2; versionName '1.0.0-rc2' }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
     buildTypes { release { minifyEnabled false } }
     testOptions { unitTests.returnDefaultValues = true }
@@ -78,8 +78,7 @@ dependencies {
         implementation files(providers.gradleProperty('spake2Aar').get())
     }
     implementation 'org.bouncycastle:bcpkix-jdk15to18:1.87'
-    implementation 'org.conscrypt:conscrypt-android:2.5.3'
-    implementation 'org.tukaani:xz:1.10'
+    implementation 'org.conscrypt:conscrypt-android:2.10.0'
     testImplementation 'junit:junit:4.13.2'
     testImplementation 'org.json:json:20261213'
 }

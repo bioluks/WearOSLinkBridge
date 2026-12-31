@@ -1,4 +1,16 @@
-# Dependency review for 1.0.0-rc1
+# Dependency review
+
+## RC2 dependency maintenance — 2026-12-31
+
+Published RC1 remains immutable. Development is now 1.0.0-rc2 (versionCode 2).
+
+- JSON-java 20261213 is test-only; PR #6 merged after green CI.
+- Annotation-jvm 1.11.0 is used only by the optional replacement-library compiler; PR #8 merged after scoped Java compilation. All four native ABIs rebuilt and the replacement AAR assembled successfully. Fixed the rebuild script to package the actual app/build/spake2-rebuilt/classes directory instead of an empty root classes directory. Runtime annotations remain 1.9.1 through libadb.
+- Removed unused org.tukaani:xz rather than upgrading it in PR #5. No Java callers exist; the resolved universal runtime graph contains no XZ dependency. Root deployment still uses target-side XZ/Magisk BusyBox; Frida's separate native XZ components and notices are retained. Historical Java-XZ notice evidence below does not imply the library is still shipped.
+- Updated Conscrypt to 2.10.0, with pinned BoringSSL source and refreshed notices recorded in scripts/runtime-notices.json. Upstream release notes identify a TLS session-resumption isolation fix; exploitability in this app has not been established. Tests, debug/release assembly and lint passed. An isolated Android 16 process loaded the new ARM64 native provider, initialized TLS 1.3 and completed authorized classic ADB plus a shell round trip through the actual AdbTransport. Existing app identity was used in-process, never exported. The signed installed app was not replaced and no account/pairing state changed. This does not establish a TLS handshake or full signed-RC2 relink; the classic ADB path need not use TLS. Libadb printed Stream closed during transport teardown after both success markers.
+- AGP 9.5.3 requires Gradle 9.6.0 and fails against wrapper 8.13. PR #7 is deferred to issue #10; Dependabot ignores AGP major-only proposals until the coordinated migration.
+
+Runtime report now resolves libadb 3.1.1, SPAKE2 2.2.1, BC 1.87, Conscrypt 2.10.0 and unchanged annotation/Kotlin transitives. No RC2 binary release or signed-device compatibility claim is made. Earlier sections document RC1's reviewed artifacts.
 
 Reviewed 2026-12-30. This is a scoped license/provenance and known-advisory review, not a legal opinion, exhaustive SBOM, cryptographic audit or certification of security/stability. No downloaded artifact contents were executed. No APK was built or signed for this review, and no device was accessed. Attribution and license sources are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 

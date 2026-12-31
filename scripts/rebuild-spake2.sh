@@ -15,7 +15,7 @@ cmake="$sdk/cmake/3.22.1/bin/cmake"
 out="$PWD/build/spake2-rebuilt"
 mkdir -p "$out/classes" "$out/aar"
 ./build.sh -Pspake2Source="$source_root" compileSpake2Replacement
-"$JAVA_HOME/bin/jar" cf "$out/aar/classes.jar" -C "$out/classes" .
+"$JAVA_HOME/bin/jar" cf "$out/aar/classes.jar" -C "$PWD/app/build/spake2-rebuilt/classes" .
 for abi in arm64-v8a armeabi-v7a x86 x86_64; do
   "$cmake" -S "$source_root/android/src/main/cpp" -B "$out/native-$abi" \
     -DCMAKE_TOOLCHAIN_FILE="$ndk/build/cmake/android.toolchain.cmake" \

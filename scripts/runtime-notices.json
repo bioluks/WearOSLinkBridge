@@ -358,37 +358,91 @@
   },
   {
     "component": "boringssl",
-    "version": "49f0329110a1d93a5febc2bceceedc655d995420",
-    "source_url": "https://raw.githubusercontent.com/google/boringssl/49f0329110a1d93a5febc2bceceedc655d995420/LICENSE",
-    "sha256": "60bd7c54856bf9387221bde5ab55d516d7cea15870d0fed69406bcd1c8ec7c9d",
+    "version": "3dc4b63808921e914a3fb1fa61869abc3938781b",
+    "source_url": "https://raw.githubusercontent.com/google/boringssl/3dc4b63808921e914a3fb1fa61869abc3938781b/LICENSE",
+    "sha256": "827c8d8fc207c2392794eef9e00fe246f9f61fdcc132556c275be3dd8c3cd97f",
     "destination": "licenses/runtime/boringssl/LICENSE",
     "extraction": "verbatim upstream file",
     "scope": "Gradle runtime license/attribution evidence; not legal clearance",
-    "compatibility_assessment": "Historical OpenSSL/Original SSLeay remains incompatible with ordinary GPL; GPLv3 section 7 does not generally permit advertising clauses. Reviewed SPAKE2 source/build does not link Conscrypt/BoringSSL: Apache-alternative libadb uses both as separate application-side libraries. LGPLv3 section 4 permits this Combined Work subject to its conditions and each component's own terms. No incompatible linkage identified; not a mere-aggregate or legal-clearance claim. See licenses/runtime/COMPATIBILITY.md."
+    "compatibility_assessment": "The exact revision identified by the Conscrypt 2.10.0 AAR supplies Apache-2.0 for BoringSSL and the fiat component; its LICENSE separately reproduces a Go test-suite support-code license explicitly excluded from compiled libcrypto/libssl. Do not apply the superseded 2.5.3 BoringSSL OpenSSL/SSLeay terms to this revision, or apply this revision's terms retroactively to published RC1 artifacts. Other runtime licenses and LGPL obligations remain. See licenses/runtime/COMPATIBILITY.md.",
+    "source_provenance": {
+      "archive_url": "https://codeload.github.com/google/boringssl/tar.gz/3dc4b63808921e914a3fb1fa61869abc3938781b",
+      "archive_sha256": "ffbe1ec87c755dba418d64e8454f59f312655a6cd853c25e6a14aff512daa60f",
+      "cmake_sha256": "d172cee4265691741ebb41f1cb20d0dc0cb898485dbc6b37713036ffd491fcb6",
+      "scope": "Pinned source/build evidence only; not a reproduced binary or exhaustive linker map. Conscrypt links ssl and crypto, not the googletest/benchmark targets. Retain all source notices when redistributing the complete source archive."
+    }
   },
   {
     "component": "boringssl",
-    "version": "49f0329110a1d93a5febc2bceceedc655d995420",
-    "source_url": "https://raw.githubusercontent.com/google/boringssl/49f0329110a1d93a5febc2bceceedc655d995420/third_party/fiat/LICENSE",
-    "sha256": "0c125a4dab5ab869473e6491db22f6c0a7f8a4de58588d03bb2b16c0c8ebd7de",
+    "version": "3dc4b63808921e914a3fb1fa61869abc3938781b",
+    "source_url": "https://raw.githubusercontent.com/google/boringssl/3dc4b63808921e914a3fb1fa61869abc3938781b/third_party/fiat/LICENSE",
+    "sha256": "9eacbcb81be660840c714a560a9d65ba07913db98dd4baf969f78dd499fdd60f",
     "destination": "licenses/runtime/boringssl/third_party/fiat/LICENSE",
     "extraction": "verbatim upstream file",
     "scope": "Gradle runtime license/attribution evidence; not legal clearance",
-    "compatibility_assessment": "This fiat component uses MIT terms, not the historical OpenSSL/Original SSLeay advertising clauses. Other BoringSSL portions retain their own licenses. Application-side Conscrypt versus LGPL SPAKE2 linkage and remaining distribution conditions are assessed in licenses/runtime/COMPATIBILITY.md; no blanket APK incompatibility or legal clearance is asserted."
+    "compatibility_assessment": "The fiat files at this BoringSSL revision use Apache-2.0 and credit Copyright 2015-2020 the fiat-crypto authors; the referenced AUTHORS file is retained separately. This does not change the MIT fiat-derived source in the separately pinned SPAKE2 component."
+  },
+  {
+    "component": "boringssl",
+    "version": "3dc4b63808921e914a3fb1fa61869abc3938781b",
+    "source_url": "https://raw.githubusercontent.com/google/boringssl/3dc4b63808921e914a3fb1fa61869abc3938781b/AUTHORS",
+    "sha256": "6e5283f25977ae2fbbf5fd8a840b7184b2b48915279c10bf01107263d3f26936",
+    "destination": "licenses/runtime/boringssl/AUTHORS",
+    "extraction": "verbatim upstream file",
+    "scope": "Upstream contributor attribution; not an exhaustive copyright inventory"
+  },
+  {
+    "component": "boringssl",
+    "version": "3dc4b63808921e914a3fb1fa61869abc3938781b",
+    "source_url": "https://raw.githubusercontent.com/google/boringssl/3dc4b63808921e914a3fb1fa61869abc3938781b/third_party/fiat/AUTHORS",
+    "sha256": "ad74c036a6afaedc418fed65f171c877c2f74a4c70938a03930aa11c98a20508",
+    "destination": "licenses/runtime/boringssl/third_party/fiat/AUTHORS",
+    "extraction": "verbatim upstream file",
+    "scope": "Copyright attribution referenced by the fiat LICENSE"
   },
   {
     "component": "conscrypt",
-    "version": "2.5.3",
-    "source_url": "https://raw.githubusercontent.com/google/conscrypt/2.5.3/LICENSE",
-    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "version": "2.10.0",
+    "source_url": "https://raw.githubusercontent.com/google/conscrypt/1f4f0db6f26c176a83e0671865e800f063abd282/LICENSE",
+    "sha256": "eebc1e08d5edeea3b0866243385c0ec20bda335a1e4adaed3874525ede3d6e0c",
     "destination": "licenses/runtime/conscrypt/LICENSE",
     "extraction": "verbatim upstream file",
-    "scope": "Gradle runtime license/attribution evidence; not legal clearance"
+    "scope": "Gradle runtime license/attribution evidence; not legal clearance",
+    "source_provenance": {
+      "tag_url": "https://api.github.com/repos/google/conscrypt/git/ref/tags/2.10.0",
+      "tag_commit": "1f4f0db6f26c176a83e0671865e800f063abd282",
+      "archive_url": "https://codeload.github.com/google/conscrypt/tar.gz/1f4f0db6f26c176a83e0671865e800f063abd282",
+      "archive_sha256": "315d217505dffc6572ad9133682028efb39e82349d27f8d16870a149b6891667",
+      "android_cmake_sha256": "5a4c579e126d6a0ae303f70e6cf1fe1cd0e0040b57172e5640693812a453cc7c",
+      "android_build_gradle_sha256": "3e641b48f226df40622a6bf072b84bc1ae18c2b3a6e72e85195b62864ff6c724",
+      "android_native_crypto_jni_sha256": "927935541adda940aa6ecae68d2f6406a0299b3d7109f60d4cd4608bfb0a905e",
+      "chromium_blocklist_source_url": "https://raw.githubusercontent.com/google/conscrypt/1f4f0db6f26c176a83e0671865e800f063abd282/constants/src/gen/java/cert_verify_proc_blocklist.inc",
+      "chromium_blocklist_sha256": "e8f7f45ee96c940f41ec889f22072ca00c96877edf7ad38a331bf7fa23df9333",
+      "license_scope": "Full upstream LICENSE includes Apache-2.0, Copyright 2015 The Chromium Authors / BSD-3-Clause for the blocklist input used to generate runtime constants, and NIST public-domain/warranty text for test resources. Preserve the entire file; do not label every included source portion Apache-2.0."
+    },
+    "artifact_provenance": {
+      "aar_url": "https://repo.maven.apache.org/maven2/org/conscrypt/conscrypt-android/2.10.0/conscrypt-android-2.10.0.aar",
+      "aar_sha256": "ac0f6c1b6ae6625603b8f68bb1dd5b9120115d97f2428e98679bf97c3e520551",
+      "aar_checksum_url": "https://repo.maven.apache.org/maven2/org/conscrypt/conscrypt-android/2.10.0/conscrypt-android-2.10.0.aar.sha256",
+      "pom_url": "https://repo.maven.apache.org/maven2/org/conscrypt/conscrypt-android/2.10.0/conscrypt-android-2.10.0.pom",
+      "pom_sha256": "4acb2df768854c57f02ea5a8d064fcd965a1d4c4226526f9170d5b09fb72fe11",
+      "classes_jar_sha256": "2878a7dba6fd5e0bb9a8b8197732e3d493c59f3c167927fc3e336ad143e16540",
+      "properties_member": "classes.jar!/org/conscrypt/conscrypt.properties",
+      "properties_sha256": "9e77935416c8b437bb35a6bceefee3b675d3f14fe2f20733acbef1d1b74d9cfc",
+      "boringssl_revision": "3dc4b63808921e914a3fb1fa61869abc3938781b",
+      "native_members_sha256": {
+        "jni/arm64-v8a/libconscrypt_jni.so": "319cf6cbcd7268ac9a1d3b2fcb16cc2b1aa66b525012cee90e835ac9a6dacfa3",
+        "jni/armeabi-v7a/libconscrypt_jni.so": "b814941d5f6e2758636c0462d678045cc716463ef45c23b04bf96ad11b89bf54",
+        "jni/x86/libconscrypt_jni.so": "fc5e9d5c11c58541d58b36bb6d19fe33a96984eed862fe90e59808be06c6d7db",
+        "jni/x86_64/libconscrypt_jni.so": "8c3e761085fedaae28bd27a166ff7b0f2b2cbec7ca6e3d7888a6e7b50fc42bb9"
+      },
+      "scope": "Official Maven Central artifact inspected as archive data without execution; no LICENSE/NOTICE files were listed in the AAR or classes.jar. Upstream notices are supplied separately. These observations do not establish a byte-identical source rebuild or final APK integration."
+    }
   },
   {
     "component": "conscrypt",
-    "version": "2.5.3",
-    "source_url": "https://raw.githubusercontent.com/google/conscrypt/2.5.3/NOTICE",
+    "version": "2.10.0",
+    "source_url": "https://raw.githubusercontent.com/google/conscrypt/1f4f0db6f26c176a83e0671865e800f063abd282/NOTICE",
     "sha256": "378a858f72823759ec0cff19b32e70b7d355dbf8f5810df484dc5e3d60ea8dbd",
     "destination": "licenses/runtime/conscrypt/NOTICE",
     "extraction": "verbatim upstream file",
@@ -396,8 +450,8 @@
   },
   {
     "component": "conscrypt",
-    "version": "2.5.3",
-    "source_url": "https://raw.githubusercontent.com/google/conscrypt/2.5.3/licenses/LICENSE.harmony.txt",
+    "version": "2.10.0",
+    "source_url": "https://raw.githubusercontent.com/google/conscrypt/1f4f0db6f26c176a83e0671865e800f063abd282/licenses/LICENSE.harmony.txt",
     "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
     "destination": "licenses/runtime/conscrypt/licenses/LICENSE.harmony.txt",
     "extraction": "verbatim upstream file",
@@ -405,8 +459,8 @@
   },
   {
     "component": "conscrypt",
-    "version": "2.5.3",
-    "source_url": "https://raw.githubusercontent.com/google/conscrypt/2.5.3/licenses/LICENSE.netty.txt",
+    "version": "2.10.0",
+    "source_url": "https://raw.githubusercontent.com/google/conscrypt/1f4f0db6f26c176a83e0671865e800f063abd282/licenses/LICENSE.netty.txt",
     "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
     "destination": "licenses/runtime/conscrypt/licenses/LICENSE.netty.txt",
     "extraction": "verbatim upstream file",

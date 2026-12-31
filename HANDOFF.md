@@ -1,5 +1,9 @@
 # Development handoff
 
+## Post-RC1 maintenance
+
+Published RC1 assets remain untouched. Current development is RC2/code 2: test JSON and replacement compiler annotation updates, unused Java-XZ removal, Conscrypt 2.10.0 and refreshed native notices. DEPENDENCIES.md records verification and limits. Production source remains root + Vector; no signed RC2 installation/relink performed. Default branch is master. The authoritative public checkout is this standalone repository; do not accidentally publish the surrounding research history.
+
 ## Signed RC verification — 2026-12-31
 
 The universal release-signed 1.0.0-rc1 completed real watch linking with both target methods. Each counted one request and one response; the operator confirmed messaging after Stop. Vector automatic provisioning succeeded. Vector's synchronous WhatsApp result callback produced no new completion_failed event during the real response. Source Stop propagated to target: both reported Stopped without EOF errors. Root testing disabled all target bridge modules and verified broker/injector/listener/current-session cleanup.
