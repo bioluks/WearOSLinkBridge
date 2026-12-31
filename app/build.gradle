@@ -1,0 +1,85 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.askingmeric.wearoslinkbridge'
+    compileSdk 35
+    defaultConfig { applicationId 'com.askingmeric.wearoslinkbridge'; minSdk 30; targetSdk 35; versionCode 1; versionName '1.0.0-rc1' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildTypes { release { minifyEnabled false } }
+    testOptions { unitTests.returnDefaultValues = true }
+    sourceSets.main.assets.srcDir layout.buildDirectory.dir('generated/helperAssets')
+    sourceSets.main.assets.srcDir layout.buildDirectory.dir('generated/licenseAssets')
+    aaptOptions {
+        noCompress 'xz'
+        // AAPT's default ignores underscore-prefixed directories; upstream
+        // attribution paths such as doc/_exts must survive into the APK.
+        ignoreAssetsPattern '!.git:!.svn:!.DS_Store'
+    }
+    packaging { resources.excludes += ['META-INF/versions/**', 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA'] }
+}
+// app_process needs only the broker and Wire classes, never the app's bundled runtime assets.
+def helperClasses = layout.buildDirectory.dir('intermediates/helperClasses')
+def helperDex = layout.buildDirectory.dir('intermediates/helperDex')
+def helperAssets = layout.buildDirectory.dir('generated/helperAssets')
+tasks.register('compileTargetHelper', JavaCompile) {
+    source fileTree('src/main/java') { include '**/RootTarget.java', '**/Wire.java' }
+    classpath = files(android.bootClasspath)
+    destinationDirectory = helperClasses
+    sourceCompatibility = '17'; targetCompatibility = '17'
+}
+tasks.register('dexTargetHelper', Exec) {
+    dependsOn 'compileTargetHelper'
+    inputs.dir helperClasses
+    outputs.file helperDex.map { it.file('classes.dex') }
+    doFirst {
+        def out = helperDex.get().asFile; out.mkdirs()
+        commandLine new File(android.sdkDirectory, 'build-tools/35.0.0/d8').absolutePath,
+            '--min-api', '30', '--lib', android.bootClasspath[0].absolutePath,
+            '--output', out.absolutePath
+        args fileTree(helperClasses).matching { include '**/*.class' }.files.collect { it.absolutePath }
+    }
+}
+tasks.register('packageTargetHelper', Zip) {
+    dependsOn 'dexTargetHelper'
+    from helperDex
+    destinationDirectory = helperAssets
+    archiveFileName = 'root-helper.jar'
+}
+tasks.register('packageLicenseNotices', Sync) {
+    from(rootProject.file('licenses')) { into 'third-party/licenses' }
+    from(rootProject.file('NOTICE')) { into 'third-party' }
+    from(rootProject.file('THIRD_PARTY_NOTICES.md')) { into 'third-party' }
+    from(rootProject.file('REBUILDING.md')) { into 'third-party' }
+    from(rootProject.file('JAVA-BRIDGE.md')) { into 'third-party' }
+    from(rootProject.file('FRIDA-SOURCE.md')) { into 'third-party' }
+    from(rootProject.file('scripts/runtime-notices.json')) { into 'third-party' }
+    from(rootProject.file('scripts/frida-compliance.json')) { into 'third-party' }
+    from(rootProject.file('scripts/java-bridge-build.json')) { into 'third-party' }
+    into layout.buildDirectory.dir('generated/licenseAssets')
+}
+tasks.configureEach { if (name == 'preBuild') dependsOn 'packageTargetHelper', 'packageLicenseNotices' }
+configurations { spake2Compile }
+dependencies { spake2Compile 'androidx.annotation:annotation-jvm:1.9.1' }
+tasks.register('compileSpake2Replacement', JavaCompile) {
+    def sourceRoot = providers.gradleProperty('spake2Source')
+    onlyIf { sourceRoot.isPresent() }
+    source sourceRoot.map { fileTree(it + '/android/src/main/java') { include '**/*.java' } }
+    classpath = configurations.spake2Compile + files(android.bootClasspath)
+    destinationDirectory = layout.buildDirectory.dir('spake2-rebuilt/classes')
+    sourceCompatibility = '1.8'; targetCompatibility = '1.8'
+}
+dependencies {
+    compileOnly 'io.github.libxposed:api:102.0.0'
+    implementation('com.github.MuntashirAkon:libadb-android:3.1.1') {
+        if (providers.gradleProperty('spake2Aar').isPresent()) {
+            exclude group: 'com.github.MuntashirAkon.spake2-java', module: 'spake2-android'
+        }
+    }
+    if (providers.gradleProperty('spake2Aar').isPresent()) {
+        implementation files(providers.gradleProperty('spake2Aar').get())
+    }
+    implementation 'org.bouncycastle:bcpkix-jdk15to18:1.87'
+    implementation 'org.conscrypt:conscrypt-android:2.5.3'
+    implementation 'org.tukaani:xz:1.10'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+}

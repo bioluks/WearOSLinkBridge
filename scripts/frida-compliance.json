@@ -1,0 +1,2324 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-30",
+  "status": "bounded-recursive-source-and-notice-inventory-complete-delivery-conditional",
+  "legal_clearance": false,
+  "scope": [
+    "Frida inject 17.31.0 Android arm64 and x86_64",
+    "frida-tools 14.13.2 java.js, frida-java-bridge 7.0.13"
+  ],
+  "assessment": "Pinned upstream source, build configuration and conservative candidate notices are recorded. This is bounded distribution evidence, not an exact binary SBOM or legal clearance. An exact linker map or byte-identical native rebuild is not itself a requirement in the reviewed licenses. Resolve any actual third-party notice/source/relink obligations using upstream license exceptions and build configuration; do not make optional reproducibility proof a release requirement. Java rebuild and emitted-module evidence are maintained separately in scripts/java-bridge-build.json. See licenses/frida-bundle/DISTRIBUTION.md.",
+  "pins": {
+    "frida": "17.31.0",
+    "core": "b9fcda74ace24d3b68a8841510f2f056cdc9f2bb",
+    "gum": "0041efde7cab741610a72338f98b39bd396901f4",
+    "releng": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "sdk_version": "20261203",
+    "bootstrap_version": "20250801"
+  },
+  "artifacts": [
+    {
+      "name": "frida-inject-17.31.0-android-arm64.xz",
+      "sha256": "f5ecdc62b4574628a6bf9e0a3c567ff4deb2077f6e427043c36753da79d9ca37"
+    },
+    {
+      "name": "frida-inject-17.31.0-android-x86_64.xz",
+      "sha256": "66160c91b642f05370074f9737045bd1c9c03e36cf3ac143e744f1837329181e"
+    },
+    {
+      "name": "frida_tools/bridges/java.js",
+      "sha256": "b3e38898cfb44f0ceab6d6b6e03ac94620bcff3c7dfef73b0953bbc95ac0e4ee"
+    }
+  ],
+  "files": [
+    {
+      "source": "https://codeload.github.com/frida/frida/tar.gz/refs/tags/17.31.0",
+      "sha256": "0559ab13bb6b109f659eb7c4d9141b3c042e4bf8c0b5b64ef53951086f76bb6d",
+      "destination": ".dependencies/compliance/frida/frida-17.31.0.tar.gz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://codeload.github.com/frida/frida-core/tar.gz/b9fcda74ace24d3b68a8841510f2f056cdc9f2bb",
+      "sha256": "9a5533fb9ece899798fd69381a8fd8a65ff5fa43139d12a284f3cd6ec6bd00fa",
+      "destination": ".dependencies/compliance/frida/frida-core-b9fcda7.tar.gz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://codeload.github.com/frida/frida-gum/tar.gz/0041efde7cab741610a72338f98b39bd396901f4",
+      "sha256": "03e4dbb6f130406df8abe6db7e9f6aacceecba52b7fff4c24688c67f7d4e8a5f",
+      "destination": ".dependencies/compliance/frida/frida-gum-0041efd.tar.gz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://codeload.github.com/frida/frida-java-bridge/tar.gz/6ab2a63e4b02ab881f11ea06632cebea4b1b435e",
+      "sha256": "2da4ba68e8bc378220ac0a4e29b0b663f74d85d7e3170b8d4f8b9f00e1df48d4",
+      "destination": ".dependencies/compliance/frida/frida-java-bridge-6ab2a63.tar.gz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://registry.npmjs.org/frida-java-bridge/-/frida-java-bridge-7.0.13.tgz",
+      "sha256": "0ae4e5393b5bf237ba7cfe23666248a7e6884cc9321ac0a77f073bcb30d951c0",
+      "destination": ".dependencies/compliance/frida/frida-java-bridge-7.0.13.tgz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://codeload.github.com/frida/frida-tools/tar.gz/refs/tags/14.13.2",
+      "sha256": "31a8367794df722a168b7c14a63deb01a9c75098d8ae04fe2472e7bac3a96445",
+      "destination": ".dependencies/compliance/frida/frida-tools-14.13.2-git.tar.gz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/source/f/frida-tools/frida_tools-14.13.2.tar.gz",
+      "sha256": "11545870e4439acf0a96e178f7aeb391cd7a88301834de1688f109961952cac8",
+      "destination": ".dependencies/compliance/frida/frida-tools-14.13.2.tar.gz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/rollup-plugin-node-polyfills/-/rollup-plugin-node-polyfills-3.0.1.tgz",
+      "sha256": "13eede6e6a9559a8f7fee1c65e9d5f2e3befe70368c5a8397a5958b0169d367e",
+      "destination": ".dependencies/compliance/frida/rollup-plugin-node-polyfills-3.0.1.tgz",
+      "role": "source archive cache; not packaged notice"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida/17.31.0/COPYING",
+      "sha256": "5ea1544b51a28bc823b03159190d4108f9fb4f4ef912389f5137c6d295e175b2",
+      "destination": "licenses/frida-bundle/Frida-COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-core/b9fcda74ace24d3b68a8841510f2f056cdc9f2bb/COPYING",
+      "sha256": "5ea1544b51a28bc823b03159190d4108f9fb4f4ef912389f5137c6d295e175b2",
+      "destination": "licenses/frida-bundle/Frida-core-COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-gum/0041efde7cab741610a72338f98b39bd396901f4/COPYING",
+      "sha256": "00764fcc23f0f2ac6d2619a1f9192e55176ecaaa525e76a47aaabc5d87fb087f",
+      "destination": "licenses/frida-bundle/Frida-gum-COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/COPYING",
+      "sha256": "5ea1544b51a28bc823b03159190d4108f9fb4f4ef912389f5137c6d295e175b2",
+      "destination": "licenses/frida-bundle/Frida-tools-COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/brotli/dd581fd4fea06096e3949ad6cb16775538d0ef47/LICENSE",
+      "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+      "destination": "licenses/frida-bundle/components/brotli/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/capstone/f919a03a5417e1c7ea3af7035225073437030ef2/LICENSE.TXT",
+      "sha256": "65e9ed46a59976eda8f5bd1ea79a680dea38dd299c760bc9a8d87a764ef5029b",
+      "destination": "licenses/frida-bundle/components/capstone/LICENSE.TXT"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/capstone/f919a03a5417e1c7ea3af7035225073437030ef2/LICENSE_LLVM.TXT",
+      "sha256": "dfdca2d7fdbabfd937f9dc41b7f61647b0e6cb1f9ee767ecb4520f979ebe91da",
+      "destination": "licenses/frida-bundle/components/capstone/LICENSE_LLVM.TXT"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/compiler-rt/1599be663aa01b1d7f59492a29a519cb0a2c329a/LICENSE.TXT",
+      "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d",
+      "destination": "licenses/frida-bundle/components/compiler-rt/LICENSE.TXT"
+    },
+    {
+      "source": "https://codeload.github.com/frida/efni/tar.gz/d0a03c2b32cc4a96b0294991983bf1fda8c49535",
+      "archive_member": "efni-d0a03c2b32cc4a96b0294991983bf1fda8c49535/COPYING",
+      "sha256": "5ea1544b51a28bc823b03159190d4108f9fb4f4ef912389f5137c6d295e175b2",
+      "destination": "licenses/frida-bundle/components/efni/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida/efni/tar.gz/d0a03c2b32cc4a96b0294991983bf1fda8c49535",
+      "archive_member": "efni-d0a03c2b32cc4a96b0294991983bf1fda8c49535/packaging/debian/copyright",
+      "sha256": "a1ea6927547f4fc51b8fd4a24324ad68692062371c01dca4569bf83d28843d75",
+      "destination": "licenses/frida-bundle/components/efni/packaging/debian/copyright"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/elfutils/7436d958b04c34b3ee3baee240a54284ee099630/COPYING",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "destination": "licenses/frida-bundle/components/elfutils/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/elfutils/7436d958b04c34b3ee3baee240a54284ee099630/COPYING-GPLV2",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "destination": "licenses/frida-bundle/components/elfutils/COPYING-GPLV2"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/elfutils/7436d958b04c34b3ee3baee240a54284ee099630/COPYING-LGPLV3",
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+      "destination": "licenses/frida-bundle/components/elfutils/COPYING-LGPLV3"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/glib-networking/c8d811a906659f59eabc9f4dc3ad2ba22772bf0f/COPYING",
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+      "destination": "licenses/frida-bundle/components/glib-networking/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/glib-networking/c8d811a906659f59eabc9f4dc3ad2ba22772bf0f/LICENSE_EXCEPTION",
+      "sha256": "85685a53e87aa7d3a70016856b646ad1b09c8e636295241f9f7c2d55cd7f05ce",
+      "destination": "licenses/frida-bundle/components/glib-networking/LICENSE_EXCEPTION"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/glib/c0b58a65f1137fafaf5847fbdd459f1f3a337056/COPYING",
+      "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+      "provenance_note": "Original raw response contained symlink target text; distributed file is the full license resolved from the pinned SDK archive. See evidence/sdk-notice-files.json.",
+      "destination": "licenses/frida-bundle/components/glib/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/glib/tar.gz/c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+      "archive_member": "glib-c0b58a65f1137fafaf5847fbdd459f1f3a337056/docs/reference/COPYING",
+      "sha256": "b1ec1d0e5947f81e815d8771f7d4d90671a94bb10a42dc687fb566de461a57aa",
+      "destination": "licenses/frida-bundle/components/glib/docs/reference/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/glib/tar.gz/c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+      "archive_member": "glib-c0b58a65f1137fafaf5847fbdd459f1f3a337056/proxy-libintl-static/COPYING.LIB.txt",
+      "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5",
+      "destination": "licenses/frida-bundle/components/glib/proxy-libintl-static/COPYING.LIB.txt"
+    },
+    {
+      "source": "https://codeload.github.com/frida/idun/tar.gz/c4530b4bf2a6f30dfac0df23eb35bd0608641c9a",
+      "archive_member": "idun-c4530b4bf2a6f30dfac0df23eb35bd0608641c9a/COPYING",
+      "sha256": "5ea1544b51a28bc823b03159190d4108f9fb4f4ef912389f5137c6d295e175b2",
+      "destination": "licenses/frida-bundle/components/idun/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida/idun/tar.gz/c4530b4bf2a6f30dfac0df23eb35bd0608641c9a",
+      "archive_member": "idun-c4530b4bf2a6f30dfac0df23eb35bd0608641c9a/packaging/debian/copyright",
+      "sha256": "ddd1778b24cb65607969809f2cbd8acc896133eb02c7cf8277b63ec462dada75",
+      "destination": "licenses/frida-bundle/components/idun/packaging/debian/copyright"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/json-glib/0242c39f1f60f844c9df41e83434251b06609e82/COPYING",
+      "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+      "provenance_note": "Original raw response contained symlink target text; distributed file is the full license resolved from the pinned SDK archive. See evidence/sdk-notice-files.json.",
+      "destination": "licenses/frida-bundle/components/json-glib/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libbpf/9c4e176810717e27b6990a8722b252fc1967667f/LICENSE",
+      "sha256": "270472dd1702129178b8442e21804128d29d4cb7cfa3b8fea3ef4156b1a47c9d",
+      "destination": "licenses/frida-bundle/components/libbpf/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libbpf/9c4e176810717e27b6990a8722b252fc1967667f/LICENSE.BSD-2-Clause",
+      "sha256": "e1638b9a0c68ca90fad3df1d6b4e430804d2fbdc15e58d02cffddfae38953bbf",
+      "destination": "licenses/frida-bundle/components/libbpf/LICENSE.BSD-2-Clause"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libbpf/9c4e176810717e27b6990a8722b252fc1967667f/LICENSE.LGPL-2.1-only",
+      "sha256": "fe482a156acd576ecc147de2b0bee8e97b7adb461afb11efaf4022b9e8e9a229",
+      "destination": "licenses/frida-bundle/components/libbpf/LICENSE.LGPL-2.1-only"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libcxx/9301ff05c054596196491a388498c06a71e2a0cd/LICENSE.md",
+      "sha256": "e16c7187097fc07f3573900bb64b8484231b615a9cb91153d7506d9416cd257c",
+      "destination": "licenses/frida-bundle/components/libcxx/LICENSE.md"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "archive_member": "libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47/COPYING",
+      "sha256": "ec11b68103f6c30e627f937e1c4ea2fc7bac8a812d6966ae9c64d0671bd3cf25",
+      "destination": "licenses/frida-bundle/components/libdwarf/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "archive_member": "libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47/src/bin/dwarfdump/COPYING",
+      "sha256": "c5823f82588f8f97f14a21f4543fcbe11f1956c2a9ee62cda938913cc786da6f",
+      "destination": "licenses/frida-bundle/components/libdwarf/src/bin/dwarfdump/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "archive_member": "libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47/src/bin/dwarfdump/DWARFDUMPCOPYRIGHT",
+      "sha256": "09ceea62f90d786ec0c3feaaa4303fea9ba20e2d70131a7f9f162e771bcdb217",
+      "destination": "licenses/frida-bundle/components/libdwarf/src/bin/dwarfdump/DWARFDUMPCOPYRIGHT"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "archive_member": "libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47/src/bin/dwarfgen/COPYING",
+      "sha256": "23e18e840a99a4711fa51860c1523f7bed3f716d6ace9a9c0b3961bf3dafe5a5",
+      "destination": "licenses/frida-bundle/components/libdwarf/src/bin/dwarfgen/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "archive_member": "libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47/src/lib/libdwarf/COPYING",
+      "sha256": "fab92642daf08150eddef71ae987792e4700c25a8d0f6e629a4c458d855cae3c",
+      "destination": "licenses/frida-bundle/components/libdwarf/src/lib/libdwarf/COPYING"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "archive_member": "libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47/src/lib/libdwarf/LIBDWARFCOPYRIGHT",
+      "sha256": "6b668e7b5bb30628a9f722a4842f45d32fcfb124d9b0260effcb3d7f8b751b0b",
+      "destination": "licenses/frida-bundle/components/libdwarf/src/lib/libdwarf/LIBDWARFCOPYRIGHT"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "archive_member": "libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47/src/lib/libdwarfp/COPYING",
+      "sha256": "fab92642daf08150eddef71ae987792e4700c25a8d0f6e629a4c458d855cae3c",
+      "destination": "licenses/frida-bundle/components/libdwarf/src/lib/libdwarfp/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libffi/5cca756802a5d27988e7f9973e1299f684cfeff7/LICENSE",
+      "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c",
+      "destination": "licenses/frida-bundle/components/libffi/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libffi/5cca756802a5d27988e7f9973e1299f684cfeff7/LICENSE-BUILDTOOLS",
+      "sha256": "e67978cd18816c0cb7d29aaaacde7b7447402c2fb321a051698890a8eaedda94",
+      "destination": "licenses/frida-bundle/components/libffi/LICENSE-BUILDTOOLS"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libgee/a717dd0e2405cfdfb1983a3fdab7165135e2eddf/COPYING",
+      "sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+      "destination": "licenses/frida-bundle/components/libgee/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libiconv/2d7dbd28979f0f1ec200d0f23c0c0e403015b160/COPYING",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "destination": "licenses/frida-bundle/components/libiconv/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libiconv/2d7dbd28979f0f1ec200d0f23c0c0e403015b160/COPYING.LIB",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+      "destination": "licenses/frida-bundle/components/libiconv/COPYING.LIB"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libnice/91e2d02edb2999786d7ac854f99bdfd7832df64f/COPYING",
+      "sha256": "e5504e5ffe894870ea1a652df957a120ead9c3f9a5e9d314ca41ba06f2d72024",
+      "destination": "licenses/frida-bundle/components/libnice/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libnice/91e2d02edb2999786d7ac854f99bdfd7832df64f/COPYING.LGPL",
+      "sha256": "a9bdde5616ecdd1e980b44f360600ee8783b1f99b8cc83a2beb163a0a390e861",
+      "destination": "licenses/frida-bundle/components/libnice/COPYING.LGPL"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libnice/91e2d02edb2999786d7ac854f99bdfd7832df64f/COPYING.MPL",
+      "sha256": "3b3c75ae6c663c4f93987647eb5463d33dc1602a1aded3ac479773f2c3928e3a",
+      "destination": "licenses/frida-bundle/components/libnice/COPYING.MPL"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libpsl/5d3e465d00655a23bed31a716c5db318b3a58521/COPYING",
+      "sha256": "e7c9f0d8498d28a360a7e8293ea70fd7bd952955b636938322c13d60a03b5a45",
+      "provenance_note": "Original raw response contained symlink target text; distributed file is the full license resolved from the pinned SDK archive. See evidence/sdk-notice-files.json.",
+      "destination": "licenses/frida-bundle/components/libpsl/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libpsl/5d3e465d00655a23bed31a716c5db318b3a58521/LICENSE",
+      "sha256": "e7c9f0d8498d28a360a7e8293ea70fd7bd952955b636938322c13d60a03b5a45",
+      "destination": "licenses/frida-bundle/components/libpsl/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libsoup/2537f36926436ef7ac7e2430c25755216ed54ca5/COPYING",
+      "sha256": "b7993225104d90ddd8024fd838faf300bea5e83d91203eab98e29512acebd69c",
+      "destination": "licenses/frida-bundle/components/libsoup/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libunwind/61860c614cded2a09ff48c8dee569c4179e33697/COPYING",
+      "sha256": "6a0dbbdaec2b3136b7bf045586f4212bdf74e7af688bf9dfe9154607cf5ec156",
+      "destination": "licenses/frida-bundle/components/libunwind/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libunwind/61860c614cded2a09ff48c8dee569c4179e33697/LICENSE",
+      "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d",
+      "destination": "licenses/frida-bundle/components/libunwind/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libusb/fb3ed78f899d84638179547ca7517b31ef8cbee5/COPYING",
+      "sha256": "36b6d3fa47916943fd5fec313c584784946047ec1337a78b440e5992cb595f89",
+      "destination": "licenses/frida-bundle/components/libusb/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libusb/fb3ed78f899d84638179547ca7517b31ef8cbee5/LICENSE.build",
+      "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+      "destination": "licenses/frida-bundle/components/libusb/LICENSE.build"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/libxml2/cc05411555804869bcd28613a37992021b1ca974/Copyright",
+      "sha256": "5d4873884a890122a4b9b20ad56ac6f7da1d796a5bfcf04a427970ac96217626",
+      "destination": "licenses/frida-bundle/components/libxml2/Copyright"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/lwip/a19ea68e864c6813f91f90d3a0334533a54fc465/COPYING",
+      "sha256": "ef4aac92e05e87cd1cdc140870ed52206ba03d4a7fe46c1e11d7ffa6c87d252b",
+      "destination": "licenses/frida-bundle/components/lwip/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/lzfse/5cfb7c86919d3c2c636d0d7552b51855a611ba1c/LICENSE",
+      "sha256": "2a20082c2219edbbdb2e862a0566ba4f762a564ade7c04b09250ae4464bc4b32",
+      "destination": "licenses/frida-bundle/components/lzfse/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/minizip-ng/6475b3c6f810f00d62bb5ed7ef90d4a985447909/LICENSE",
+      "sha256": "675181c03fc1302a1c8554c00f7be9bb420c5dbc9dcc2013433cec144413de03",
+      "destination": "licenses/frida-bundle/components/minizip-ng/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/nghttp2/3e516202a0df939d6ab6bab47780fa35c5c4662b/COPYING",
+      "sha256": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a",
+      "destination": "licenses/frida-bundle/components/nghttp2/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/nghttp2/3e516202a0df939d6ab6bab47780fa35c5c4662b/LICENSE",
+      "sha256": "f0518afc0a555337bac2f0fb37d33cdee6111983da69aaa504a1876beeddfde0",
+      "destination": "licenses/frida-bundle/components/nghttp2/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/ngtcp2/0009518d5ac5e4ce80343fb5f3c719991ffd47af/COPYING",
+      "sha256": "542dd526d2ea23565f0571cc68df6f05ed11248a90ff0f32de19d8ba589db513",
+      "destination": "licenses/frida-bundle/components/ngtcp2/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/ninja/113664f80d1a16c30284da8ff0106a121134670f/COPYING",
+      "sha256": "eb7e9ab9690124c5c9f42bdc81383d886a3dede26345b6ed15bbad7caf81f7ea",
+      "destination": "licenses/frida-bundle/components/ninja/COPYING"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/rollup-plugin-node-polyfills/-/rollup-plugin-node-polyfills-3.0.1.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "709b64830465e2071ddfeb45f2d62c8c82e037d8010f05f70aacf2e09e12031f",
+      "destination": "licenses/frida-bundle/components/node-polyfills/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/rollup-plugin-node-polyfills/-/rollup-plugin-node-polyfills-3.0.1.tgz",
+      "archive_member": "package/polyfills/zlib-lib/LICENSE",
+      "sha256": "3bc404ffa7888053253eedcc5a667619aa08dc1be0bea400e5ff28c51602180f",
+      "destination": "licenses/frida-bundle/components/node-polyfills/polyfills/zlib-lib/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/assert/-/assert-3.0.2.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "6239c6144c31e58cf925c34483606969c555574d64ffa96518ab5d7f45c75d43",
+      "destination": "licenses/frida-bundle/components/npm/@frida/assert/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/base64-js/-/base64-js-2.0.3.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "5b37224c080cdcc97c871ada971c224e9926370fe74f11b539aa1cf9f3b1aca1",
+      "destination": "licenses/frida-bundle/components/npm/@frida/base64-js/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/buffer/-/buffer-7.0.4.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "06bafa45fdad2579ba0e43b0c9b2c6290287c99c4203c300254a462b38a307f6",
+      "destination": "licenses/frida-bundle/components/npm/@frida/buffer/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/diagnostics_channel/-/diagnostics_channel-1.0.0.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "aa36958f99aed5a5408255c289ecb3f50ebe07f49ee922e0fbc47ea196a142c2",
+      "destination": "licenses/frida-bundle/components/npm/@frida/diagnostics_channel/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/events/-/events-4.0.4.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "631987b7616a325a5b97566c232418481ddf7dbb5ecadefb991e791876cc2599",
+      "destination": "licenses/frida-bundle/components/npm/@frida/events/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/http-parser-js/-/http-parser-js-1.0.0.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "78cd8b5ed8c97bfca3d7ba48cbba846df42bfcf96ebe137cd6122100236fb6e1",
+      "destination": "licenses/frida-bundle/components/npm/@frida/http-parser-js/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/http/-/http-4.0.2.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "e0a863fd2b44d42375c60d427e495b06ce29b510d936e886b1970ad0630f8c7f",
+      "destination": "licenses/frida-bundle/components/npm/@frida/http/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/https/-/https-1.0.0.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "bea6ccb7bf491ec33fa05d8168f490bcf3a569e65e582875688471e64c46fc93",
+      "destination": "licenses/frida-bundle/components/npm/@frida/https/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/ieee754/-/ieee754-2.0.2.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "18d45466ba3253deae04667e267a91ea8de8548f18c1125264d1c9db28194cc1",
+      "destination": "licenses/frida-bundle/components/npm/@frida/ieee754/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/net/-/net-4.0.2.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "e0a863fd2b44d42375c60d427e495b06ce29b510d936e886b1970ad0630f8c7f",
+      "destination": "licenses/frida-bundle/components/npm/@frida/net/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/os/-/os-1.0.2.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "d25d1d6d28c35cb6f358e2833e405c4e53fec2fa24d156323ddea5cd438d3407",
+      "destination": "licenses/frida-bundle/components/npm/@frida/os/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/path/-/path-2.0.3.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "a22b9d5763f574e5db347c30acc0b33eaf4846767c03d2e27d012e864e79a824",
+      "destination": "licenses/frida-bundle/components/npm/@frida/path/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/process/-/process-1.2.1.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "59a400d04c5078579acc27ddd6452c1bdf763f9506e01364700935fbb1a7c91b",
+      "destination": "licenses/frida-bundle/components/npm/@frida/process/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/punycode/-/punycode-3.0.0.tgz",
+      "archive_member": "package/LICENSE-MIT.txt",
+      "sha256": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a",
+      "destination": "licenses/frida-bundle/components/npm/@frida/punycode/LICENSE-MIT.txt"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/querystring/-/querystring-1.0.0.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "0e46887a2bda65f076865875685424359794da3b4367ed0c9807a38d315ca69a",
+      "destination": "licenses/frida-bundle/components/npm/@frida/querystring/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/readable-stream/-/readable-stream-4.1.3.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "ec62dc96da0099b87f4511736c87309335527fb7031639493e06c95728dc8c54",
+      "destination": "licenses/frida-bundle/components/npm/@frida/readable-stream/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/reserved-words/-/reserved-words-1.0.0.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "9b20843d51bb56a61059adaa585b5db48c8234f91721915f34bf6b1a0774015b",
+      "destination": "licenses/frida-bundle/components/npm/@frida/reserved-words/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/rollup-plugin-node-polyfills/-/rollup-plugin-node-polyfills-3.0.1.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "709b64830465e2071ddfeb45f2d62c8c82e037d8010f05f70aacf2e09e12031f",
+      "destination": "licenses/frida-bundle/components/npm/@frida/rollup-plugin-node-polyfills/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/rollup-plugin-node-polyfills/-/rollup-plugin-node-polyfills-3.0.1.tgz",
+      "archive_member": "package/polyfills/zlib-lib/LICENSE",
+      "sha256": "3bc404ffa7888053253eedcc5a667619aa08dc1be0bea400e5ff28c51602180f",
+      "destination": "licenses/frida-bundle/components/npm/@frida/rollup-plugin-node-polyfills/polyfills/zlib-lib/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/stream/-/stream-1.0.2.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "aa36958f99aed5a5408255c289ecb3f50ebe07f49ee922e0fbc47ea196a142c2",
+      "destination": "licenses/frida-bundle/components/npm/@frida/stream/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/string_decoder/-/string_decoder-2.0.0.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "11f2aafb37d06b3ee5bdaf06e9811141d0da05263c316f3d627f45c20d43261b",
+      "destination": "licenses/frida-bundle/components/npm/@frida/string_decoder/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/timers/-/timers-3.0.0.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "e1961ff0d610b2cdc10ecca4a23909fc5b9116c096eb45ee463eb0d7b9df5e7a",
+      "destination": "licenses/frida-bundle/components/npm/@frida/timers/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/tty/-/tty-1.0.0.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "3a62887f73cd035ac1068bc0127ce94291f7a03843391f56df3520e2ca2037f8",
+      "destination": "licenses/frida-bundle/components/npm/@frida/tty/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/url/-/url-1.0.2.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "00bfc53d658b2173d23e8c2a0f52332a5cfc6044525dafc5ecbe9a733bc3a49d",
+      "destination": "licenses/frida-bundle/components/npm/@frida/url/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/util/-/util-1.0.3.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "6239c6144c31e58cf925c34483606969c555574d64ffa96518ab5d7f45c75d43",
+      "destination": "licenses/frida-bundle/components/npm/@frida/util/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/@frida/vm/-/vm-2.0.0.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "3a62887f73cd035ac1068bc0127ce94291f7a03843391f56df3520e2ca2037f8",
+      "destination": "licenses/frida-bundle/components/npm/@frida/vm/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "5b37224c080cdcc97c871ada971c224e9926370fe74f11b539aa1cf9f3b1aca1",
+      "destination": "licenses/frida-bundle/components/npm/base64-js/LICENSE"
+    },
+    {
+      "source": "https://registry.npmjs.org/frida-fs/-/frida-fs-6.0.0.tgz",
+      "archive_member": "package/LICENSE.md",
+      "sha256": "4349f753d054e6a3e0653ddc0308c736730f74c58ce0c37eb882528cf7fcc8ea",
+      "destination": "licenses/frida-bundle/components/npm/frida-fs/LICENSE.md"
+    },
+    {
+      "source": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz",
+      "archive_member": "package/LICENSE",
+      "sha256": "18d45466ba3253deae04667e267a91ea8de8548f18c1125264d1c9db28194cc1",
+      "destination": "licenses/frida-bundle/components/npm/ieee754/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/openssl/a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8/LICENSE.build",
+      "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+      "destination": "licenses/frida-bundle/components/openssl/LICENSE.build"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/openssl/a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8/LICENSE.txt",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "destination": "licenses/frida-bundle/components/openssl/LICENSE.txt"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/pcre2/683059230e4894342bb19f2776f0e50c757fde17/COPYING",
+      "sha256": "99272c55f3dcfa07a8a7e15a5c1a33096e4727de74241d65fa049fccfdd59507",
+      "destination": "licenses/frida-bundle/components/pcre2/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/pcre2/683059230e4894342bb19f2776f0e50c757fde17/LICENCE.md",
+      "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811",
+      "destination": "licenses/frida-bundle/components/pcre2/LICENCE.md"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/pcre2/683059230e4894342bb19f2776f0e50c757fde17/LICENSE.build",
+      "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+      "destination": "licenses/frida-bundle/components/pcre2/LICENSE.build"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/picolibc/c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b/COPYING.picolibc",
+      "sha256": "552f9ae0e5717d3a0c28ff24db792971d1047d771992e40ea4d19b3d0042d78b",
+      "destination": "licenses/frida-bundle/components/picolibc/COPYING.picolibc"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/pkg-config/4696795673d1d3dec46b663df48f8cbf66461d14/COPYING",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "destination": "licenses/frida-bundle/components/pkg-config/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/quickjs/b3362371b6ebadbd97777977a01cc7bf07495750/LICENSE",
+      "sha256": "598fd7fc928e4350abce36e337ba5a1346923c5c692f5be92c3d8e29ddd7c18d",
+      "destination": "licenses/frida-bundle/components/quickjs/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/LICENSE",
+      "sha256": "44bdcd6907872cfa80e0fbcc9851d6bec707c91beb1de0b7347f131f5542f300",
+      "destination": "licenses/frida-bundle/components/selinux/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/checkpolicy/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/checkpolicy/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/dbus/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/dbus/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/gui/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/gui/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/libselinux/LICENSE",
+      "sha256": "86657b4c0fe868d7cbd977cb04c63b6c667e08fa51595a7bc846ad4bed8fc364",
+      "destination": "licenses/frida-bundle/components/selinux/libselinux/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/libsemanage/LICENSE",
+      "sha256": "e1c0890440efe31b6cd2ee2abf895eb917c787799f079133f5809414d90d5d60",
+      "destination": "licenses/frida-bundle/components/selinux/libsemanage/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/libsepol/LICENSE",
+      "sha256": "6095e9ffa777dd22839f7801aa845b31c9ed07f3d6bf8a26dc5d2dec8ccc0ef3",
+      "destination": "licenses/frida-bundle/components/selinux/libsepol/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/mcstrans/LICENSE",
+      "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670",
+      "destination": "licenses/frida-bundle/components/selinux/mcstrans/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/policycoreutils/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/policycoreutils/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/python/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/python/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/python/sepolgen/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/python/sepolgen/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/restorecond/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/restorecond/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/sandbox/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/sandbox/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/secilc/LICENSE",
+      "sha256": "35ed6be85f9297b649835058413706ef415d4dd38e2a743026a951b9c284bed4",
+      "destination": "licenses/frida-bundle/components/selinux/secilc/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+      "archive_member": "selinux-507985d931eb1f0227218d5d845634e602426c20/semodule-utils/LICENSE",
+      "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+      "destination": "licenses/frida-bundle/components/selinux/semodule-utils/LICENSE"
+    },
+    {
+      "source": "https://codeload.github.com/frida-forks/tinycc/tar.gz/34569171b0204e4805d597cc3d6342e49b7784a4",
+      "archive_member": "tinycc-34569171b0204e4805d597cc3d6342e49b7784a4/COPYING",
+      "sha256": "512d2d21b6b3384ba64781abb0208a1b87740bc31e2df48e2b206ddb7e4d5779",
+      "destination": "licenses/frida-bundle/components/tinycc/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/usrsctp/bfd359be44adc76c55efacce9a2f71ff0a7f8cd4/LICENSE.md",
+      "sha256": "fa53711b25af4b9a9b8dadfea3cb38166ec4b96760c8d62b284055554537d9ef",
+      "destination": "licenses/frida-bundle/components/usrsctp/LICENSE.md"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/v8/f6d7f6610f2f21e2817ed180b72ea750a3f63ce8/LICENSE",
+      "sha256": "6ab33af8774a0f396ee3aeeb761e3229057682d6f9fa7f572e390c2cb3a6e509",
+      "destination": "licenses/frida-bundle/components/v8/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/v8/f6d7f6610f2f21e2817ed180b72ea750a3f63ce8/LICENSE.fdlibm",
+      "sha256": "e7115e18444dae09d17f361ddc365fb1d342640fe500796209c63f7c80dfae10",
+      "destination": "licenses/frida-bundle/components/v8/LICENSE.fdlibm"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/v8/f6d7f6610f2f21e2817ed180b72ea750a3f63ce8/LICENSE.strongtalk",
+      "sha256": "6a585a9f466654abc8fc0829d56b1bc987e3a073d31faa03bba37d33640a23cd",
+      "destination": "licenses/frida-bundle/components/v8/LICENSE.strongtalk"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/v8/f6d7f6610f2f21e2817ed180b72ea750a3f63ce8/LICENSE.v8",
+      "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+      "destination": "licenses/frida-bundle/components/v8/LICENSE.v8"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/vala/cfc8f31cad85a58559f6e18061944bc87fca3f11/COPYING",
+      "sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+      "destination": "licenses/frida-bundle/components/vala/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/xz/68289232393af1ff1756bcf05164cedfd792df59/COPYING",
+      "sha256": "616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8",
+      "destination": "licenses/frida-bundle/components/xz/COPYING"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/xz/68289232393af1ff1756bcf05164cedfd792df59/COPYING.0BSD",
+      "sha256": "0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1",
+      "destination": "licenses/frida-bundle/components/xz/COPYING.0BSD"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/xz/68289232393af1ff1756bcf05164cedfd792df59/COPYING.GPLv2",
+      "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+      "destination": "licenses/frida-bundle/components/xz/COPYING.GPLv2"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/xz/68289232393af1ff1756bcf05164cedfd792df59/COPYING.GPLv3",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "destination": "licenses/frida-bundle/components/xz/COPYING.GPLv3"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/xz/68289232393af1ff1756bcf05164cedfd792df59/COPYING.LGPLv2.1",
+      "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+      "destination": "licenses/frida-bundle/components/xz/COPYING.LGPLv2.1"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/xz/68289232393af1ff1756bcf05164cedfd792df59/LICENSE.build",
+      "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+      "destination": "licenses/frida-bundle/components/xz/LICENSE.build"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/zlib/b910f805561e24a7a25521de438c82942cd7885b/LICENSE",
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+      "destination": "licenses/frida-bundle/components/zlib/LICENSE"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida-forks/zlib/b910f805561e24a7a25521de438c82942cd7885b/LICENSE.build",
+      "sha256": "cb3101cb814ef48ae95cdbdb74ef44a335484f4e190837fc8df38e3c3c1f9361",
+      "destination": "licenses/frida-bundle/components/zlib/LICENSE.build"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/bridges/java.ts",
+      "sha256": "27593c3a09700a52afb6cf9907a86b49cd899844ad9c95e8b2dc9289f39bc216",
+      "destination": "licenses/frida-bundle/evidence/bridge-java.ts"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/bridges/package-lock.json",
+      "sha256": "1ac865806ff7ccd192994e7b42f62b49420e046912794b7b8376838b18bb2371",
+      "destination": "licenses/frida-bundle/evidence/bridge-package-lock.json"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/bridges/package.json",
+      "sha256": "577765b98a810985ff3f434a608c6eec516c8fd31367754398762de506a34c46",
+      "destination": "licenses/frida-bundle/evidence/bridge-package.json"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/bridges/rollup.config.ts",
+      "sha256": "c4db748598a116d0fd8a3fef985bb6d8e47aecdee0947f2b37240e363c0760dd",
+      "destination": "licenses/frida-bundle/evidence/bridge-rollup.config.ts"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/bridges/tsconfig.json",
+      "sha256": "63e251e5c2ba2966b7f2bce3abbce53802a07f777d4717f0b58f06f723777752",
+      "destination": "licenses/frida-bundle/evidence/bridge-tsconfig.json"
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/source/f/frida-tools/frida_tools-14.13.2.tar.gz",
+      "archive_member": "frida_tools-14.13.2/bridges/build.py",
+      "sha256": "698c4de5e9d0b70e28a15f7b7e5de38b5eedc78cf7c3fa551530efa988ab1b00",
+      "destination": "licenses/frida-bundle/evidence/bridges-build.py"
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/source/f/frida-tools/frida_tools-14.13.2.tar.gz",
+      "archive_member": "frida_tools-14.13.2/bridges/meson.build",
+      "sha256": "12252f033ceb760fcd9ae11939dc1b2441fa16434171e36a8d1c721f49c9a4e6",
+      "destination": "licenses/frida-bundle/evidence/bridges-meson.build"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-core/b9fcda74ace24d3b68a8841510f2f056cdc9f2bb/meson.build",
+      "sha256": "9ca472c61e2b907f5b3c6c20f12461f732e72000e7893e133d68222236e71e74",
+      "destination": "licenses/frida-bundle/evidence/core-meson.build"
+    },
+    {
+      "source": "https://api.github.com/repos/frida/frida/releases/tags/17.31.0",
+      "sha256": "a728d9de2563b079b8cd7496f1f3035cd3fc5d83f87e1252f6df7ae7a74fe497",
+      "destination": "licenses/frida-bundle/evidence/frida-release.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida/frida/git/trees/17.31.0",
+      "sha256": "7171a275e0f920d68e22c825b291420ea3e31eb046d9cb4395ec4b0d3e4c09b9",
+      "destination": "licenses/frida-bundle/evidence/frida-tree.json"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida/17.31.0/.gitmodules",
+      "sha256": "b65e8c3f54f877ec8bc3835474ec8cf449175e74436bfd1a2741afbb99587773",
+      "destination": "licenses/frida-bundle/evidence/frida.gitmodules"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-gum/0041efde7cab741610a72338f98b39bd396901f4/meson.build",
+      "sha256": "b635110a7c8bd8e4c8fc6f7d0504657a23ea46801128de61d60a5ece1d03657b",
+      "destination": "licenses/frida-bundle/evidence/gum-meson.build"
+    },
+    {
+      "source": "https://registry.npmjs.org/frida-java-bridge/7.0.13",
+      "sha256": "fe84403d6753b54ce88e2dfcbf5cb5b2c7464fd747de2357467657aa0a27ab24",
+      "destination": "licenses/frida-bundle/evidence/java-bridge-npm.json"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/releng/c710aeeba3a6d4e00864acb354760f9ea2f7d991/deps.toml",
+      "sha256": "8a461d2d168dd58e41a95d3bbfffa68470bea1a9812466b9e1128e8cd47b314d",
+      "destination": "licenses/frida-bundle/evidence/releng-deps.toml"
+    },
+    {
+      "source": "https://api.github.com/repos/frida/frida/git/trees/748a89d25ca5ce2bef6734b118c59631f1c6ed76",
+      "sha256": "ba19105a15fa02d746b0ad616d6ad517cbe0cc2cdb68779f55bc0e6bee234a5a",
+      "destination": "licenses/frida-bundle/evidence/subprojects-tree.json"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/meson.build",
+      "sha256": "345cad9e8a37883c26699b1632c3c4e13db83d4bc532e25f04ce35109cd538e1",
+      "destination": "licenses/frida-bundle/evidence/tools-meson.build"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/frida/frida-tools/14.13.2/pyproject.toml",
+      "sha256": "759c536564997bda9e0a94692f81d0dba2ad3c577a6dc8f0c49369fdfc7b8d0d",
+      "destination": "licenses/frida-bundle/evidence/tools-pyproject.toml"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/brotli/git/trees/dd581fd4fea06096e3949ad6cb16775538d0ef47",
+      "sha256": "6b4452455c3dc11d17701d0020c364634ce59afc21938b618cbc3ee0c0eac40f",
+      "destination": "licenses/frida-bundle/evidence/trees/brotli.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/capstone/git/trees/f919a03a5417e1c7ea3af7035225073437030ef2",
+      "sha256": "9a1a6f48a859c7ac99097a945dae15e89a85266de6e36bf6eba025722861cec0",
+      "destination": "licenses/frida-bundle/evidence/trees/capstone.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/compiler-rt/git/trees/1599be663aa01b1d7f59492a29a519cb0a2c329a",
+      "sha256": "a4f71d36eb6639330cf1b6effecc24aed54361fead348de97f0907f0d3afa7b3",
+      "destination": "licenses/frida-bundle/evidence/trees/compiler-rt.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/elfutils/git/trees/7436d958b04c34b3ee3baee240a54284ee099630",
+      "sha256": "51adc3944c6ad7b10014bd4af59a3b408820eaa06d05615f21cfacb6c06aa490",
+      "destination": "licenses/frida-bundle/evidence/trees/elfutils.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/glib-networking/git/trees/c8d811a906659f59eabc9f4dc3ad2ba22772bf0f",
+      "sha256": "1a31d9effadee2c908c3d96351f50165c9c0c5f1a96102de3648194df19189ba",
+      "destination": "licenses/frida-bundle/evidence/trees/glib-networking.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/glib/git/trees/c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+      "sha256": "1f97cbe9878d238fd4c494a974d83221546b699311750f4491217f0c195dabfb",
+      "destination": "licenses/frida-bundle/evidence/trees/glib.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/json-glib/git/trees/0242c39f1f60f844c9df41e83434251b06609e82",
+      "sha256": "cafdd368e4dd1e0f7f000a50f4dd7f45a1b9e9b933a5a669ce9836bfa52abb80",
+      "destination": "licenses/frida-bundle/evidence/trees/json-glib.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libbpf/git/trees/9c4e176810717e27b6990a8722b252fc1967667f",
+      "sha256": "4d4ede8b3b5a819bd36d654776ea1863c63c993c61920e8fe5284e8b84916723",
+      "destination": "licenses/frida-bundle/evidence/trees/libbpf.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libcxx/git/trees/9301ff05c054596196491a388498c06a71e2a0cd",
+      "sha256": "0dcdffde410051d83d68ac9cdfcb2b96c408382bab730ee33eb990cee249cc98",
+      "destination": "licenses/frida-bundle/evidence/trees/libcxx.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libdwarf/git/trees/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "sha256": "f2fb8c1cddee98179bdb7473d5aeea3bfde9b14eacbbf4987961f455865dae1b",
+      "destination": "licenses/frida-bundle/evidence/trees/libdwarf.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libffi/git/trees/5cca756802a5d27988e7f9973e1299f684cfeff7",
+      "sha256": "5e62819e79ed1603b2de34741a56756c8e3922a6e6a7fbee9ef58eede4d173c9",
+      "destination": "licenses/frida-bundle/evidence/trees/libffi.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libgee/git/trees/a717dd0e2405cfdfb1983a3fdab7165135e2eddf",
+      "sha256": "f52ddff418c483f8384abc19285dec344bc9a78a01870274542fee7e87cce0aa",
+      "destination": "licenses/frida-bundle/evidence/trees/libgee.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libiconv/git/trees/2d7dbd28979f0f1ec200d0f23c0c0e403015b160",
+      "sha256": "6188aa7e9eadc49ce9c70479774970791f6c093ea0fe1dc6de92fb031eab86a1",
+      "destination": "licenses/frida-bundle/evidence/trees/libiconv.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libnice/git/trees/91e2d02edb2999786d7ac854f99bdfd7832df64f",
+      "sha256": "d44ed285a3442a91b862983387891e0f505d1dfd5c9a7a0eb8c686cd8d669d41",
+      "destination": "licenses/frida-bundle/evidence/trees/libnice.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libpsl/git/trees/5d3e465d00655a23bed31a716c5db318b3a58521",
+      "sha256": "0348eead0af29477738be497cdfc33f72c5a03c9bd82f6dd9103ec0048342cd2",
+      "destination": "licenses/frida-bundle/evidence/trees/libpsl.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libsoup/git/trees/2537f36926436ef7ac7e2430c25755216ed54ca5",
+      "sha256": "b81e5fda65523d8681ecc1d1f759fd449bc93227c1c475d4fc7e01765be3caad",
+      "destination": "licenses/frida-bundle/evidence/trees/libsoup.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libunwind/git/trees/61860c614cded2a09ff48c8dee569c4179e33697",
+      "sha256": "033d7042a1c848465aeb1e9a589117ad32187bf27ccd74a7c29444255aa5a689",
+      "destination": "licenses/frida-bundle/evidence/trees/libunwind.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libusb/git/trees/fb3ed78f899d84638179547ca7517b31ef8cbee5",
+      "sha256": "25968d718e274518a9cfd2a4d18629e8b30d17ec493546dc02de82cdc6e1576a",
+      "destination": "licenses/frida-bundle/evidence/trees/libusb.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/libxml2/git/trees/cc05411555804869bcd28613a37992021b1ca974",
+      "sha256": "75ab0a35f190777cd8da2ba9bb157be1a4b016ba303dd15be423db8a6dc5e5c1",
+      "destination": "licenses/frida-bundle/evidence/trees/libxml2.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/lwip/git/trees/a19ea68e864c6813f91f90d3a0334533a54fc465",
+      "sha256": "7c9b94c7de40f45fb3981272d73f31840e7d72e5624295e35f927689991a28ee",
+      "destination": "licenses/frida-bundle/evidence/trees/lwip.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/lzfse/git/trees/5cfb7c86919d3c2c636d0d7552b51855a611ba1c",
+      "sha256": "eca2008d74a94dec05ac7daf83f7000c72a19f9f53ec75ed77075a2234a5610a",
+      "destination": "licenses/frida-bundle/evidence/trees/lzfse.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/minizip-ng/git/trees/6475b3c6f810f00d62bb5ed7ef90d4a985447909",
+      "sha256": "cce61e4c1bc72de5e97333b98a5d63e15bac5c41c9a79d07d79e8aa379f56b4c",
+      "destination": "licenses/frida-bundle/evidence/trees/minizip-ng.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/nghttp2/git/trees/3e516202a0df939d6ab6bab47780fa35c5c4662b",
+      "sha256": "16618c69b9450dbe6991ef0c8df0b2fe621a970858cb222d8571cb121336dc47",
+      "destination": "licenses/frida-bundle/evidence/trees/nghttp2.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/ngtcp2/git/trees/0009518d5ac5e4ce80343fb5f3c719991ffd47af",
+      "sha256": "fef7cddc9aa52d3629cb3fd7444a34f357219c126f3036be6739464eb8b6dece",
+      "destination": "licenses/frida-bundle/evidence/trees/ngtcp2.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/ninja/git/trees/113664f80d1a16c30284da8ff0106a121134670f",
+      "sha256": "527e6e8f91463e1c978c3139f6f97a5cb9dd52caca858fd9b65efea8a45c56bd",
+      "destination": "licenses/frida-bundle/evidence/trees/ninja.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/openssl/git/trees/a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8",
+      "sha256": "6d1d7e569ae394b1d153b9e841e05ee2788f645bf9e444acf1d6c50a1eb38c39",
+      "destination": "licenses/frida-bundle/evidence/trees/openssl.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/pcre2/git/trees/683059230e4894342bb19f2776f0e50c757fde17",
+      "sha256": "3dd7d6bef5bdf048b8996ef494549e15b0eaa66cd8e7aad9e19ea1e063e2aa73",
+      "destination": "licenses/frida-bundle/evidence/trees/pcre2.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/picolibc/git/trees/c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b",
+      "sha256": "6ba0afe9dcb154767f7d51d82eea2e488ae0146abe3f9347a143f3790a228804",
+      "destination": "licenses/frida-bundle/evidence/trees/picolibc.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/pkg-config/git/trees/4696795673d1d3dec46b663df48f8cbf66461d14",
+      "sha256": "98f16ed5fdb13f707c32b505e40e44039c87b5560c8a3de06c080c6aaad76da1",
+      "destination": "licenses/frida-bundle/evidence/trees/pkg-config.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/quickjs/git/trees/b3362371b6ebadbd97777977a01cc7bf07495750",
+      "sha256": "1a4d9a94b155ac22b64ac89ba515ef4b9c90c70d2ded9e31936ae30ff287c18c",
+      "destination": "licenses/frida-bundle/evidence/trees/quickjs.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/selinux/git/trees/507985d931eb1f0227218d5d845634e602426c20",
+      "sha256": "d0fae34d4d5df23667a88c8f10c8188a71f841e3d47ac5d3d125de563a753876",
+      "destination": "licenses/frida-bundle/evidence/trees/selinux.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/sqlite/git/trees/2cfd2ffbef3fc25a11542f876a0ff8ecb2d50914",
+      "sha256": "0f74c1ccbc37916e0d8876cd0beac8a56d95ca37854a3e5cc092fb94ab7ca7fd",
+      "destination": "licenses/frida-bundle/evidence/trees/sqlite.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/tinycc/git/trees/34569171b0204e4805d597cc3d6342e49b7784a4",
+      "sha256": "6bd7b514df8afd7c314623a85203dc53430c0f71ffe459517a83028b80de8984",
+      "destination": "licenses/frida-bundle/evidence/trees/tinycc.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/usrsctp/git/trees/bfd359be44adc76c55efacce9a2f71ff0a7f8cd4",
+      "sha256": "bf8b5b8d14e7a015813b828bf43ea4b33e1e44b6c2371f655087b5a542be6a63",
+      "destination": "licenses/frida-bundle/evidence/trees/usrsctp.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/v8/git/trees/f6d7f6610f2f21e2817ed180b72ea750a3f63ce8",
+      "sha256": "915a3bae690d8ab18f8cabcd7bc47593f677b8bafb15a55ec4068ed3d53d9b75",
+      "destination": "licenses/frida-bundle/evidence/trees/v8.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/vala/git/trees/cfc8f31cad85a58559f6e18061944bc87fca3f11",
+      "sha256": "bc42e34413073d02eab472007d23b55d489525f8ed00ee48c31075edac312694",
+      "destination": "licenses/frida-bundle/evidence/trees/vala.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/xz/git/trees/68289232393af1ff1756bcf05164cedfd792df59",
+      "sha256": "ad165b08f866a446aa9ff507133640485ae30349a51588178443f2155ce363ae",
+      "destination": "licenses/frida-bundle/evidence/trees/xz.json"
+    },
+    {
+      "source": "https://api.github.com/repos/frida-forks/zlib/git/trees/b910f805561e24a7a25521de438c82942cd7885b",
+      "sha256": "ac1ad9efe42cdd49ca236aedf23fd11bfe7203eb2bfb1b845c43e809f65978bd",
+      "destination": "licenses/frida-bundle/evidence/trees/zlib.json"
+    }
+  ],
+  "native_sdk_candidates": [
+    {
+      "name": "ninja",
+      "commit": "113664f80d1a16c30284da8ff0106a121134670f",
+      "source": "https://github.com/frida-forks/ninja.git",
+      "condition": null,
+      "role": "toolchain only",
+      "dependencies": [],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/ninja/COPYING"
+      ]
+    },
+    {
+      "name": "pkg-config",
+      "commit": "4696795673d1d3dec46b663df48f8cbf66461d14",
+      "source": "https://github.com/frida-forks/pkg-config.git",
+      "condition": null,
+      "role": "toolchain only",
+      "dependencies": [
+        "glib"
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/pkg-config/COPYING"
+      ]
+    },
+    {
+      "name": "vala",
+      "commit": "cfc8f31cad85a58559f6e18061944bc87fca3f11",
+      "source": "https://github.com/frida-forks/vala.git",
+      "condition": null,
+      "role": "toolchain only",
+      "dependencies": [
+        "glib"
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/vala/COPYING"
+      ]
+    },
+    {
+      "name": "picolibc",
+      "commit": "c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b",
+      "source": "https://github.com/frida-forks/picolibc.git",
+      "condition": "machine.is_freestanding",
+      "role": "not Android by pinned condition",
+      "dependencies": [],
+      "options": [
+        "-Dmultilib=false",
+        "-Dpicocrt=false",
+        "-Dsemihost=false",
+        "-Dspecsdir=none",
+        "-Dthread-local-storage=false",
+        "-Dio-pos-args=true"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/picolibc/COPYING.picolibc"
+      ]
+    },
+    {
+      "name": "compiler-rt",
+      "commit": "1599be663aa01b1d7f59492a29a519cb0a2c329a",
+      "source": "https://github.com/frida-forks/compiler-rt.git",
+      "condition": "machine.is_freestanding",
+      "role": "not Android by pinned condition",
+      "dependencies": [
+        "picolibc"
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/compiler-rt/LICENSE.TXT"
+      ]
+    },
+    {
+      "name": "libiconv",
+      "commit": "2d7dbd28979f0f1ec200d0f23c0c0e403015b160",
+      "source": "https://github.com/frida-forks/libiconv.git",
+      "condition": " (machine.is_apple and bundle is Bundle.SDK) or machine.os in {'android', 'qnx', 'none'} or machine.config == 'uclibc' ",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libiconv/COPYING.LIB",
+        "licenses/frida-bundle/components/libiconv/COPYING"
+      ]
+    },
+    {
+      "name": "zlib",
+      "commit": "b910f805561e24a7a25521de438c82942cd7885b",
+      "source": "https://github.com/frida-forks/zlib.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/zlib/LICENSE.build",
+        "licenses/frida-bundle/components/zlib/LICENSE"
+      ]
+    },
+    {
+      "name": "libffi",
+      "commit": "5cca756802a5d27988e7f9973e1299f684cfeff7",
+      "source": "https://github.com/frida-forks/libffi.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [
+        "-Dexe_static_tramp=false",
+        "-Dtests=false"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libffi/LICENSE",
+        "licenses/frida-bundle/components/libffi/LICENSE-BUILDTOOLS"
+      ]
+    },
+    {
+      "name": "pcre2",
+      "commit": "683059230e4894342bb19f2776f0e50c757fde17",
+      "source": "https://github.com/frida-forks/pcre2.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [
+        "-Dgrep=false",
+        "-Dtest=false"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/pcre2/COPYING",
+        "licenses/frida-bundle/components/pcre2/LICENSE.build",
+        "licenses/frida-bundle/components/pcre2/LICENCE.md"
+      ]
+    },
+    {
+      "name": "selinux",
+      "commit": "507985d931eb1f0227218d5d845634e602426c20",
+      "source": "https://github.com/frida-forks/selinux.git",
+      "condition": "machine.os == 'android' and not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [
+        "-Dregex=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/selinux/LICENSE",
+        "licenses/frida-bundle/components/selinux/checkpolicy/LICENSE",
+        "licenses/frida-bundle/components/selinux/dbus/LICENSE",
+        "licenses/frida-bundle/components/selinux/gui/LICENSE",
+        "licenses/frida-bundle/components/selinux/libselinux/LICENSE",
+        "licenses/frida-bundle/components/selinux/libsemanage/LICENSE",
+        "licenses/frida-bundle/components/selinux/libsepol/LICENSE",
+        "licenses/frida-bundle/components/selinux/mcstrans/LICENSE",
+        "licenses/frida-bundle/components/selinux/policycoreutils/LICENSE",
+        "licenses/frida-bundle/components/selinux/python/LICENSE",
+        "licenses/frida-bundle/components/selinux/python/sepolgen/LICENSE",
+        "licenses/frida-bundle/components/selinux/restorecond/LICENSE",
+        "licenses/frida-bundle/components/selinux/sandbox/LICENSE",
+        "licenses/frida-bundle/components/selinux/secilc/LICENSE",
+        "licenses/frida-bundle/components/selinux/semodule-utils/LICENSE"
+      ]
+    },
+    {
+      "name": "glib",
+      "commit": "c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+      "source": "https://github.com/frida-forks/glib.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "pcre2",
+        "libffi",
+        "zlib",
+        {
+          "id": "libiconv",
+          "when": " (machine.is_apple and bundle is Bundle.SDK) or machine.os in {'android', 'qnx', 'none'} or machine.config == 'uclibc' "
+        }
+      ],
+      "options": [
+        "-Dcocoa=disabled",
+        "-Dselinux=disabled",
+        "-Dxattr=false",
+        "-Dlibmount=disabled",
+        "-Dsysprof=disabled",
+        "-Dtests=false",
+        "--force-fallback-for=pcre",
+        {
+          "value": "-Ddiet=true",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "value": "-Diconv=external",
+          "when": " machine.is_apple or machine.os in {'android', 'qnx', 'none'} or machine.config == 'uclibc' "
+        },
+        {
+          "value": "-Dglib_debug=disabled",
+          "when": "machine.config_is_optimized"
+        },
+        {
+          "value": "-Dglib_assert=false",
+          "when": "machine.config_is_optimized"
+        },
+        {
+          "value": "-Dglib_checks=false",
+          "when": "machine.config_is_optimized"
+        }
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/glib/COPYING",
+        "licenses/frida-bundle/components/glib/docs/reference/COPYING",
+        "licenses/frida-bundle/components/glib/proxy-libintl-static/COPYING.LIB.txt"
+      ]
+    },
+    {
+      "name": "elfutils",
+      "commit": "7436d958b04c34b3ee3baee240a54284ee099630",
+      "source": "https://github.com/frida-forks/elfutils.git",
+      "condition": "machine.os in {'linux', 'android'} and not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "zlib"
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/elfutils/COPYING-GPLV2",
+        "licenses/frida-bundle/components/elfutils/COPYING",
+        "licenses/frida-bundle/components/elfutils/COPYING-LGPLV3"
+      ]
+    },
+    {
+      "name": "libdwarf",
+      "commit": "9ac8cc22cab54d72cb355a44e85db716a7006f47",
+      "source": "https://github.com/frida-forks/libdwarf.git",
+      "condition": "machine.os in {'linux', 'android', 'freebsd', 'qnx'} and not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [
+        "-Ddecompression=false"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libdwarf/COPYING",
+        "licenses/frida-bundle/components/libdwarf/src/bin/dwarfdump/COPYING",
+        "licenses/frida-bundle/components/libdwarf/src/bin/dwarfdump/DWARFDUMPCOPYRIGHT",
+        "licenses/frida-bundle/components/libdwarf/src/bin/dwarfgen/COPYING",
+        "licenses/frida-bundle/components/libdwarf/src/lib/libdwarf/COPYING",
+        "licenses/frida-bundle/components/libdwarf/src/lib/libdwarf/LIBDWARFCOPYRIGHT",
+        "licenses/frida-bundle/components/libdwarf/src/lib/libdwarfp/COPYING"
+      ]
+    },
+    {
+      "name": "libbpf",
+      "commit": "9c4e176810717e27b6990a8722b252fc1967667f",
+      "source": "https://github.com/frida-forks/libbpf.git",
+      "condition": "machine.os in {'linux', 'android'} and not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "elfutils",
+        "zlib"
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libbpf/LICENSE",
+        "licenses/frida-bundle/components/libbpf/LICENSE.BSD-2-Clause",
+        "licenses/frida-bundle/components/libbpf/LICENSE.LGPL-2.1-only"
+      ]
+    },
+    {
+      "name": "xz",
+      "commit": "68289232393af1ff1756bcf05164cedfd792df59",
+      "source": "https://github.com/frida-forks/xz.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [
+        "-Dcli=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/xz/LICENSE.build",
+        "licenses/frida-bundle/components/xz/COPYING.0BSD",
+        "licenses/frida-bundle/components/xz/COPYING",
+        "licenses/frida-bundle/components/xz/COPYING.LGPLv2.1",
+        "licenses/frida-bundle/components/xz/COPYING.GPLv2",
+        "licenses/frida-bundle/components/xz/COPYING.GPLv3"
+      ]
+    },
+    {
+      "name": "brotli",
+      "commit": "dd581fd4fea06096e3949ad6cb16775538d0ef47",
+      "source": "https://github.com/frida-forks/brotli.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/brotli/LICENSE"
+      ]
+    },
+    {
+      "name": "lzfse",
+      "commit": "5cfb7c86919d3c2c636d0d7552b51855a611ba1c",
+      "source": "https://github.com/frida-forks/lzfse.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/lzfse/LICENSE"
+      ]
+    },
+    {
+      "name": "minizip-ng",
+      "commit": "6475b3c6f810f00d62bb5ed7ef90d4a985447909",
+      "source": "https://github.com/frida-forks/minizip-ng.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "zlib",
+        {
+          "id": "libiconv",
+          "when": " machine.is_apple or machine.os in {'android', 'qnx'} or machine.config == 'uclibc' "
+        }
+      ],
+      "options": [
+        "-Dzlib=enabled",
+        "-Dlzma=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/minizip-ng/LICENSE"
+      ]
+    },
+    {
+      "name": "sqlite",
+      "commit": "2cfd2ffbef3fc25a11542f876a0ff8ecb2d50914",
+      "source": "https://github.com/frida-forks/sqlite.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [],
+      "notice_destinations": []
+    },
+    {
+      "name": "libunwind",
+      "commit": "61860c614cded2a09ff48c8dee569c4179e33697",
+      "source": "https://github.com/frida-forks/libunwind.git",
+      "condition": "machine.os in {'linux', 'android', 'freebsd', 'qnx'} and not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "zlib",
+        "xz"
+      ],
+      "options": [
+        "-Dcoredump=disabled",
+        "-Dptrace=disabled",
+        "-Dnto=disabled",
+        "-Dsetjmp=disabled",
+        "-Ddocumentation=disabled",
+        "-Dmsabi_support=false",
+        "-Dminidebuginfo=enabled",
+        "-Dzlibdebuginfo=enabled",
+        "-Dtests=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libunwind/COPYING",
+        "licenses/frida-bundle/components/libunwind/LICENSE"
+      ]
+    },
+    {
+      "name": "glib-networking",
+      "commit": "c8d811a906659f59eabc9f4dc3ad2ba22772bf0f",
+      "source": "https://github.com/frida-forks/glib-networking.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "glib",
+        "openssl"
+      ],
+      "options": [
+        "-Dgnutls=disabled",
+        "-Dopenssl=enabled",
+        "-Dlibproxy=disabled",
+        "-Dgnome_proxy=disabled",
+        "-Dtests=false"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/glib-networking/LICENSE_EXCEPTION",
+        "licenses/frida-bundle/components/glib-networking/COPYING"
+      ]
+    },
+    {
+      "name": "libnice",
+      "commit": "91e2d02edb2999786d7ac854f99bdfd7832df64f",
+      "source": "https://github.com/frida-forks/libnice.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "glib",
+        "openssl"
+      ],
+      "options": [
+        "-Dgupnp=disabled",
+        "-Dgstreamer=disabled",
+        "-Dcrypto-library=auto",
+        "-Dexamples=disabled",
+        "-Dtests=disabled",
+        "-Dintrospection=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libnice/COPYING",
+        "licenses/frida-bundle/components/libnice/COPYING.LGPL",
+        "licenses/frida-bundle/components/libnice/COPYING.MPL"
+      ]
+    },
+    {
+      "name": "libusb",
+      "commit": "fb3ed78f899d84638179547ca7517b31ef8cbee5",
+      "source": "https://github.com/frida-forks/libusb.git",
+      "condition": "machine.os in {'windows', 'macos', 'linux'} and not machine.is_freestanding",
+      "role": "not Android by pinned condition",
+      "dependencies": [],
+      "options": [
+        "-Dexamples=disabled",
+        "-Dtests=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libusb/LICENSE.build",
+        "licenses/frida-bundle/components/libusb/COPYING"
+      ]
+    },
+    {
+      "name": "lwip",
+      "commit": "a19ea68e864c6813f91f90d3a0334533a54fc465",
+      "source": "https://github.com/frida-forks/lwip.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "glib"
+      ],
+      "options": [
+        "-Dipv4=disabled",
+        "-Dipv6=enabled",
+        "-Ddns=disabled",
+        "-Darp=disabled",
+        "-Dethernet=enabled",
+        {
+          "value": "-Dlwip_debug=disabled",
+          "when": "machine.config_is_optimized"
+        }
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/lwip/COPYING"
+      ]
+    },
+    {
+      "name": "usrsctp",
+      "commit": "bfd359be44adc76c55efacce9a2f71ff0a7f8cd4",
+      "source": "https://github.com/frida-forks/usrsctp.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [
+        "-Dsctp_inet=false",
+        "-Dsctp_inet6=false",
+        "-Dsctp_build_programs=false"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/usrsctp/LICENSE.md"
+      ]
+    },
+    {
+      "name": "libgee",
+      "commit": "a717dd0e2405cfdfb1983a3fdab7165135e2eddf",
+      "source": "https://github.com/frida-forks/libgee.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "glib"
+      ],
+      "options": [
+        "-Ddisable-internal-asserts=true",
+        "-Ddisable-introspection=true"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libgee/COPYING"
+      ]
+    },
+    {
+      "name": "json-glib",
+      "commit": "0242c39f1f60f844c9df41e83434251b06609e82",
+      "source": "https://github.com/frida-forks/json-glib.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "glib"
+      ],
+      "options": [
+        "-Dintrospection=disabled",
+        "-Dgtk_doc=disabled",
+        "-Dtests=false",
+        "-Dnls=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/json-glib/COPYING"
+      ]
+    },
+    {
+      "name": "libpsl",
+      "commit": "5d3e465d00655a23bed31a716c5db318b3a58521",
+      "source": "https://github.com/frida-forks/libpsl.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [
+        "-Druntime=no",
+        "-Dbuiltin=false",
+        "-Dtests=false"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libpsl/COPYING",
+        "licenses/frida-bundle/components/libpsl/LICENSE"
+      ]
+    },
+    {
+      "name": "libxml2",
+      "commit": "cc05411555804869bcd28613a37992021b1ca974",
+      "source": "https://github.com/frida-forks/libxml2.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [
+        "-Dhttp=disabled",
+        "-Dzlib=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libxml2/Copyright"
+      ]
+    },
+    {
+      "name": "ngtcp2",
+      "commit": "0009518d5ac5e4ce80343fb5f3c719991ffd47af",
+      "source": "https://github.com/frida-forks/ngtcp2.git",
+      "condition": "not machine.is_freestanding and machine.os != 'qnx'",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "openssl"
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/ngtcp2/COPYING"
+      ]
+    },
+    {
+      "name": "nghttp2",
+      "commit": "3e516202a0df939d6ab6bab47780fa35c5c4662b",
+      "source": "https://github.com/frida-forks/nghttp2.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/nghttp2/COPYING",
+        "licenses/frida-bundle/components/nghttp2/LICENSE"
+      ]
+    },
+    {
+      "name": "libsoup",
+      "commit": "2537f36926436ef7ac7e2430c25755216ed54ca5",
+      "source": "https://github.com/frida-forks/libsoup.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "glib",
+        "nghttp2",
+        "sqlite",
+        "libpsl"
+      ],
+      "options": [
+        "-Dgssapi=disabled",
+        "-Dntlm=disabled",
+        "-Dbrotli=disabled",
+        "-Dzstd=disabled",
+        "-Dtls_check=false",
+        "-Dintrospection=disabled",
+        "-Dvapi=disabled",
+        "-Ddocs=disabled",
+        "-Dexamples=disabled",
+        "-Dtests=false",
+        "-Dsysprof=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libsoup/COPYING"
+      ]
+    },
+    {
+      "name": "capstone",
+      "commit": "f919a03a5417e1c7ea3af7035225073437030ef2",
+      "source": "https://github.com/frida-forks/capstone.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [
+        {
+          "value": "-Darchs=all",
+          "when": "not machine.is_freestanding"
+        },
+        {
+          "value": "-Darchs=arm64",
+          "when": "machine.is_freestanding and machine.arch == 'arm64'"
+        },
+        {
+          "value": "-Darchs=arm",
+          "when": "machine.is_freestanding and machine.arch == 'arm'"
+        },
+        {
+          "value": "-Darchs=x86",
+          "when": "machine.is_freestanding and machine.arch in {'x86', 'x86_64'}"
+        },
+        "-Duse_arch_registration=true",
+        "-Dx86_att_disable=true",
+        "-Dcli=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/capstone/LICENSE_LLVM.TXT",
+        "licenses/frida-bundle/components/capstone/LICENSE.TXT"
+      ]
+    },
+    {
+      "name": "quickjs",
+      "commit": "b3362371b6ebadbd97777977a01cc7bf07495750",
+      "source": "https://github.com/frida-forks/quickjs.git",
+      "condition": null,
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [
+        "-Dlibc=false",
+        "-Datomics=disabled",
+        {
+          "value": "-Dstack_check=disabled",
+          "when": "not machine.is_freestanding"
+        },
+        {
+          "value": "-Dstack_check=enabled",
+          "when": "machine.os == 'none'"
+        },
+        {
+          "value": "-Dstack_mode=optimize",
+          "when": "machine.os == 'none'"
+        }
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/quickjs/LICENSE"
+      ]
+    },
+    {
+      "name": "tinycc",
+      "commit": "34569171b0204e4805d597cc3d6342e49b7784a4",
+      "source": "https://github.com/frida-forks/tinycc.git",
+      "condition": " machine.arch in { 'x86', 'x86_64', 'arm', 'armbe8', 'armeabi', 'armhf', 'arm64', 'arm64e', 'arm64eoabi' } ",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        {
+          "id": "picolibc",
+          "when": "machine.is_freestanding"
+        },
+        {
+          "id": "compiler-rt",
+          "when": "machine.is_freestanding"
+        }
+      ],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/tinycc/COPYING"
+      ]
+    },
+    {
+      "name": "openssl",
+      "commit": "a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8",
+      "source": "https://github.com/frida-forks/openssl.git",
+      "condition": "not machine.is_freestanding",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [],
+      "options": [
+        "-Dcli=disabled",
+        {
+          "value": "-Dasm=disabled",
+          "when": "machine.config == 'mingw'"
+        }
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/openssl/LICENSE.build",
+        "licenses/frida-bundle/components/openssl/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "v8",
+      "commit": "f6d7f6610f2f21e2817ed180b72ea750a3f63ce8",
+      "source": "https://github.com/frida-forks/v8.git",
+      "condition": " machine.config != 'mingw' and machine.arch not in {'arm64be', 'arm64beilp32', 'armbe8'} and not machine.arch.startswith('mips') and not machine.arch.startswith('powerpc') and machine.os not in {'none', 'qnx'} and machine.config != 'prospero' and not machine.is_freestanding ",
+      "role": "Android SDK candidate, not proof of release binary linkage",
+      "dependencies": [
+        "zlib",
+        {
+          "id": "zlib",
+          "for_machine": "build"
+        }
+      ],
+      "options": [
+        "-Ddebug=false",
+        "-Dembedder_string=-frida",
+        "-Dsnapshot_compression=disabled",
+        "-Dpointer_compression=disabled",
+        "-Dcppgc_caged_heap=disabled"
+      ],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/v8/LICENSE.fdlibm",
+        "licenses/frida-bundle/components/v8/LICENSE.strongtalk",
+        "licenses/frida-bundle/components/v8/LICENSE.v8",
+        "licenses/frida-bundle/components/v8/LICENSE"
+      ]
+    },
+    {
+      "name": "libcxx",
+      "commit": "9301ff05c054596196491a388498c06a71e2a0cd",
+      "source": "https://github.com/frida-forks/libcxx.git",
+      "condition": "machine.is_apple and not machine.is_freestanding",
+      "role": "not Android by pinned condition",
+      "dependencies": [],
+      "options": [],
+      "notice_destinations": [
+        "licenses/frida-bundle/components/libcxx/LICENSE.md"
+      ]
+    }
+  ],
+  "java_bridge": {
+    "npm_git_head": "6ab2a63e4b02ab881f11ea06632cebea4b1b435e",
+    "npm_tarball": "https://registry.npmjs.org/frida-java-bridge/-/frida-java-bridge-7.0.13.tgz",
+    "npm_integrity": "sha512-YSyKjxbxKnSi3KSUy9vciOvTOuq0RRh9dkxzkQVEdfIIZlw20zE8D3Cq9eL2FDqUVj4YKas6Wf09kCjL5zbffg==",
+    "npm_integrity_matches_lockfile": true,
+    "archive_integrity_checked": true,
+    "direct_external_source_import": "buffer",
+    "polyfill_candidates": [
+      {
+        "name": "@frida/assert",
+        "version": "3.0.2",
+        "source": "https://registry.npmjs.org/@frida/assert/-/assert-3.0.2.tgz",
+        "archive_sha256": "27b33a3814c2ba74e448752f5852db009e738a68309d769d638c942e5bfb7eac",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/assert/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/base64-js",
+        "version": "2.0.3",
+        "source": "https://registry.npmjs.org/@frida/base64-js/-/base64-js-2.0.3.tgz",
+        "archive_sha256": "a6df62a8b3f75a4269095678c6343cd8ab01bdb4c340fa44cf1d403451e5f724",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/base64-js/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/buffer",
+        "version": "7.0.4",
+        "source": "https://registry.npmjs.org/@frida/buffer/-/buffer-7.0.4.tgz",
+        "archive_sha256": "2ea09d8f8b2e57a3f2a117d8a14fb2021aa28821e510a90796fbc5cd49140c44",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/buffer/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/crypto",
+        "version": "1.0.1",
+        "source": "https://registry.npmjs.org/@frida/crypto/-/crypto-1.0.1.tgz",
+        "archive_sha256": "c5c1fff0b2bc98e91f70b95fd5979413f14e91f6aa007586b8cc732925ea85cf",
+        "integrity_matches_lockfile": true,
+        "notice_files": [],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/diagnostics_channel",
+        "version": "1.0.0",
+        "source": "https://registry.npmjs.org/@frida/diagnostics_channel/-/diagnostics_channel-1.0.0.tgz",
+        "archive_sha256": "39b7a7f242c41e6fd3d418908ad286f44b974fa34ca0f63c9ba36a509410ae0b",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/diagnostics_channel/LICENSE.md"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/events",
+        "version": "4.0.4",
+        "source": "https://registry.npmjs.org/@frida/events/-/events-4.0.4.tgz",
+        "archive_sha256": "d8e538420905e50de48fdb5313a0ff858b68619e591cdc78c4d402be206d24ea",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/events/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/http",
+        "version": "4.0.2",
+        "source": "https://registry.npmjs.org/@frida/http/-/http-4.0.2.tgz",
+        "archive_sha256": "3cedc6ee7c6183342a1da73e1db6eb4fd0b0cfbe186721c766286b8d350e86bf",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/http/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/http-parser-js",
+        "version": "1.0.0",
+        "source": "https://registry.npmjs.org/@frida/http-parser-js/-/http-parser-js-1.0.0.tgz",
+        "archive_sha256": "a48d59dca27709b72b7b5068634f150a0c8d642b56c835b354bc984a13bd148d",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/http-parser-js/LICENSE.md"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/https",
+        "version": "1.0.0",
+        "source": "https://registry.npmjs.org/@frida/https/-/https-1.0.0.tgz",
+        "archive_sha256": "f0d3e1914b511bcb374b0eeb60f4e53d68cd1c20144953b358aabd4c244d3cae",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/https/LICENSE.md"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/ieee754",
+        "version": "2.0.2",
+        "source": "https://registry.npmjs.org/@frida/ieee754/-/ieee754-2.0.2.tgz",
+        "archive_sha256": "690c2fb186206abd4917e7c8c6139091b8cc469cc717e3495f47fa7f55e109c4",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/ieee754/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/net",
+        "version": "4.0.2",
+        "source": "https://registry.npmjs.org/@frida/net/-/net-4.0.2.tgz",
+        "archive_sha256": "c980b9ea56c8cde1c47f689804bc94fa09d32e15a0bfe4486b278ef49242e48e",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/net/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/os",
+        "version": "1.0.2",
+        "source": "https://registry.npmjs.org/@frida/os/-/os-1.0.2.tgz",
+        "archive_sha256": "483f4f73648db54dca39620335939826bd9ba247b3223b53b4c591fe35d9c767",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/os/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/path",
+        "version": "2.0.3",
+        "source": "https://registry.npmjs.org/@frida/path/-/path-2.0.3.tgz",
+        "archive_sha256": "79c480b42fdf8b3297f0dfc032f0c3f58a6c2c7678dec37ae456326dec264add",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/path/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/process",
+        "version": "1.2.1",
+        "source": "https://registry.npmjs.org/@frida/process/-/process-1.2.1.tgz",
+        "archive_sha256": "0598151a28638b5e9a4c8db47b234b9ebf9d6188de338396b243db278f17c2e9",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/process/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/punycode",
+        "version": "3.0.0",
+        "source": "https://registry.npmjs.org/@frida/punycode/-/punycode-3.0.0.tgz",
+        "archive_sha256": "a0aa827f61ea5898eb7253efc904378b38b6cce9622961730cbaeec7aef9717b",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/punycode/LICENSE-MIT.txt"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/querystring",
+        "version": "1.0.0",
+        "source": "https://registry.npmjs.org/@frida/querystring/-/querystring-1.0.0.tgz",
+        "archive_sha256": "1055ff70cabda6e81f6685e2d93519dcbae6cf2ecd41dd43e3afdd82990dd3cd",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/querystring/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/readable-stream",
+        "version": "4.1.3",
+        "source": "https://registry.npmjs.org/@frida/readable-stream/-/readable-stream-4.1.3.tgz",
+        "archive_sha256": "21cf57482a7193ca063ea598534509ee647999b61a53d9e8d85a858d2f70ff23",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/readable-stream/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/reserved-words",
+        "version": "1.0.0",
+        "source": "https://registry.npmjs.org/@frida/reserved-words/-/reserved-words-1.0.0.tgz",
+        "archive_sha256": "a46c84bb7b2ee4a197cd7b72a9b86efea84e774513aef7bd7a853ee5efd0a68a",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/reserved-words/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/rollup-plugin-node-polyfills",
+        "version": "3.0.1",
+        "source": "https://registry.npmjs.org/@frida/rollup-plugin-node-polyfills/-/rollup-plugin-node-polyfills-3.0.1.tgz",
+        "archive_sha256": "13eede6e6a9559a8f7fee1c65e9d5f2e3befe70368c5a8397a5958b0169d367e",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/rollup-plugin-node-polyfills/polyfills/zlib-lib/LICENSE",
+          "components/npm/@frida/rollup-plugin-node-polyfills/LICENSE.md"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/stream",
+        "version": "1.0.2",
+        "source": "https://registry.npmjs.org/@frida/stream/-/stream-1.0.2.tgz",
+        "archive_sha256": "a0caffdedea8afc8047a7f557d251b8b0eeeb29e8dcb9b8d4938482feca0cc1d",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/stream/LICENSE.md"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/string_decoder",
+        "version": "2.0.0",
+        "source": "https://registry.npmjs.org/@frida/string_decoder/-/string_decoder-2.0.0.tgz",
+        "archive_sha256": "e75d268aa86814cc7d08b51ec0e16bf87949f417c2ddc04ccb42fdbab03e80a5",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/string_decoder/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/timers",
+        "version": "3.0.0",
+        "source": "https://registry.npmjs.org/@frida/timers/-/timers-3.0.0.tgz",
+        "archive_sha256": "1d9bab660050c320093869181560f5452db461e191c4d97384ad4f441dfe154f",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/timers/LICENSE.md"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/tty",
+        "version": "1.0.0",
+        "source": "https://registry.npmjs.org/@frida/tty/-/tty-1.0.0.tgz",
+        "archive_sha256": "cdc20a5a81e0fbe8d1a011c056903a8f7d509e47afcde3f25119d3e12134a7c5",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/tty/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/url",
+        "version": "1.0.2",
+        "source": "https://registry.npmjs.org/@frida/url/-/url-1.0.2.tgz",
+        "archive_sha256": "728af447877d85534815c70e45ddc053566a864c691f2ec5f00e37589d2726ea",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/url/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/util",
+        "version": "1.0.3",
+        "source": "https://registry.npmjs.org/@frida/util/-/util-1.0.3.tgz",
+        "archive_sha256": "4022fba8164bfdd2e320ea6f8853a772d7e12328d81972e5d29aab19a6ae2a52",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/util/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "@frida/vm",
+        "version": "2.0.0",
+        "source": "https://registry.npmjs.org/@frida/vm/-/vm-2.0.0.tgz",
+        "archive_sha256": "a4dead29fb4c758baf25ef0697e9626f78bdbaf3254d432005e5480b34c94306",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/@frida/vm/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "frida-fs",
+        "version": "6.0.0",
+        "source": "https://registry.npmjs.org/frida-fs/-/frida-fs-6.0.0.tgz",
+        "archive_sha256": "1a3351dbccac1cbb752ca095e451f7e2c37787cecf055beaf8169670aa5fbe84",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/frida-fs/LICENSE.md"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "base64-js",
+        "version": "1.5.1",
+        "source": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz",
+        "archive_sha256": "b1b7a945b52685269083425216d6597e33d97bf21699d656e92fdb3eb5210a85",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/base64-js/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      },
+      {
+        "name": "ieee754",
+        "version": "1.2.1",
+        "source": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz",
+        "archive_sha256": "8ef14b9b397e339db89db97881fb714f49319d8f0eb1275901f45567b28f9dac",
+        "integrity_matches_lockfile": true,
+        "notice_files": [
+          "components/npm/ieee754/LICENSE"
+        ],
+        "inclusion": "candidate polyfill; exact tree-shaken inclusion not established"
+      }
+    ],
+    "source_archives": [
+      {
+        "source": "https://registry.npmjs.org/frida-java-bridge/-/frida-java-bridge-7.0.13.tgz",
+        "sha256": "0ae4e5393b5bf237ba7cfe23666248a7e6884cc9321ac0a77f073bcb30d951c0",
+        "destination": ".dependencies/compliance/frida/frida-java-bridge-7.0.13.tgz",
+        "role": "source archive cache; not packaged notice"
+      },
+      {
+        "source": "https://registry.npmjs.org/@frida/rollup-plugin-node-polyfills/-/rollup-plugin-node-polyfills-3.0.1.tgz",
+        "sha256": "13eede6e6a9559a8f7fee1c65e9d5f2e3befe70368c5a8397a5958b0169d367e",
+        "destination": ".dependencies/compliance/frida/rollup-plugin-node-polyfills-3.0.1.tgz",
+        "role": "source archive cache; not packaged notice"
+      },
+      {
+        "source": "https://files.pythonhosted.org/packages/source/f/frida-tools/frida_tools-14.13.2.tar.gz",
+        "sha256": "11545870e4439acf0a96e178f7aeb391cd7a88301834de1688f109961952cac8",
+        "destination": ".dependencies/compliance/frida/frida-tools-14.13.2.tar.gz",
+        "role": "source archive cache; not packaged notice"
+      },
+      {
+        "source": "https://codeload.github.com/frida/frida-tools/tar.gz/refs/tags/14.13.2",
+        "sha256": "31a8367794df722a168b7c14a63deb01a9c75098d8ae04fe2472e7bac3a96445",
+        "destination": ".dependencies/compliance/frida/frida-tools-14.13.2-git.tar.gz",
+        "role": "source archive cache; not packaged notice"
+      },
+      {
+        "source": "https://codeload.github.com/frida/frida-java-bridge/tar.gz/6ab2a63e4b02ab881f11ea06632cebea4b1b435e",
+        "sha256": "2da4ba68e8bc378220ac0a4e29b0b663f74d85d7e3170b8d4f8b9f00e1df48d4",
+        "destination": ".dependencies/compliance/frida/frida-java-bridge-6ab2a63.tar.gz",
+        "role": "source archive cache; not packaged notice"
+      },
+      {
+        "source": "https://codeload.github.com/frida/frida/tar.gz/refs/tags/17.31.0",
+        "sha256": "0559ab13bb6b109f659eb7c4d9141b3c042e4bf8c0b5b64ef53951086f76bb6d",
+        "destination": ".dependencies/compliance/frida/frida-17.31.0.tar.gz",
+        "role": "source archive cache; not packaged notice"
+      },
+      {
+        "source": "https://codeload.github.com/frida/frida-core/tar.gz/b9fcda74ace24d3b68a8841510f2f056cdc9f2bb",
+        "sha256": "9a5533fb9ece899798fd69381a8fd8a65ff5fa43139d12a284f3cd6ec6bd00fa",
+        "destination": ".dependencies/compliance/frida/frida-core-b9fcda7.tar.gz",
+        "role": "source archive cache; not packaged notice"
+      },
+      {
+        "source": "https://codeload.github.com/frida/frida-gum/tar.gz/0041efde7cab741610a72338f98b39bd396901f4",
+        "sha256": "03e4dbb6f130406df8abe6db7e9f6aacceecba52b7fff4c24688c67f7d4e8a5f",
+        "destination": ".dependencies/compliance/frida/frida-gum-0041efd.tar.gz",
+        "role": "source archive cache; not packaged notice"
+      }
+    ],
+    "rebuild_route": {
+      "status": "documented upstream route, not executed or byte-reproduced",
+      "source": "PyPI frida_tools-14.13.2.tar.gz contains bridges source inputs and releng; separately cached git tag archive and exact npm source tarball",
+      "inputs": [
+        "bridges/java.ts",
+        "bridges/package.json",
+        "bridges/package-lock.json",
+        "bridges/rollup.config.ts",
+        "bridges/tsconfig.json"
+      ],
+      "upstream_commands": [
+        "npm install",
+        "npm run build"
+      ],
+      "strict_lock_alternative": [
+        "npm ci",
+        "npm run build"
+      ],
+      "requirements": "Node.js >=18 per pinned meson.build; npm; exact Node/npm versions of wheel build unavailable",
+      "output": "bridges/java.js via Rollup IIFE name bridge, node polyfills, node resolve, TypeScript, terser ecma 2022",
+      "comparison_required": "Compare resulting java.js SHA-256 to b3e38898cfb44f0ceab6d6b6e03ac94620bcff3c7dfef73b0953bbc95ac0e4ee and record resolved inputs and tool versions. npm ci is a stricter candidate route, not an assertion of upstream build equivalence."
+    }
+  },
+  "unknowns": [
+    {
+      "id": "native-prebuilt-linkage",
+      "blocking": false,
+      "detail": "Exact release linker maps and byte-identical native rebuilds are unavailable. These are optional provenance assurance, not standalone license conditions. SDK deps.toml is an overinclusive candidate inventory; build configuration and component terms determine practical obligations."
+    },
+    {
+      "id": "native-nested-notices",
+      "blocking": true,
+      "detail": "Conservative top-level and source-header notices are supplied; nested SDK/vendor notices and any unexcepted copyleft source/relink obligations must be resolved from pinned upstream sources and build configuration. Exact compiled-file mapping is one possible assurance method, not itself a legal requirement. Gum runtime is in-tree in this pinned source, with its generator and Meson evidence retained."
+    },
+    {
+      "id": "java-minified-provenance",
+      "blocking": false,
+      "detail": "Superseded by the controlled byte-identical rebuild and emitted-module report in scripts/java-bridge-build.json. The original java_bridge source records below are retained unchanged for provenance; consult the separate report for current build status."
+    },
+    {
+      "id": "java-tree-shaken-polyfills",
+      "blocking": false,
+      "detail": "The separate controlled build report identifies rendered frida-java-bridge, @frida/buffer 7.0.4, @frida/base64-js 2.0.3 and @frida/ieee754 2.0.2 modules. Exact scoped package notices are included under components/npm/@frida. Other npm notices remain explicitly conservative candidates, not claims of emitted inclusion."
+    },
+    {
+      "id": "license-text-scope",
+      "blocking": true,
+      "detail": "Native wxWindows 3.1 paragraph 2 permits binary object-code distribution under one's own terms, subject to paragraph 3; it does not waive separately included LGPL/GPL components or cover minified JavaScript source automatically. Supply any applicable recipient-facing source and recombination materials. The reviewed licenses do not independently require exact linker maps or bit-identical builds. See DISTRIBUTION.md."
+    },
+    {
+      "id": "archive-downloads",
+      "blocking": false,
+      "detail": "Root and SDK declared Git-submodule traversals completed. Root traversal covers 19 unique repository/commit archives; SDK traversal covers 62, including pinned Chromium Gitiles archives. Full archive and notice provenance is in native_source_archives manifests. A private cache alone remains distinct from recipient-facing source delivery/recombination materials."
+    }
+  ],
+  "native_source_archives": {
+    "sdk_manifest": "licenses/frida-bundle/evidence/sdk-source-archives.json",
+    "sdk_archive_count": 38,
+    "sdk_notice_manifest": "licenses/frida-bundle/evidence/sdk-notice-files.json",
+    "sdk_notice_file_count": 162,
+    "recursive_declarations": "licenses/frida-bundle/evidence/sdk-submodules.json",
+    "root_recursive_notice_manifest": "licenses/frida-bundle/evidence/root-recursive-notices.json",
+    "root_recursive_unique_sources": 19,
+    "root_recursive_notice_files": 22,
+    "sdk_recursive_notice_manifest": "licenses/frida-bundle/evidence/sdk-recursive-notices.json",
+    "sdk_recursive_unique_sources": 62,
+    "sdk_recursive_notice_files": 170,
+    "recursive_acquisition_status": "Declared Git-submodule traversals completed; archives cached and notices collected without running downloaded code. Native regeneration/recombination route remains unbuilt and recipient-facing delivery conditional.",
+    "scope": "All pinned deps.toml candidate source archives and declared root/SDK Git-submodule archives downloaded without executing code. Includes tools and non-Android candidates conservatively. Recipient-facing corresponding-source delivery and usable regeneration/recombination instructions remain required where applicable; no native build has been exercised.",
+    "releng": {
+      "source": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+      "destination": ".dependencies/compliance/frida/releng-c710aeeb.tar.gz",
+      "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+    },
+    "base_library_license": {
+      "destination": "licenses/frida-bundle/components/frida/COPYING.LIB",
+      "source_archive": ".dependencies/compliance/frida/sdk/pkg-config-4696795673d1d3dec46b663df48f8cbf66461d14.tar.gz",
+      "source_path": "glib/COPYING",
+      "license": "GNU Library General Public License version 2, June 1991; incorporated by wxWindows 3.1"
+    },
+    "source_header_notices": [
+      "licenses/frida-bundle/components/frida-core/SOURCE-HEADERS.txt",
+      "licenses/frida-bundle/components/frida-gum/SOURCE-HEADERS.txt"
+    ]
+  },
+  "native_source_archive_requests": [
+    {
+      "source": "https://codeload.github.com/frida/frida/tar.gz/refs/tags/17.31.0",
+      "destination": ".dependencies/compliance/frida/frida-17.31.0.tar.gz",
+      "sha256": "0559ab13bb6b109f659eb7c4d9141b3c042e4bf8c0b5b64ef53951086f76bb6d",
+      "status": "downloaded source archive; cached, not executed; excludes recursive submodule contents"
+    },
+    {
+      "source": "https://codeload.github.com/frida/frida-core/tar.gz/b9fcda74ace24d3b68a8841510f2f056cdc9f2bb",
+      "destination": ".dependencies/compliance/frida/frida-core-b9fcda7.tar.gz",
+      "sha256": "9a5533fb9ece899798fd69381a8fd8a65ff5fa43139d12a284f3cd6ec6bd00fa",
+      "status": "downloaded source archive; cached, not executed; excludes recursive submodule contents"
+    },
+    {
+      "source": "https://codeload.github.com/frida/frida-gum/tar.gz/0041efde7cab741610a72338f98b39bd396901f4",
+      "destination": ".dependencies/compliance/frida/frida-gum-0041efd.tar.gz",
+      "sha256": "03e4dbb6f130406df8abe6db7e9f6aacceecba52b7fff4c24688c67f7d4e8a5f",
+      "status": "downloaded source archive; cached, not executed; excludes recursive submodule contents"
+    }
+  ],
+  "conservative_release_path": [
+    "Ship the supplied upstream and third-party notices with the exact supplied artifacts; preserve component copyright, license and disclaimer text. See DISTRIBUTION.md for bounded coverage and exceptions.",
+    "Resolve concrete unexcepted third-party copyleft source/relink obligations and nested notices, if applicable; a native linker map or byte-identical rebuild is optional assurance rather than a license-mandated prerequisite.",
+    "Use scripts/java-bridge-build.json for the verified Java rebuild and emitted scoped npm modules; retain source inputs and satisfy JavaScript source distribution terms independently of the native object-code exception.",
+    "Do not treat a private source cache as a recipient-facing source delivery mechanism where a component license requires delivery or an offer. Package source separately from the licenses directory when required."
+  ]
+}

@@ -1,0 +1,1039 @@
+[
+  {
+    "component": "ninja",
+    "archive_sha256": "f1697c5dc4b0d156f3063ae9fc005bbc92fde7ef4cb8c18926377c948f82498a",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/ninja/COPYING",
+        "sha256": "eb7e9ab9690124c5c9f42bdc81383d886a3dede26345b6ed15bbad7caf81f7ea",
+        "source_path": "COPYING"
+      }
+    ]
+  },
+  {
+    "component": "pkg-config",
+    "archive_sha256": "a7199634c06369e811c0b7fbc1cf0ef7d52e36724359f4ea538eaac0d66b3713",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/pkg-config/AUTHORS",
+        "sha256": "28b8e4097e7b6566c0f3055418ac00864d2162492b4ee1e770b2cfab49cd95b4",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/pkg-config/COPYING",
+        "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/pkg-config/glib/AUTHORS",
+        "sha256": "d4635e1b6975b421eab63cea9962254d61306f8575f17827b4332da9a7261db0",
+        "source_path": "glib/AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/pkg-config/glib/COPYING",
+        "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5",
+        "source_path": "glib/COPYING"
+      }
+    ]
+  },
+  {
+    "component": "vala",
+    "archive_sha256": "540fd9018aef7efe1d3c0fd6aed6a9f3acc10c6f1bb9a6162ec07412b9e87e10",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/vala/AUTHORS",
+        "sha256": "fdd2b1a69524bb7c5379cfa139278a9eb4ccc4a77a4342f6a1becee33338a395",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/vala/COPYING",
+        "sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+        "source_path": "COPYING"
+      }
+    ]
+  },
+  {
+    "component": "picolibc",
+    "archive_sha256": "95ac18b4b4c3e1201e4db47336931eecb3b504a7242bc51c2bbcf27ac0db7b72",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/picolibc/COPYING.picolibc",
+        "sha256": "552f9ae0e5717d3a0c28ff24db792971d1047d771992e40ea4d19b3d0042d78b",
+        "source_path": "COPYING.picolibc"
+      }
+    ]
+  },
+  {
+    "component": "compiler-rt",
+    "archive_sha256": "59653bbf6c4df1a8f315fed5423b9f330912ff07a6fc49a1008ce547261eb19a",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/compiler-rt/LICENSE.TXT",
+        "sha256": "1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d",
+        "source_path": "LICENSE.TXT"
+      }
+    ]
+  },
+  {
+    "component": "libiconv",
+    "archive_sha256": "34f985202726574eba75230b8c492a284d8f1a68e9aad6b98fde58d2234597e6",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libiconv/AUTHORS",
+        "sha256": "ed10ef2a01effb12849006d43262ffde5cf72a7d5423bbc8aa66fc6959774c0c",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libiconv/COPYING",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libiconv/COPYING.LIB",
+        "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+        "source_path": "COPYING.LIB"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libiconv/libcharset/AUTHORS",
+        "sha256": "ed10ef2a01effb12849006d43262ffde5cf72a7d5423bbc8aa66fc6959774c0c",
+        "source_path": "libcharset/AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libiconv/libcharset/COPYING.LIB",
+        "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+        "source_path": "libcharset/COPYING.LIB"
+      }
+    ]
+  },
+  {
+    "component": "zlib",
+    "archive_sha256": "c4d9efcb6558dd33a348413e3160f8170a712243b77a60147aa258f475ec21f7",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/zlib/LICENSE",
+        "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/zlib/LICENSE.build",
+        "sha256": "cb3101cb814ef48ae95cdbdb74ef44a335484f4e190837fc8df38e3c3c1f9361",
+        "source_path": "LICENSE.build"
+      },
+      {
+        "path": "licenses/frida-bundle/components/zlib/contrib/dotzlib/LICENSE_1_0.txt",
+        "sha256": "36266a8fd073568394cb81cdb2b124f7fdae2c64c1a7ed09db34b4d22efa2951",
+        "source_path": "contrib/dotzlib/LICENSE_1_0.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/zlib/contrib/minizip/LICENSE.Info-Zip",
+        "sha256": "fc686023047ce5ce3a18a9b8a777156f0e475929d3de06bac279f3c025d2b2ca",
+        "source_path": "contrib/minizip/LICENSE.Info-Zip"
+      }
+    ]
+  },
+  {
+    "component": "libffi",
+    "archive_sha256": "dddd3318a12f87f1ef4e763571c6ba439094691779cd3b08468067f6f784647f",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libffi/LICENSE",
+        "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libffi/LICENSE-BUILDTOOLS",
+        "sha256": "e67978cd18816c0cb7d29aaaacde7b7447402c2fb321a051698890a8eaedda94",
+        "source_path": "LICENSE-BUILDTOOLS"
+      }
+    ]
+  },
+  {
+    "component": "pcre2",
+    "archive_sha256": "b05a99698f2dab5c8535b6722d5418c8ff82077d02412047032a31224d376218",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/pcre2/AUTHORS.md",
+        "sha256": "412ace3355a4d6a4d835c350a7df172903811eafda7b13500dacf58429ee757e",
+        "source_path": "AUTHORS.md"
+      },
+      {
+        "path": "licenses/frida-bundle/components/pcre2/COPYING",
+        "sha256": "99272c55f3dcfa07a8a7e15a5c1a33096e4727de74241d65fa049fccfdd59507",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/pcre2/LICENCE.md",
+        "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811",
+        "source_path": "LICENCE.md"
+      },
+      {
+        "path": "licenses/frida-bundle/components/pcre2/LICENSE.build",
+        "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+        "source_path": "LICENSE.build"
+      },
+      {
+        "path": "licenses/frida-bundle/components/pcre2/cmake/COPYING-CMAKE-SCRIPTS",
+        "sha256": "c666ec2313dba24523ccad88f4c04ea4b24fad6545263a35b1d4ab2b08efe50a",
+        "source_path": "cmake/COPYING-CMAKE-SCRIPTS"
+      }
+    ]
+  },
+  {
+    "component": "selinux",
+    "archive_sha256": "97cc89bd26d623232233b1ad86fc9322fc00e663f1e80b577ee0cbdd32321090",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/selinux/LICENSE",
+        "sha256": "44bdcd6907872cfa80e0fbcc9851d6bec707c91beb1de0b7347f131f5542f300",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/checkpolicy/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "checkpolicy/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/dbus/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "dbus/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/gui/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "gui/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/libselinux/LICENSE",
+        "sha256": "86657b4c0fe868d7cbd977cb04c63b6c667e08fa51595a7bc846ad4bed8fc364",
+        "source_path": "libselinux/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/libsemanage/LICENSE",
+        "sha256": "e1c0890440efe31b6cd2ee2abf895eb917c787799f079133f5809414d90d5d60",
+        "source_path": "libsemanage/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/libsepol/LICENSE",
+        "sha256": "6095e9ffa777dd22839f7801aa845b31c9ed07f3d6bf8a26dc5d2dec8ccc0ef3",
+        "source_path": "libsepol/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/mcstrans/LICENSE",
+        "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670",
+        "source_path": "mcstrans/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/policycoreutils/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "policycoreutils/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/python/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "python/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/python/sepolgen/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "python/sepolgen/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/restorecond/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "restorecond/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/sandbox/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "sandbox/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/secilc/LICENSE",
+        "sha256": "35ed6be85f9297b649835058413706ef415d4dd38e2a743026a951b9c284bed4",
+        "source_path": "secilc/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/selinux/semodule-utils/LICENSE",
+        "sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994",
+        "source_path": "semodule-utils/LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "glib",
+    "archive_sha256": "9ddea1eede20d65f99e903c79a6e89e8f0b13c34cf0e147a807227810385eec6",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/glib/COPYING",
+        "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/docs/reference/AUTHORS",
+        "sha256": "b4f60a02b2b1f82764f8295b2eafbfcd4c33f596d70abcf5cb3c3623b1cfbc6d",
+        "source_path": "docs/reference/AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/docs/reference/COPYING",
+        "sha256": "b1ec1d0e5947f81e815d8771f7d4d90671a94bb10a42dc687fb566de461a57aa",
+        "source_path": "docs/reference/COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/gmodule/AUTHORS",
+        "sha256": "28073c8c65c072387b778ba00b6c24a2ff1b573ca4415e151aa91fab5a6454be",
+        "source_path": "gmodule/AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/gmodule/COPYING",
+        "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+        "source_path": "gmodule/COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/proxy-libintl-static/COPYING.LIB.txt",
+        "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5",
+        "source_path": "proxy-libintl-static/COPYING.LIB.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/AFL-2.0.txt",
+        "sha256": "7ecc7db84298adb05d2cf10339c63a5315a1c5c270a68d97d7d40a53b508ccde",
+        "source_path": "LICENSES/AFL-2.0.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/Apache-2.0.txt",
+        "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+        "source_path": "LICENSES/Apache-2.0.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/CC-BY-SA-3.0.txt",
+        "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+        "source_path": "LICENSES/CC-BY-SA-3.0.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/CC0-1.0.txt",
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "source_path": "LICENSES/CC0-1.0.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/GPL-2.0-or-later.txt",
+        "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+        "source_path": "LICENSES/GPL-2.0-or-later.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/LGPL-2.1-only.txt",
+        "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+        "source_path": "LICENSES/LGPL-2.1-only.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/LGPL-2.1-or-later.txt",
+        "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+        "source_path": "LICENSES/LGPL-2.1-or-later.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/LLVM-exception.txt",
+        "sha256": "e34c58338bd89d43e709e226610d8f32b3e3c47f4ad9a99a8dc1d4ac7842488e",
+        "source_path": "LICENSES/LLVM-exception.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/LicenseRef-old-glib-tests.txt",
+        "sha256": "fb261b2d5dbe76c4850f90da763210bc385e52428df6bbfd7b06295ac8a32914",
+        "source_path": "LICENSES/LicenseRef-old-glib-tests.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/MIT.txt",
+        "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0",
+        "source_path": "LICENSES/MIT.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib/LICENSES/MPL-1.1.txt",
+        "sha256": "6214f8b1300bb9f37b16ebc146f8f61af0187e0025042ff95c8b3030744a8795",
+        "source_path": "LICENSES/MPL-1.1.txt"
+      }
+    ]
+  },
+  {
+    "component": "elfutils",
+    "archive_sha256": "c68694018cdb941215b43bfaacfba8b1d6d5f9f47b46bb02aa112a540ca55ee0",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/elfutils/AUTHORS",
+        "sha256": "a12e829266d6f307c952720e80df170834f28f369e30753fae6568b7887ef90f",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/elfutils/AUTHORS.sh",
+        "sha256": "9569728d747af9e619a43a6b69f919e7bde5af898a94f35a72b4e453a2058a7d",
+        "source_path": "AUTHORS.sh"
+      },
+      {
+        "path": "licenses/frida-bundle/components/elfutils/COPYING",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/elfutils/COPYING-GPLV2",
+        "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+        "source_path": "COPYING-GPLV2"
+      },
+      {
+        "path": "licenses/frida-bundle/components/elfutils/COPYING-LGPLV3",
+        "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+        "source_path": "COPYING-LGPLV3"
+      },
+      {
+        "path": "licenses/frida-bundle/components/elfutils/doc/COPYING-GFDL",
+        "sha256": "62b0aef0fcad4d041e9de52278b2dcbbf999fe0650fa162f37a25cfd969cf4dd",
+        "source_path": "doc/COPYING-GFDL"
+      }
+    ]
+  },
+  {
+    "component": "libdwarf",
+    "archive_sha256": "f5497492bac0eba7737ccb4234ba27d925d1e85ad118134f950a2f3ba186350a",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libdwarf/AUTHORS",
+        "sha256": "518aaf3254c84d4f1092b1e96b1c49b2609b85c0a9310172bcb11ed98bad96c9",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libdwarf/COPYING",
+        "sha256": "ec11b68103f6c30e627f937e1c4ea2fc7bac8a812d6966ae9c64d0671bd3cf25",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libdwarf/src/bin/dwarfdump/COPYING",
+        "sha256": "c5823f82588f8f97f14a21f4543fcbe11f1956c2a9ee62cda938913cc786da6f",
+        "source_path": "src/bin/dwarfdump/COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libdwarf/src/bin/dwarfgen/COPYING",
+        "sha256": "23e18e840a99a4711fa51860c1523f7bed3f716d6ace9a9c0b3961bf3dafe5a5",
+        "source_path": "src/bin/dwarfgen/COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libdwarf/src/lib/libdwarf/COPYING",
+        "sha256": "fab92642daf08150eddef71ae987792e4700c25a8d0f6e629a4c458d855cae3c",
+        "source_path": "src/lib/libdwarf/COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libdwarf/src/lib/libdwarfp/COPYING",
+        "sha256": "fab92642daf08150eddef71ae987792e4700c25a8d0f6e629a4c458d855cae3c",
+        "source_path": "src/lib/libdwarfp/COPYING"
+      }
+    ]
+  },
+  {
+    "component": "libbpf",
+    "archive_sha256": "0594d2806fbc4b1aecd6c1d589d1dded66c6957ee1b4b1cce306724326c304ef",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libbpf/LICENSE",
+        "sha256": "270472dd1702129178b8442e21804128d29d4cb7cfa3b8fea3ef4156b1a47c9d",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libbpf/LICENSE.BSD-2-Clause",
+        "sha256": "e1638b9a0c68ca90fad3df1d6b4e430804d2fbdc15e58d02cffddfae38953bbf",
+        "source_path": "LICENSE.BSD-2-Clause"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libbpf/LICENSE.LGPL-2.1-only",
+        "sha256": "fe482a156acd576ecc147de2b0bee8e97b7adb461afb11efaf4022b9e8e9a229",
+        "source_path": "LICENSE.LGPL-2.1-only"
+      }
+    ]
+  },
+  {
+    "component": "xz",
+    "archive_sha256": "ff7d8a24fbeb57499461852234591f656dd72434e42561b4a3b11ce35c394d35",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/xz/AUTHORS",
+        "sha256": "01e6df90d71d591f4307db3f397a5a4fac93b18533f5a3862156f1a0a7dc8610",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/xz/COPYING",
+        "sha256": "616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/xz/COPYING.0BSD",
+        "sha256": "0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1",
+        "source_path": "COPYING.0BSD"
+      },
+      {
+        "path": "licenses/frida-bundle/components/xz/COPYING.GPLv2",
+        "sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+        "source_path": "COPYING.GPLv2"
+      },
+      {
+        "path": "licenses/frida-bundle/components/xz/COPYING.GPLv3",
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "source_path": "COPYING.GPLv3"
+      },
+      {
+        "path": "licenses/frida-bundle/components/xz/COPYING.LGPLv2.1",
+        "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95",
+        "source_path": "COPYING.LGPLv2.1"
+      },
+      {
+        "path": "licenses/frida-bundle/components/xz/LICENSE.build",
+        "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+        "source_path": "LICENSE.build"
+      },
+      {
+        "path": "licenses/frida-bundle/components/xz/build-aux/license-check.sh",
+        "sha256": "2b3fa1d23cb2ab084f3d919908159473cc0e1eed059d106e2a2857c0ec8af98a",
+        "source_path": "build-aux/license-check.sh"
+      }
+    ]
+  },
+  {
+    "component": "brotli",
+    "archive_sha256": "b2e613b582a3299921d7179f55c4a1ec03100ea7abf75060e98037181e6e8a4a",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/brotli/LICENSE",
+        "sha256": "3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94",
+        "source_path": "LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "lzfse",
+    "archive_sha256": "5574b75c0e567582f5d138bfc13865a408516f1b932a4c241c2878c89cb7c006",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/lzfse/LICENSE",
+        "sha256": "2a20082c2219edbbdb2e862a0566ba4f762a564ade7c04b09250ae4464bc4b32",
+        "source_path": "LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "minizip-ng",
+    "archive_sha256": "f4816121b7d61ab417ccf09eb835b007fca48171ec90d2661352bd030c666976",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/minizip-ng/LICENSE",
+        "sha256": "675181c03fc1302a1c8554c00f7be9bb420c5dbc9dcc2013433cec144413de03",
+        "source_path": "LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "sqlite",
+    "archive_sha256": "1ed692bf147cd7c629119f54bf3f7a5087d61bdf208271e9184c5938f06ab7e7",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/sqlite/PUBLIC-DOMAIN.txt",
+        "source_path": "sqlite3.c"
+      }
+    ]
+  },
+  {
+    "component": "libunwind",
+    "archive_sha256": "970d0b188eefe3641d3037a482ad4748de30001528259c6da169f0672fa0ae82",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libunwind/COPYING",
+        "sha256": "6a0dbbdaec2b3136b7bf045586f4212bdf74e7af688bf9dfe9154607cf5ec156",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libunwind/LICENSE",
+        "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d",
+        "source_path": "LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "glib-networking",
+    "archive_sha256": "3b0a06ade0686671ca00a291a02f6bfb48f411ce11a036a05afb2bac77e754a7",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/glib-networking/COPYING",
+        "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/glib-networking/LICENSE_EXCEPTION",
+        "sha256": "85685a53e87aa7d3a70016856b646ad1b09c8e636295241f9f7c2d55cd7f05ce",
+        "source_path": "LICENSE_EXCEPTION"
+      }
+    ]
+  },
+  {
+    "component": "libnice",
+    "archive_sha256": "f2d779d1ecc0aab773f32eede420c024c9a95b707fbccd09da38c7bd6eb9e60e",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libnice/AUTHORS",
+        "sha256": "d72eb6fa9d5e93abb11d13b6c6f04fda2ba183d0705e703887cda243f6f1eead",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libnice/COPYING",
+        "sha256": "e5504e5ffe894870ea1a652df957a120ead9c3f9a5e9d314ca41ba06f2d72024",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libnice/COPYING.LGPL",
+        "sha256": "a9bdde5616ecdd1e980b44f360600ee8783b1f99b8cc83a2beb163a0a390e861",
+        "source_path": "COPYING.LGPL"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libnice/COPYING.MPL",
+        "sha256": "3b3c75ae6c663c4f93987647eb5463d33dc1602a1aded3ac479773f2c3928e3a",
+        "source_path": "COPYING.MPL"
+      }
+    ]
+  },
+  {
+    "component": "libusb",
+    "archive_sha256": "e759fb9d38f01d01029324a7ce0a129cd0835a010da3aebd67db9c453d124f85",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libusb/AUTHORS",
+        "sha256": "27fd82b016838197d5276ba98d2187ed5a1ad0e171767322f356f0a9f6395941",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libusb/COPYING",
+        "sha256": "36b6d3fa47916943fd5fec313c584784946047ec1337a78b440e5992cb595f89",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libusb/LICENSE.build",
+        "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+        "source_path": "LICENSE.build"
+      }
+    ]
+  },
+  {
+    "component": "lwip",
+    "archive_sha256": "50440a5a83213b036a6f182bd7728ecd8a843c235ee9e3669e005846b5592213",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/lwip/COPYING",
+        "sha256": "ef4aac92e05e87cd1cdc140870ed52206ba03d4a7fe46c1e11d7ffa6c87d252b",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/lwip/contrib/apps/LwipMibCompiler/SharpSnmpLib/license.txt",
+        "sha256": "ef1f7505cfdff240e72602bc50ef1cdba37c681c84611cdf30e4371320c70942",
+        "source_path": "contrib/apps/LwipMibCompiler/SharpSnmpLib/license.txt"
+      }
+    ]
+  },
+  {
+    "component": "usrsctp",
+    "archive_sha256": "24ce47a55f325783b191d46396ff3cf786372bee3ab1742c49cc603161c08dd8",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/usrsctp/LICENSE.md",
+        "sha256": "fa53711b25af4b9a9b8dadfea3cb38166ec4b96760c8d62b284055554537d9ef",
+        "source_path": "LICENSE.md"
+      }
+    ]
+  },
+  {
+    "component": "libgee",
+    "archive_sha256": "79293c2b1b52351c13d69bb3acdb875fe761b3f2351625ae700f126309986b95",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libgee/AUTHORS",
+        "sha256": "b1f6a64763debb62e9deb22cfe7272e1141bd43cdf2da2d92838535201beda93",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libgee/COPYING",
+        "sha256": "5df07007198989c622f5d41de8d703e7bef3d0e79d62e24332ee739a452af62a",
+        "source_path": "COPYING"
+      }
+    ]
+  },
+  {
+    "component": "json-glib",
+    "archive_sha256": "16a8e0f76878b11dd5293b3e95cc5ce1009e78c20f81363ed50f9938276aff93",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/json-glib/COPYING",
+        "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/json-glib/LICENSES/CC0-1.0.txt",
+        "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "source_path": "LICENSES/CC0-1.0.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/json-glib/LICENSES/LGPL-2.1-or-later.txt",
+        "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+        "source_path": "LICENSES/LGPL-2.1-or-later.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/json-glib/LICENSES/MIT.txt",
+        "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0",
+        "source_path": "LICENSES/MIT.txt"
+      }
+    ]
+  },
+  {
+    "component": "libpsl",
+    "archive_sha256": "6f84d5b713b1b806ef0eaa978148424d5022dc1777968c3a49813e83d8a7e62d",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libpsl/AUTHORS",
+        "sha256": "f8583862f775c397643c7eac9c6645abfdd3f6d2918311e35f0fba719f8fa818",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libpsl/COPYING",
+        "sha256": "e7c9f0d8498d28a360a7e8293ea70fd7bd952955b636938322c13d60a03b5a45",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libpsl/LICENSE",
+        "sha256": "e7c9f0d8498d28a360a7e8293ea70fd7bd952955b636938322c13d60a03b5a45",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libpsl/src/LICENSE.chromium",
+        "sha256": "1d7f52747a9169751cdf2641a8299c0098e9ecdf9429296ffd55bdb14c9ed5b3",
+        "source_path": "src/LICENSE.chromium"
+      }
+    ]
+  },
+  {
+    "component": "libxml2",
+    "archive_sha256": "c665d2df47a5204dafcce5c9a7c834a0f07442107a6979f71c5705d876c66df3",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libxml2/Copyright",
+        "sha256": "5d4873884a890122a4b9b20ad56ac6f7da1d796a5bfcf04a427970ac96217626",
+        "source_path": "Copyright"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libxml2/result/html-tokenizer/NOTICE",
+        "sha256": "d6a2cb265a0a249a234b89eeffa7f316ebe5bff546672a0a2b1a861dd2238460",
+        "source_path": "result/html-tokenizer/NOTICE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libxml2/test/html-tokenizer/NOTICE",
+        "sha256": "d6a2cb265a0a249a234b89eeffa7f316ebe5bff546672a0a2b1a861dd2238460",
+        "source_path": "test/html-tokenizer/NOTICE"
+      }
+    ]
+  },
+  {
+    "component": "ngtcp2",
+    "archive_sha256": "fff370e02dda8ddf1e6cf774d0168958829d2251078a944533cec81aa266995c",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/ngtcp2/AUTHORS",
+        "sha256": "e934ef5660872a6172cc2481b8545148dd278bd2389008ee3ea1122c00336d99",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/ngtcp2/COPYING",
+        "sha256": "542dd526d2ea23565f0571cc68df6f05ed11248a90ff0f32de19d8ba589db513",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/ngtcp2/third-party/http-parser/AUTHORS",
+        "sha256": "d1a15fcf0453796ee31e900dd5edff35ae86fb6ae4375c2afda8bde0f6fd2f03",
+        "source_path": "third-party/http-parser/AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/ngtcp2/third-party/http-parser/LICENSE-MIT",
+        "sha256": "2996a1c43ee757f9c997a829d82bdd584052323e73cf02ff8126c6fbd95c2d87",
+        "source_path": "third-party/http-parser/LICENSE-MIT"
+      }
+    ]
+  },
+  {
+    "component": "nghttp2",
+    "archive_sha256": "d4b67963cdcdcff894e7d6b33c88dccdb97ef2ecb6e0ad16761677b32e11f1d4",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/nghttp2/AUTHORS",
+        "sha256": "f626fcc7413bc00c930ec8e4e62dcd9fe2485be141f503f7ce03ddc0ef4d341c",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/nghttp2/COPYING",
+        "sha256": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/nghttp2/LICENSE",
+        "sha256": "f0518afc0a555337bac2f0fb37d33cdee6111983da69aaa504a1876beeddfde0",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/nghttp2/doc/_exts/rubydomain/LICENSE.rubydomain",
+        "sha256": "2dee6027d254030e382dd8e9f0f1b4ac2c186bd409c85ca2bef80d38b4da283c",
+        "source_path": "doc/_exts/rubydomain/LICENSE.rubydomain"
+      },
+      {
+        "path": "licenses/frida-bundle/components/nghttp2/third-party/llhttp/LICENSE",
+        "sha256": "628168d68bb5a8a17e0bbefb3bd74e326e1edc20583d76f52f457c82c921867d",
+        "source_path": "third-party/llhttp/LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "libsoup",
+    "archive_sha256": "5354de2f9ffbe416295b95879bcf7c0efd2f6cb266ad87f445a4b36c18bd6cc0",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libsoup/AUTHORS",
+        "sha256": "f8776285b4556368878a1b903a1f0e6d6cee342284961562a7716a2dacc28321",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/libsoup/COPYING",
+        "sha256": "b7993225104d90ddd8024fd838faf300bea5e83d91203eab98e29512acebd69c",
+        "source_path": "COPYING"
+      }
+    ]
+  },
+  {
+    "component": "capstone",
+    "archive_sha256": "eea8f5a8bcc19737aff017091085c1a3222bc455669d5925a977c74646663cc9",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/capstone/LICENSE.TXT",
+        "sha256": "65e9ed46a59976eda8f5bd1ea79a680dea38dd299c760bc9a8d87a764ef5029b",
+        "source_path": "LICENSE.TXT"
+      },
+      {
+        "path": "licenses/frida-bundle/components/capstone/LICENSE_LLVM.TXT",
+        "sha256": "dfdca2d7fdbabfd937f9dc41b7f61647b0e6cb1f9ee767ecb4520f979ebe91da",
+        "source_path": "LICENSE_LLVM.TXT"
+      },
+      {
+        "path": "licenses/frida-bundle/components/capstone/bindings/python/LICENSE.TXT",
+        "sha256": "65e9ed46a59976eda8f5bd1ea79a680dea38dd299c760bc9a8d87a764ef5029b",
+        "source_path": "bindings/python/LICENSE.TXT"
+      },
+      {
+        "path": "licenses/frida-bundle/components/capstone/suite/regress/LICENSE",
+        "sha256": "2b16ef2d08597fccc3ffa8a8872e387e4b08e333e11b29c0bbb24f9d2167ac41",
+        "source_path": "suite/regress/LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "quickjs",
+    "archive_sha256": "704d627a515edfdd22e797006f9f5faf26943f67b02588c5bf8f140019849348",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/quickjs/LICENSE",
+        "sha256": "598fd7fc928e4350abce36e337ba5a1346923c5c692f5be92c3d8e29ddd7c18d",
+        "source_path": "LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "tinycc",
+    "archive_sha256": "03ad2551dfcdaaef25dfdc3562f2a5b1d3705db46d22146ca92f94985a0d09d3",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/tinycc/COPYING",
+        "sha256": "512d2d21b6b3384ba64781abb0208a1b87740bc31e2df48e2b206ddb7e4d5779",
+        "source_path": "COPYING"
+      },
+      {
+        "path": "licenses/frida-bundle/components/tinycc/tests/tests2/LICENSE",
+        "sha256": "9aedc94c459a3774eacbb88452c7f7816010a06d8bef776c93d2e4fac91fd3ca",
+        "source_path": "tests/tests2/LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "openssl",
+    "archive_sha256": "d7afb0aafd09e3d0c1b919bc97c8a71e9f17b7a81c19732c4e29b390888412bd",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/openssl/AUTHORS.md",
+        "sha256": "b9f638dfc06b59c2d3b808186c3b30f713805a5db390f5b77b1703ac58acb83e",
+        "source_path": "AUTHORS.md"
+      },
+      {
+        "path": "licenses/frida-bundle/components/openssl/LICENSE.build",
+        "sha256": "7939f4c45423cec4a18236ad0a88570e33508dd7462e07b1038001f90ece65fb",
+        "source_path": "LICENSE.build"
+      },
+      {
+        "path": "licenses/frida-bundle/components/openssl/LICENSE.txt",
+        "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+        "source_path": "LICENSE.txt"
+      },
+      {
+        "path": "licenses/frida-bundle/components/openssl/external/perl/Text-Template-1.56/LICENSE",
+        "sha256": "9837f05336ef3cbacb6a96e1672a0426d81ad01191f214b8d48e22ca62338181",
+        "source_path": "external/perl/Text-Template-1.56/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/openssl/util/perl/OpenSSL/copyright.pm",
+        "sha256": "04213b69dbebc8ba0dd8a6216af1d9422f9b63619c1cf2f1d8aa107b83bbb608",
+        "source_path": "util/perl/OpenSSL/copyright.pm"
+      }
+    ]
+  },
+  {
+    "component": "v8",
+    "archive_sha256": "b5599f804abb663588c7746416f1419a75cbae68a5f2c3cf23fa3fbbb14243b6",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/v8/AUTHORS",
+        "sha256": "a31b3b18c81cffe804e83ebc8c35d5d8f601a0806649f4ee28140b8a15102351",
+        "source_path": "AUTHORS"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/LICENSE",
+        "sha256": "6ab33af8774a0f396ee3aeeb761e3229057682d6f9fa7f572e390c2cb3a6e509",
+        "source_path": "LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/LICENSE.fdlibm",
+        "sha256": "e7115e18444dae09d17f361ddc365fb1d342640fe500796209c63f7c80dfae10",
+        "source_path": "LICENSE.fdlibm"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/LICENSE.strongtalk",
+        "sha256": "6a585a9f466654abc8fc0829d56b1bc987e3a073d31faa03bba37d33640a23cd",
+        "source_path": "LICENSE.strongtalk"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/LICENSE.v8",
+        "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+        "source_path": "LICENSE.v8"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/src/compiler/turboshaft/copying-phase.cc",
+        "sha256": "8050804c21e9547da764741ae0aa9b8a3fb8df1f7a24c8ba5f94e7fa7e3564d9",
+        "source_path": "src/compiler/turboshaft/copying-phase.cc"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/src/compiler/turboshaft/copying-phase.h",
+        "sha256": "c490132c100558fabfa06e785a0c87dad35bc864e7bee4c6e2e05af5d41879dc",
+        "source_path": "src/compiler/turboshaft/copying-phase.h"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/test/js-perf-test/SixSpeed/LICENSE.sixspeed",
+        "sha256": "f915aef5cdb93903ae8850c4a1efb638ee1195b1380b6e446a583c1d0eef3ff7",
+        "source_path": "test/js-perf-test/SixSpeed/LICENSE.sixspeed"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/test/mjsunit/third_party/object-keys/LICENSE",
+        "sha256": "b5e27ca8c92bf5748046345e3c5621a97542abd931ad5870b2057c4e20e2ece8",
+        "source_path": "test/mjsunit/third_party/object-keys/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/test/mjsunit/third_party/regexp-pcre/LICENSE",
+        "sha256": "f55e9e4ba1ce2ae3b0f21577d9dfd3cea376123cb69e444b891f2f0fc1f9069a",
+        "source_path": "test/mjsunit/third_party/regexp-pcre/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/test/wasm-js/third_party/LICENSE.testharness",
+        "sha256": "5a7b465d39b5e018bc40cc34162176269f7c476989cb4dbcf0ec0b81701545a7",
+        "source_path": "test/wasm-js/third_party/LICENSE.testharness"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/colorama/LICENSE",
+        "sha256": "15137d6c822e3ab097093a33c3a39a9df699f373f6438867ad534ff60762a947",
+        "source_path": "third_party/colorama/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/disarm/LICENSE",
+        "sha256": "4f576036de0aef8e65f1909c2b08411902cd6de1f3b9d35e0cfe9c223aac2155",
+        "source_path": "third_party/disarm/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/fadec/LICENSE",
+        "sha256": "859902e8fdb8978c08ddd9b3fd62f9b704f88fc8a696f7bfd451d54bfcd579dc",
+        "source_path": "third_party/fadec/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/fp16/LICENSE",
+        "sha256": "c91377adafa2f498211a4fe017788e20c38892124673860f068f2919c289193d",
+        "source_path": "third_party/fp16/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/highway/LICENSE",
+        "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+        "source_path": "third_party/highway/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/inspector_protocol/LICENSE",
+        "sha256": "450ebb9e9e50c2809d9ca581931fc8946d8d5aa0c8c35aae9ac471342fe4a88e",
+        "source_path": "third_party/inspector_protocol/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/jsoncpp/LICENSE",
+        "sha256": "76c45ece83a26117f86f4e349e7df118708e061e87225328fb478ce1e8b3eb86",
+        "source_path": "third_party/jsoncpp/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/rapidhash-v8/LICENSE",
+        "sha256": "db672df7faf793fbe28b8074fdd10822363e1525816b45c9627754885de842b0",
+        "source_path": "third_party/rapidhash-v8/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/re2/LICENSE",
+        "sha256": "6040cda75d90b1738292a631d89934c411ef7ffd543c4d6a1b7edfc8edf29449",
+        "source_path": "third_party/re2/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/siphash/LICENSE",
+        "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673",
+        "source_path": "third_party/siphash/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/utf8-decoder/LICENSE",
+        "sha256": "3f712e5fbdfdbd5ee7d9b8c8152580220df55de47f4eba2f26c95c4de19ad096",
+        "source_path": "third_party/utf8-decoder/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/v8/builtins/LICENSE",
+        "sha256": "b9a6d9320b8f2693e8d41e496ce56caadacaddcca9be2a64a61749278f425cf2",
+        "source_path": "third_party/v8/builtins/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/v8/codegen/LICENSE",
+        "sha256": "17e4f539024be2749ee729d1e2f01d24cef12ece8c9bf18e91a4349be29c80bf",
+        "source_path": "third_party/v8/codegen/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/valgrind/LICENSE",
+        "sha256": "ebf25b8ce59c9e8883acd1ca75b6fc121937ca034f666c4077d2be739d2e1622",
+        "source_path": "third_party/valgrind/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/vtune/LICENSE",
+        "sha256": "02aea3ade0c02470335987f7d93ffaed877bcefc8414a416e2e548665bb0bfd0",
+        "source_path": "third_party/vtune/LICENSE"
+      },
+      {
+        "path": "licenses/frida-bundle/components/v8/third_party/wasm-api/LICENSE",
+        "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "source_path": "third_party/wasm-api/LICENSE"
+      }
+    ]
+  },
+  {
+    "component": "libcxx",
+    "archive_sha256": "5731e083f6cc608ab2c917111bcbb62948008be3700bf0cb748fc5cd30b85848",
+    "notice_files": [
+      {
+        "path": "licenses/frida-bundle/components/libcxx/LICENSE.md",
+        "sha256": "e16c7187097fc07f3573900bb64b8484231b615a9cb91153d7506d9416cd257c",
+        "source_path": "LICENSE.md"
+      }
+    ]
+  }
+]

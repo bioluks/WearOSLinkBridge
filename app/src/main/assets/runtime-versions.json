@@ -1,0 +1,17 @@
+{
+  "fridaVersion": "17.31.0",
+  "source": "https://github.com/frida/frida/releases/tag/17.31.0",
+  "assets": {
+    "injectors/arm64-v8a.xz": "f5ecdc62b4574628a6bf9e0a3c567ff4deb2077f6e427043c36753da79d9ca37",
+    "injectors/x86_64.xz": "66160c91b642f05370074f9737045bd1c9c03e36cf3ac143e744f1837329181e"
+  },
+  "javaBridge": {
+    "distribution": "frida-tools",
+    "version": "14.13.2",
+    "wheelSha256": "98c43665a08702c2d100bd942ab0356602481f99767fe9fa398aa423f5814db6",
+    "path": "frida_tools/bridges/java.js",
+    "sha256": "b3e38898cfb44f0ceab6d6b6e03ac94620bcff3c7dfef73b0953bbc95ac0e4ee"
+  },
+  "libxposedApi": "io.github.libxposed:api:102.0.0",
+  "adbLibrary": "com.github.MuntashirAkon:libadb-android:3.1.1"
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "status": "byte-identical-upstream-rebuild",
+  "node": "26.12.1",
+  "npm": "11.20.0",
+  "upstream": "frida-tools 14.13.2 bridges/package-lock.json",
+  "lock_sha256": "1ac865806ff7ccd192994e7b42f62b49420e046912794b7b8376838b18bb2371",
+  "asset_sha256": "b3e38898cfb44f0ceab6d6b6e03ac94620bcff3c7dfef73b0953bbc95ac0e4ee",
+  "script": "scripts/rebuild-java-bridge.sh",
+  "modules": [
+    {
+      "id": "java.ts",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/@frida/base64-js/index.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/@frida/buffer/index.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/@frida/ieee754/index.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/index.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/alloc.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/android.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/api.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/class-factory.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/class-model.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/env.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/jvm.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/jvmti.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/lru.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/machine-code.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/memoize.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/mkdex.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/result.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/types.js",
+      "rendered": true
+    },
+    {
+      "id": "node_modules/frida-java-bridge/lib/vm.js",
+      "rendered": true
+    }
+  ],
+  "warnings": [
+    "Upstream TypeScript plugin emits TS2349 declarations warnings; emitted bundle exactly matches pinned upstream wheel asset."
+  ]
+}

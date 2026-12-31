@@ -1,0 +1,42 @@
+[
+  {
+    "component": "libiconv",
+    "path": ".gitmodules",
+    "gitmodules": "[subcheckout \"gnulib\"]\n\turl = git://git.savannah.gnu.org/gnulib.git\n\tpath = gnulib\n"
+  },
+  {
+    "component": "pcre2",
+    "path": ".gitmodules",
+    "gitmodules": "[submodule \"deps/sljit\"]\n\tpath = deps/sljit\n\turl = https://github.com/zherczeg/sljit.git\n"
+  },
+  {
+    "component": "glib",
+    "path": ".gitmodules",
+    "gitmodules": "[submodule \"subprojects/gvdb\"]\n\tpath = subprojects/gvdb\n\turl = ../../GNOME/gvdb.git\n\tbranch = 2b42fc75f09dbe1cd1057580b5782b08f2dcb400\n\tshallow = true\n"
+  },
+  {
+    "component": "libpsl",
+    "path": ".gitmodules",
+    "gitmodules": "[submodule \"list\"]\n\tpath = list\n\turl = https://github.com/publicsuffix/list\n"
+  },
+  {
+    "component": "ngtcp2",
+    "path": ".gitmodules",
+    "gitmodules": "[submodule \"tests/munit\"]\n\tpath = tests/munit\n\turl = https://github.com/ngtcp2/munit\n[submodule \"third-party/urlparse\"]\n\tpath = third-party/urlparse\n\turl = https://github.com/ngtcp2/urlparse\n"
+  },
+  {
+    "component": "nghttp2",
+    "path": ".gitmodules",
+    "gitmodules": "[submodule \"third-party/mruby\"]\n\tpath = third-party/mruby\n\turl = https://github.com/mruby/mruby\n[submodule \"third-party/neverbleed\"]\n\tpath = third-party/neverbleed\n\turl = https://github.com/tatsuhiro-t/neverbleed.git\n\tbranch = nghttp2\n[submodule \"tests/munit\"]\n\tpath = tests/munit\n\turl = https://github.com/ngtcp2/munit\n[submodule \"third-party/urlparse\"]\n\tpath = third-party/urlparse\n\turl = https://github.com/ngtcp2/urlparse\n"
+  },
+  {
+    "component": "v8",
+    "path": ".gitmodules",
+    "gitmodules": "[submodule \"third_party/abseil-cpp/src\"]\n\tpath = third_party/abseil-cpp/src\n\turl = https://github.com/abseil/abseil-cpp.git\n[submodule \"third_party/simdutf/src\"]\n\tpath = third_party/simdutf/src\n\turl = https://chromium.googlesource.com/chromium/src/third_party/simdutf\n[submodule \"third_party/highway/src\"]\n\tpath = third_party/highway/src\n\turl = https://github.com/google/highway.git\n[submodule \"third_party/dragonbox/src\"]\n\tpath = third_party/dragonbox/src\n\turl = https://github.com/jk-jeon/dragonbox.git\n[submodule \"third_party/fast_float/src\"]\n\tpath = third_party/fast_float/src\n\turl = https://github.com/fastfloat/fast_float.git\n[submodule \"third_party/fp16/src\"]\n\tpath = third_party/fp16/src\n\turl = https://github.com/Maratyszcza/FP16.git\n[submodule \"third_party/jinja2\"]\n\tpath = third_party/jinja2\n\turl = https://chromium.googlesource.com/chromium/src/third_party/jinja2.git\n[submodule \"third_party/markupsafe\"]\n\tpath = third_party/markupsafe\n\turl = https://chromium.googlesource.com/chromium/src/third_party/markupsafe.git\n[submodule \"third_party/zlib\"]\n\tpath = third_party/zlib\n\turl = https://chromium.googlesource.com/chromium/src/third_party/zlib.git\n[submodule \"third_party/llvm-libc/src\"]\n\tpath = third_party/llvm-libc/src\n\turl = https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libc.git\n"
+  },
+  {
+    "component": "libcxx",
+    "path": ".gitmodules",
+    "gitmodules": "[submodule \"libcxx\"]\n\tpath = libcxx\n\turl = https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxx.git\n[submodule \"libcxxabi\"]\n\tpath = libcxxabi\n\turl = https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxxabi.git\n[submodule \"llvm-libc\"]\n\tpath = llvm-libc\n\turl = https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libc.git\n"
+  }
+]

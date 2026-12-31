@@ -1,0 +1,268 @@
+[
+  {
+    "component": "ninja",
+    "source": "https://codeload.github.com/frida-forks/ninja/tar.gz/113664f80d1a16c30284da8ff0106a121134670f",
+    "destination": ".dependencies/compliance/frida/sdk/ninja-113664f80d1a16c30284da8ff0106a121134670f.tar.gz",
+    "sha256": "f1697c5dc4b0d156f3063ae9fc005bbc92fde7ef4cb8c18926377c948f82498a",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "pkg-config",
+    "source": "https://codeload.github.com/frida-forks/pkg-config/tar.gz/4696795673d1d3dec46b663df48f8cbf66461d14",
+    "destination": ".dependencies/compliance/frida/sdk/pkg-config-4696795673d1d3dec46b663df48f8cbf66461d14.tar.gz",
+    "sha256": "a7199634c06369e811c0b7fbc1cf0ef7d52e36724359f4ea538eaac0d66b3713",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "vala",
+    "source": "https://codeload.github.com/frida-forks/vala/tar.gz/cfc8f31cad85a58559f6e18061944bc87fca3f11",
+    "destination": ".dependencies/compliance/frida/sdk/vala-cfc8f31cad85a58559f6e18061944bc87fca3f11.tar.gz",
+    "sha256": "540fd9018aef7efe1d3c0fd6aed6a9f3acc10c6f1bb9a6162ec07412b9e87e10",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "picolibc",
+    "source": "https://codeload.github.com/frida-forks/picolibc/tar.gz/c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b",
+    "destination": ".dependencies/compliance/frida/sdk/picolibc-c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b.tar.gz",
+    "sha256": "95ac18b4b4c3e1201e4db47336931eecb3b504a7242bc51c2bbcf27ac0db7b72",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "compiler-rt",
+    "source": "https://codeload.github.com/frida-forks/compiler-rt/tar.gz/1599be663aa01b1d7f59492a29a519cb0a2c329a",
+    "destination": ".dependencies/compliance/frida/sdk/compiler-rt-1599be663aa01b1d7f59492a29a519cb0a2c329a.tar.gz",
+    "sha256": "59653bbf6c4df1a8f315fed5423b9f330912ff07a6fc49a1008ce547261eb19a",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libiconv",
+    "source": "https://codeload.github.com/frida-forks/libiconv/tar.gz/2d7dbd28979f0f1ec200d0f23c0c0e403015b160",
+    "destination": ".dependencies/compliance/frida/sdk/libiconv-2d7dbd28979f0f1ec200d0f23c0c0e403015b160.tar.gz",
+    "sha256": "34f985202726574eba75230b8c492a284d8f1a68e9aad6b98fde58d2234597e6",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "zlib",
+    "source": "https://codeload.github.com/frida-forks/zlib/tar.gz/b910f805561e24a7a25521de438c82942cd7885b",
+    "destination": ".dependencies/compliance/frida/sdk/zlib-b910f805561e24a7a25521de438c82942cd7885b.tar.gz",
+    "sha256": "c4d9efcb6558dd33a348413e3160f8170a712243b77a60147aa258f475ec21f7",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libffi",
+    "source": "https://codeload.github.com/frida-forks/libffi/tar.gz/5cca756802a5d27988e7f9973e1299f684cfeff7",
+    "destination": ".dependencies/compliance/frida/sdk/libffi-5cca756802a5d27988e7f9973e1299f684cfeff7.tar.gz",
+    "sha256": "dddd3318a12f87f1ef4e763571c6ba439094691779cd3b08468067f6f784647f",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "pcre2",
+    "source": "https://codeload.github.com/frida-forks/pcre2/tar.gz/683059230e4894342bb19f2776f0e50c757fde17",
+    "destination": ".dependencies/compliance/frida/sdk/pcre2-683059230e4894342bb19f2776f0e50c757fde17.tar.gz",
+    "sha256": "b05a99698f2dab5c8535b6722d5418c8ff82077d02412047032a31224d376218",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "selinux",
+    "source": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+    "destination": ".dependencies/compliance/frida/sdk/selinux-507985d931eb1f0227218d5d845634e602426c20.tar.gz",
+    "sha256": "97cc89bd26d623232233b1ad86fc9322fc00e663f1e80b577ee0cbdd32321090",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "glib",
+    "source": "https://codeload.github.com/frida-forks/glib/tar.gz/c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+    "destination": ".dependencies/compliance/frida/sdk/glib-c0b58a65f1137fafaf5847fbdd459f1f3a337056.tar.gz",
+    "sha256": "9ddea1eede20d65f99e903c79a6e89e8f0b13c34cf0e147a807227810385eec6",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "elfutils",
+    "source": "https://codeload.github.com/frida-forks/elfutils/tar.gz/7436d958b04c34b3ee3baee240a54284ee099630",
+    "destination": ".dependencies/compliance/frida/sdk/elfutils-7436d958b04c34b3ee3baee240a54284ee099630.tar.gz",
+    "sha256": "c68694018cdb941215b43bfaacfba8b1d6d5f9f47b46bb02aa112a540ca55ee0",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libdwarf",
+    "source": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+    "destination": ".dependencies/compliance/frida/sdk/libdwarf-9ac8cc22cab54d72cb355a44e85db716a7006f47.tar.gz",
+    "sha256": "f5497492bac0eba7737ccb4234ba27d925d1e85ad118134f950a2f3ba186350a",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libbpf",
+    "source": "https://codeload.github.com/frida-forks/libbpf/tar.gz/9c4e176810717e27b6990a8722b252fc1967667f",
+    "destination": ".dependencies/compliance/frida/sdk/libbpf-9c4e176810717e27b6990a8722b252fc1967667f.tar.gz",
+    "sha256": "0594d2806fbc4b1aecd6c1d589d1dded66c6957ee1b4b1cce306724326c304ef",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "xz",
+    "source": "https://codeload.github.com/frida-forks/xz/tar.gz/68289232393af1ff1756bcf05164cedfd792df59",
+    "destination": ".dependencies/compliance/frida/sdk/xz-68289232393af1ff1756bcf05164cedfd792df59.tar.gz",
+    "sha256": "ff7d8a24fbeb57499461852234591f656dd72434e42561b4a3b11ce35c394d35",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "brotli",
+    "source": "https://codeload.github.com/frida-forks/brotli/tar.gz/dd581fd4fea06096e3949ad6cb16775538d0ef47",
+    "destination": ".dependencies/compliance/frida/sdk/brotli-dd581fd4fea06096e3949ad6cb16775538d0ef47.tar.gz",
+    "sha256": "b2e613b582a3299921d7179f55c4a1ec03100ea7abf75060e98037181e6e8a4a",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "lzfse",
+    "source": "https://codeload.github.com/frida-forks/lzfse/tar.gz/5cfb7c86919d3c2c636d0d7552b51855a611ba1c",
+    "destination": ".dependencies/compliance/frida/sdk/lzfse-5cfb7c86919d3c2c636d0d7552b51855a611ba1c.tar.gz",
+    "sha256": "5574b75c0e567582f5d138bfc13865a408516f1b932a4c241c2878c89cb7c006",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "minizip-ng",
+    "source": "https://codeload.github.com/frida-forks/minizip-ng/tar.gz/6475b3c6f810f00d62bb5ed7ef90d4a985447909",
+    "destination": ".dependencies/compliance/frida/sdk/minizip-ng-6475b3c6f810f00d62bb5ed7ef90d4a985447909.tar.gz",
+    "sha256": "f4816121b7d61ab417ccf09eb835b007fca48171ec90d2661352bd030c666976",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "sqlite",
+    "source": "https://codeload.github.com/frida-forks/sqlite/tar.gz/2cfd2ffbef3fc25a11542f876a0ff8ecb2d50914",
+    "destination": ".dependencies/compliance/frida/sdk/sqlite-2cfd2ffbef3fc25a11542f876a0ff8ecb2d50914.tar.gz",
+    "sha256": "1ed692bf147cd7c629119f54bf3f7a5087d61bdf208271e9184c5938f06ab7e7",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libunwind",
+    "source": "https://codeload.github.com/frida-forks/libunwind/tar.gz/61860c614cded2a09ff48c8dee569c4179e33697",
+    "destination": ".dependencies/compliance/frida/sdk/libunwind-61860c614cded2a09ff48c8dee569c4179e33697.tar.gz",
+    "sha256": "970d0b188eefe3641d3037a482ad4748de30001528259c6da169f0672fa0ae82",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "glib-networking",
+    "source": "https://codeload.github.com/frida-forks/glib-networking/tar.gz/c8d811a906659f59eabc9f4dc3ad2ba22772bf0f",
+    "destination": ".dependencies/compliance/frida/sdk/glib-networking-c8d811a906659f59eabc9f4dc3ad2ba22772bf0f.tar.gz",
+    "sha256": "3b0a06ade0686671ca00a291a02f6bfb48f411ce11a036a05afb2bac77e754a7",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libnice",
+    "source": "https://codeload.github.com/frida-forks/libnice/tar.gz/91e2d02edb2999786d7ac854f99bdfd7832df64f",
+    "destination": ".dependencies/compliance/frida/sdk/libnice-91e2d02edb2999786d7ac854f99bdfd7832df64f.tar.gz",
+    "sha256": "f2d779d1ecc0aab773f32eede420c024c9a95b707fbccd09da38c7bd6eb9e60e",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libusb",
+    "source": "https://codeload.github.com/frida-forks/libusb/tar.gz/fb3ed78f899d84638179547ca7517b31ef8cbee5",
+    "destination": ".dependencies/compliance/frida/sdk/libusb-fb3ed78f899d84638179547ca7517b31ef8cbee5.tar.gz",
+    "sha256": "e759fb9d38f01d01029324a7ce0a129cd0835a010da3aebd67db9c453d124f85",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "lwip",
+    "source": "https://codeload.github.com/frida-forks/lwip/tar.gz/a19ea68e864c6813f91f90d3a0334533a54fc465",
+    "destination": ".dependencies/compliance/frida/sdk/lwip-a19ea68e864c6813f91f90d3a0334533a54fc465.tar.gz",
+    "sha256": "50440a5a83213b036a6f182bd7728ecd8a843c235ee9e3669e005846b5592213",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "usrsctp",
+    "source": "https://codeload.github.com/frida-forks/usrsctp/tar.gz/bfd359be44adc76c55efacce9a2f71ff0a7f8cd4",
+    "destination": ".dependencies/compliance/frida/sdk/usrsctp-bfd359be44adc76c55efacce9a2f71ff0a7f8cd4.tar.gz",
+    "sha256": "24ce47a55f325783b191d46396ff3cf786372bee3ab1742c49cc603161c08dd8",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libgee",
+    "source": "https://codeload.github.com/frida-forks/libgee/tar.gz/a717dd0e2405cfdfb1983a3fdab7165135e2eddf",
+    "destination": ".dependencies/compliance/frida/sdk/libgee-a717dd0e2405cfdfb1983a3fdab7165135e2eddf.tar.gz",
+    "sha256": "79293c2b1b52351c13d69bb3acdb875fe761b3f2351625ae700f126309986b95",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "json-glib",
+    "source": "https://codeload.github.com/frida-forks/json-glib/tar.gz/0242c39f1f60f844c9df41e83434251b06609e82",
+    "destination": ".dependencies/compliance/frida/sdk/json-glib-0242c39f1f60f844c9df41e83434251b06609e82.tar.gz",
+    "sha256": "16a8e0f76878b11dd5293b3e95cc5ce1009e78c20f81363ed50f9938276aff93",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libpsl",
+    "source": "https://codeload.github.com/frida-forks/libpsl/tar.gz/5d3e465d00655a23bed31a716c5db318b3a58521",
+    "destination": ".dependencies/compliance/frida/sdk/libpsl-5d3e465d00655a23bed31a716c5db318b3a58521.tar.gz",
+    "sha256": "6f84d5b713b1b806ef0eaa978148424d5022dc1777968c3a49813e83d8a7e62d",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libxml2",
+    "source": "https://codeload.github.com/frida-forks/libxml2/tar.gz/cc05411555804869bcd28613a37992021b1ca974",
+    "destination": ".dependencies/compliance/frida/sdk/libxml2-cc05411555804869bcd28613a37992021b1ca974.tar.gz",
+    "sha256": "c665d2df47a5204dafcce5c9a7c834a0f07442107a6979f71c5705d876c66df3",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "ngtcp2",
+    "source": "https://codeload.github.com/frida-forks/ngtcp2/tar.gz/0009518d5ac5e4ce80343fb5f3c719991ffd47af",
+    "destination": ".dependencies/compliance/frida/sdk/ngtcp2-0009518d5ac5e4ce80343fb5f3c719991ffd47af.tar.gz",
+    "sha256": "fff370e02dda8ddf1e6cf774d0168958829d2251078a944533cec81aa266995c",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "nghttp2",
+    "source": "https://codeload.github.com/frida-forks/nghttp2/tar.gz/3e516202a0df939d6ab6bab47780fa35c5c4662b",
+    "destination": ".dependencies/compliance/frida/sdk/nghttp2-3e516202a0df939d6ab6bab47780fa35c5c4662b.tar.gz",
+    "sha256": "d4b67963cdcdcff894e7d6b33c88dccdb97ef2ecb6e0ad16761677b32e11f1d4",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libsoup",
+    "source": "https://codeload.github.com/frida-forks/libsoup/tar.gz/2537f36926436ef7ac7e2430c25755216ed54ca5",
+    "destination": ".dependencies/compliance/frida/sdk/libsoup-2537f36926436ef7ac7e2430c25755216ed54ca5.tar.gz",
+    "sha256": "5354de2f9ffbe416295b95879bcf7c0efd2f6cb266ad87f445a4b36c18bd6cc0",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "capstone",
+    "source": "https://codeload.github.com/frida-forks/capstone/tar.gz/f919a03a5417e1c7ea3af7035225073437030ef2",
+    "destination": ".dependencies/compliance/frida/sdk/capstone-f919a03a5417e1c7ea3af7035225073437030ef2.tar.gz",
+    "sha256": "eea8f5a8bcc19737aff017091085c1a3222bc455669d5925a977c74646663cc9",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "quickjs",
+    "source": "https://codeload.github.com/frida-forks/quickjs/tar.gz/b3362371b6ebadbd97777977a01cc7bf07495750",
+    "destination": ".dependencies/compliance/frida/sdk/quickjs-b3362371b6ebadbd97777977a01cc7bf07495750.tar.gz",
+    "sha256": "704d627a515edfdd22e797006f9f5faf26943f67b02588c5bf8f140019849348",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "tinycc",
+    "source": "https://codeload.github.com/frida-forks/tinycc/tar.gz/34569171b0204e4805d597cc3d6342e49b7784a4",
+    "destination": ".dependencies/compliance/frida/sdk/tinycc-34569171b0204e4805d597cc3d6342e49b7784a4.tar.gz",
+    "sha256": "03ad2551dfcdaaef25dfdc3562f2a5b1d3705db46d22146ca92f94985a0d09d3",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "openssl",
+    "source": "https://codeload.github.com/frida-forks/openssl/tar.gz/a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8",
+    "destination": ".dependencies/compliance/frida/sdk/openssl-a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8.tar.gz",
+    "sha256": "d7afb0aafd09e3d0c1b919bc97c8a71e9f17b7a81c19732c4e29b390888412bd",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "v8",
+    "source": "https://codeload.github.com/frida-forks/v8/tar.gz/f6d7f6610f2f21e2817ed180b72ea750a3f63ce8",
+    "destination": ".dependencies/compliance/frida/sdk/v8-f6d7f6610f2f21e2817ed180b72ea750a3f63ce8.tar.gz",
+    "sha256": "b5599f804abb663588c7746416f1419a75cbae68a5f2c3cf23fa3fbbb14243b6",
+    "status": "cached, not executed; git submodules excluded"
+  },
+  {
+    "component": "libcxx",
+    "source": "https://codeload.github.com/frida-forks/libcxx/tar.gz/9301ff05c054596196491a388498c06a71e2a0cd",
+    "destination": ".dependencies/compliance/frida/sdk/libcxx-9301ff05c054596196491a388498c06a71e2a0cd.tar.gz",
+    "sha256": "5731e083f6cc608ab2c917111bcbb62948008be3700bf0cb748fc5cd30b85848",
+    "status": "cached, not executed; git submodules excluded"
+  }
+]

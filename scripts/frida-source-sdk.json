@@ -1,0 +1,522 @@
+[
+  {
+    "repository": "frida-forks/ninja",
+    "commit": "113664f80d1a16c30284da8ff0106a121134670f",
+    "path": "ninja",
+    "url": "https://codeload.github.com/frida-forks/ninja/tar.gz/113664f80d1a16c30284da8ff0106a121134670f",
+    "archive": "frida-forks--ninja--113664f80d1a16c30284da8ff0106a121134670f.tar.gz",
+    "sha256": "f1697c5dc4b0d156f3063ae9fc005bbc92fde7ef4cb8c18926377c948f82498a"
+  },
+  {
+    "repository": "frida-forks/pkg-config",
+    "commit": "4696795673d1d3dec46b663df48f8cbf66461d14",
+    "path": "pkg-config",
+    "url": "https://codeload.github.com/frida-forks/pkg-config/tar.gz/4696795673d1d3dec46b663df48f8cbf66461d14",
+    "archive": "frida-forks--pkg-config--4696795673d1d3dec46b663df48f8cbf66461d14.tar.gz",
+    "sha256": "a7199634c06369e811c0b7fbc1cf0ef7d52e36724359f4ea538eaac0d66b3713"
+  },
+  {
+    "repository": "frida-forks/vala",
+    "commit": "cfc8f31cad85a58559f6e18061944bc87fca3f11",
+    "path": "vala",
+    "url": "https://codeload.github.com/frida-forks/vala/tar.gz/cfc8f31cad85a58559f6e18061944bc87fca3f11",
+    "archive": "frida-forks--vala--cfc8f31cad85a58559f6e18061944bc87fca3f11.tar.gz",
+    "sha256": "540fd9018aef7efe1d3c0fd6aed6a9f3acc10c6f1bb9a6162ec07412b9e87e10"
+  },
+  {
+    "repository": "frida-forks/picolibc",
+    "commit": "c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b",
+    "path": "picolibc",
+    "url": "https://codeload.github.com/frida-forks/picolibc/tar.gz/c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b",
+    "archive": "frida-forks--picolibc--c0a11fff9b4ffbb8c0c60226c2fee31526e01b8b.tar.gz",
+    "sha256": "95ac18b4b4c3e1201e4db47336931eecb3b504a7242bc51c2bbcf27ac0db7b72"
+  },
+  {
+    "repository": "frida-forks/compiler-rt",
+    "commit": "1599be663aa01b1d7f59492a29a519cb0a2c329a",
+    "path": "compiler-rt",
+    "url": "https://codeload.github.com/frida-forks/compiler-rt/tar.gz/1599be663aa01b1d7f59492a29a519cb0a2c329a",
+    "archive": "frida-forks--compiler-rt--1599be663aa01b1d7f59492a29a519cb0a2c329a.tar.gz",
+    "sha256": "59653bbf6c4df1a8f315fed5423b9f330912ff07a6fc49a1008ce547261eb19a"
+  },
+  {
+    "repository": "frida-forks/libiconv",
+    "commit": "2d7dbd28979f0f1ec200d0f23c0c0e403015b160",
+    "path": "libiconv",
+    "url": "https://codeload.github.com/frida-forks/libiconv/tar.gz/2d7dbd28979f0f1ec200d0f23c0c0e403015b160",
+    "archive": "frida-forks--libiconv--2d7dbd28979f0f1ec200d0f23c0c0e403015b160.tar.gz",
+    "sha256": "34f985202726574eba75230b8c492a284d8f1a68e9aad6b98fde58d2234597e6"
+  },
+  {
+    "repository": "frida-forks/zlib",
+    "commit": "b910f805561e24a7a25521de438c82942cd7885b",
+    "path": "zlib",
+    "url": "https://codeload.github.com/frida-forks/zlib/tar.gz/b910f805561e24a7a25521de438c82942cd7885b",
+    "archive": "frida-forks--zlib--b910f805561e24a7a25521de438c82942cd7885b.tar.gz",
+    "sha256": "c4d9efcb6558dd33a348413e3160f8170a712243b77a60147aa258f475ec21f7"
+  },
+  {
+    "repository": "frida-forks/libffi",
+    "commit": "5cca756802a5d27988e7f9973e1299f684cfeff7",
+    "path": "libffi",
+    "url": "https://codeload.github.com/frida-forks/libffi/tar.gz/5cca756802a5d27988e7f9973e1299f684cfeff7",
+    "archive": "frida-forks--libffi--5cca756802a5d27988e7f9973e1299f684cfeff7.tar.gz",
+    "sha256": "dddd3318a12f87f1ef4e763571c6ba439094691779cd3b08468067f6f784647f"
+  },
+  {
+    "repository": "frida-forks/pcre2",
+    "commit": "683059230e4894342bb19f2776f0e50c757fde17",
+    "path": "pcre2",
+    "url": "https://codeload.github.com/frida-forks/pcre2/tar.gz/683059230e4894342bb19f2776f0e50c757fde17",
+    "archive": "frida-forks--pcre2--683059230e4894342bb19f2776f0e50c757fde17.tar.gz",
+    "sha256": "b05a99698f2dab5c8535b6722d5418c8ff82077d02412047032a31224d376218"
+  },
+  {
+    "repository": "zherczeg/sljit",
+    "commit": "39c508d1b8fbae332d60c7450db20236913089da",
+    "path": "pcre2/deps/sljit",
+    "url": "https://codeload.github.com/zherczeg/sljit/tar.gz/39c508d1b8fbae332d60c7450db20236913089da",
+    "archive": "zherczeg--sljit--39c508d1b8fbae332d60c7450db20236913089da.tar.gz",
+    "sha256": "f5fd7b9d548d049dad9ec664ec520b4bbaebf5bcb1bdcb53f3f2821c190e4452"
+  },
+  {
+    "repository": "frida-forks/selinux",
+    "commit": "507985d931eb1f0227218d5d845634e602426c20",
+    "path": "selinux",
+    "url": "https://codeload.github.com/frida-forks/selinux/tar.gz/507985d931eb1f0227218d5d845634e602426c20",
+    "archive": "frida-forks--selinux--507985d931eb1f0227218d5d845634e602426c20.tar.gz",
+    "sha256": "97cc89bd26d623232233b1ad86fc9322fc00e663f1e80b577ee0cbdd32321090"
+  },
+  {
+    "repository": "frida-forks/glib",
+    "commit": "c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+    "path": "glib",
+    "url": "https://codeload.github.com/frida-forks/glib/tar.gz/c0b58a65f1137fafaf5847fbdd459f1f3a337056",
+    "archive": "frida-forks--glib--c0b58a65f1137fafaf5847fbdd459f1f3a337056.tar.gz",
+    "sha256": "9ddea1eede20d65f99e903c79a6e89e8f0b13c34cf0e147a807227810385eec6"
+  },
+  {
+    "repository": "GNOME/gvdb",
+    "commit": "2b42fc75f09dbe1cd1057580b5782b08f2dcb400",
+    "path": "glib/subprojects/gvdb",
+    "url": "https://codeload.github.com/GNOME/gvdb/tar.gz/2b42fc75f09dbe1cd1057580b5782b08f2dcb400",
+    "archive": "GNOME--gvdb--2b42fc75f09dbe1cd1057580b5782b08f2dcb400.tar.gz",
+    "sha256": "069a00aa1fc893f18423602f4e095583be5a220429f6e8a58d70511490b4b019"
+  },
+  {
+    "repository": "frida-forks/elfutils",
+    "commit": "7436d958b04c34b3ee3baee240a54284ee099630",
+    "path": "elfutils",
+    "url": "https://codeload.github.com/frida-forks/elfutils/tar.gz/7436d958b04c34b3ee3baee240a54284ee099630",
+    "archive": "frida-forks--elfutils--7436d958b04c34b3ee3baee240a54284ee099630.tar.gz",
+    "sha256": "c68694018cdb941215b43bfaacfba8b1d6d5f9f47b46bb02aa112a540ca55ee0"
+  },
+  {
+    "repository": "frida-forks/libdwarf",
+    "commit": "9ac8cc22cab54d72cb355a44e85db716a7006f47",
+    "path": "libdwarf",
+    "url": "https://codeload.github.com/frida-forks/libdwarf/tar.gz/9ac8cc22cab54d72cb355a44e85db716a7006f47",
+    "archive": "frida-forks--libdwarf--9ac8cc22cab54d72cb355a44e85db716a7006f47.tar.gz",
+    "sha256": "f5497492bac0eba7737ccb4234ba27d925d1e85ad118134f950a2f3ba186350a"
+  },
+  {
+    "repository": "frida-forks/libbpf",
+    "commit": "9c4e176810717e27b6990a8722b252fc1967667f",
+    "path": "libbpf",
+    "url": "https://codeload.github.com/frida-forks/libbpf/tar.gz/9c4e176810717e27b6990a8722b252fc1967667f",
+    "archive": "frida-forks--libbpf--9c4e176810717e27b6990a8722b252fc1967667f.tar.gz",
+    "sha256": "0594d2806fbc4b1aecd6c1d589d1dded66c6957ee1b4b1cce306724326c304ef"
+  },
+  {
+    "repository": "frida-forks/xz",
+    "commit": "68289232393af1ff1756bcf05164cedfd792df59",
+    "path": "xz",
+    "url": "https://codeload.github.com/frida-forks/xz/tar.gz/68289232393af1ff1756bcf05164cedfd792df59",
+    "archive": "frida-forks--xz--68289232393af1ff1756bcf05164cedfd792df59.tar.gz",
+    "sha256": "ff7d8a24fbeb57499461852234591f656dd72434e42561b4a3b11ce35c394d35"
+  },
+  {
+    "repository": "frida-forks/brotli",
+    "commit": "dd581fd4fea06096e3949ad6cb16775538d0ef47",
+    "path": "brotli",
+    "url": "https://codeload.github.com/frida-forks/brotli/tar.gz/dd581fd4fea06096e3949ad6cb16775538d0ef47",
+    "archive": "frida-forks--brotli--dd581fd4fea06096e3949ad6cb16775538d0ef47.tar.gz",
+    "sha256": "b2e613b582a3299921d7179f55c4a1ec03100ea7abf75060e98037181e6e8a4a"
+  },
+  {
+    "repository": "frida-forks/lzfse",
+    "commit": "5cfb7c86919d3c2c636d0d7552b51855a611ba1c",
+    "path": "lzfse",
+    "url": "https://codeload.github.com/frida-forks/lzfse/tar.gz/5cfb7c86919d3c2c636d0d7552b51855a611ba1c",
+    "archive": "frida-forks--lzfse--5cfb7c86919d3c2c636d0d7552b51855a611ba1c.tar.gz",
+    "sha256": "5574b75c0e567582f5d138bfc13865a408516f1b932a4c241c2878c89cb7c006"
+  },
+  {
+    "repository": "frida-forks/minizip-ng",
+    "commit": "6475b3c6f810f00d62bb5ed7ef90d4a985447909",
+    "path": "minizip-ng",
+    "url": "https://codeload.github.com/frida-forks/minizip-ng/tar.gz/6475b3c6f810f00d62bb5ed7ef90d4a985447909",
+    "archive": "frida-forks--minizip-ng--6475b3c6f810f00d62bb5ed7ef90d4a985447909.tar.gz",
+    "sha256": "f4816121b7d61ab417ccf09eb835b007fca48171ec90d2661352bd030c666976"
+  },
+  {
+    "repository": "frida-forks/sqlite",
+    "commit": "2cfd2ffbef3fc25a11542f876a0ff8ecb2d50914",
+    "path": "sqlite",
+    "url": "https://codeload.github.com/frida-forks/sqlite/tar.gz/2cfd2ffbef3fc25a11542f876a0ff8ecb2d50914",
+    "archive": "frida-forks--sqlite--2cfd2ffbef3fc25a11542f876a0ff8ecb2d50914.tar.gz",
+    "sha256": "1ed692bf147cd7c629119f54bf3f7a5087d61bdf208271e9184c5938f06ab7e7"
+  },
+  {
+    "repository": "frida-forks/libunwind",
+    "commit": "61860c614cded2a09ff48c8dee569c4179e33697",
+    "path": "libunwind",
+    "url": "https://codeload.github.com/frida-forks/libunwind/tar.gz/61860c614cded2a09ff48c8dee569c4179e33697",
+    "archive": "frida-forks--libunwind--61860c614cded2a09ff48c8dee569c4179e33697.tar.gz",
+    "sha256": "970d0b188eefe3641d3037a482ad4748de30001528259c6da169f0672fa0ae82"
+  },
+  {
+    "repository": "frida-forks/glib-networking",
+    "commit": "c8d811a906659f59eabc9f4dc3ad2ba22772bf0f",
+    "path": "glib-networking",
+    "url": "https://codeload.github.com/frida-forks/glib-networking/tar.gz/c8d811a906659f59eabc9f4dc3ad2ba22772bf0f",
+    "archive": "frida-forks--glib-networking--c8d811a906659f59eabc9f4dc3ad2ba22772bf0f.tar.gz",
+    "sha256": "3b0a06ade0686671ca00a291a02f6bfb48f411ce11a036a05afb2bac77e754a7"
+  },
+  {
+    "repository": "frida-forks/libnice",
+    "commit": "91e2d02edb2999786d7ac854f99bdfd7832df64f",
+    "path": "libnice",
+    "url": "https://codeload.github.com/frida-forks/libnice/tar.gz/91e2d02edb2999786d7ac854f99bdfd7832df64f",
+    "archive": "frida-forks--libnice--91e2d02edb2999786d7ac854f99bdfd7832df64f.tar.gz",
+    "sha256": "f2d779d1ecc0aab773f32eede420c024c9a95b707fbccd09da38c7bd6eb9e60e"
+  },
+  {
+    "repository": "frida-forks/libusb",
+    "commit": "fb3ed78f899d84638179547ca7517b31ef8cbee5",
+    "path": "libusb",
+    "url": "https://codeload.github.com/frida-forks/libusb/tar.gz/fb3ed78f899d84638179547ca7517b31ef8cbee5",
+    "archive": "frida-forks--libusb--fb3ed78f899d84638179547ca7517b31ef8cbee5.tar.gz",
+    "sha256": "e759fb9d38f01d01029324a7ce0a129cd0835a010da3aebd67db9c453d124f85"
+  },
+  {
+    "repository": "frida-forks/lwip",
+    "commit": "a19ea68e864c6813f91f90d3a0334533a54fc465",
+    "path": "lwip",
+    "url": "https://codeload.github.com/frida-forks/lwip/tar.gz/a19ea68e864c6813f91f90d3a0334533a54fc465",
+    "archive": "frida-forks--lwip--a19ea68e864c6813f91f90d3a0334533a54fc465.tar.gz",
+    "sha256": "50440a5a83213b036a6f182bd7728ecd8a843c235ee9e3669e005846b5592213"
+  },
+  {
+    "repository": "frida-forks/usrsctp",
+    "commit": "bfd359be44adc76c55efacce9a2f71ff0a7f8cd4",
+    "path": "usrsctp",
+    "url": "https://codeload.github.com/frida-forks/usrsctp/tar.gz/bfd359be44adc76c55efacce9a2f71ff0a7f8cd4",
+    "archive": "frida-forks--usrsctp--bfd359be44adc76c55efacce9a2f71ff0a7f8cd4.tar.gz",
+    "sha256": "24ce47a55f325783b191d46396ff3cf786372bee3ab1742c49cc603161c08dd8"
+  },
+  {
+    "repository": "frida-forks/libgee",
+    "commit": "a717dd0e2405cfdfb1983a3fdab7165135e2eddf",
+    "path": "libgee",
+    "url": "https://codeload.github.com/frida-forks/libgee/tar.gz/a717dd0e2405cfdfb1983a3fdab7165135e2eddf",
+    "archive": "frida-forks--libgee--a717dd0e2405cfdfb1983a3fdab7165135e2eddf.tar.gz",
+    "sha256": "79293c2b1b52351c13d69bb3acdb875fe761b3f2351625ae700f126309986b95"
+  },
+  {
+    "repository": "frida-forks/json-glib",
+    "commit": "0242c39f1f60f844c9df41e83434251b06609e82",
+    "path": "json-glib",
+    "url": "https://codeload.github.com/frida-forks/json-glib/tar.gz/0242c39f1f60f844c9df41e83434251b06609e82",
+    "archive": "frida-forks--json-glib--0242c39f1f60f844c9df41e83434251b06609e82.tar.gz",
+    "sha256": "16a8e0f76878b11dd5293b3e95cc5ce1009e78c20f81363ed50f9938276aff93"
+  },
+  {
+    "repository": "frida-forks/libpsl",
+    "commit": "5d3e465d00655a23bed31a716c5db318b3a58521",
+    "path": "libpsl",
+    "url": "https://codeload.github.com/frida-forks/libpsl/tar.gz/5d3e465d00655a23bed31a716c5db318b3a58521",
+    "archive": "frida-forks--libpsl--5d3e465d00655a23bed31a716c5db318b3a58521.tar.gz",
+    "sha256": "6f84d5b713b1b806ef0eaa978148424d5022dc1777968c3a49813e83d8a7e62d"
+  },
+  {
+    "repository": "publicsuffix/list",
+    "commit": "e1b8015c3b2f0f4f8c18659c2480fc1a22c07b20",
+    "path": "libpsl/list",
+    "url": "https://codeload.github.com/publicsuffix/list/tar.gz/e1b8015c3b2f0f4f8c18659c2480fc1a22c07b20",
+    "archive": "publicsuffix--list--e1b8015c3b2f0f4f8c18659c2480fc1a22c07b20.tar.gz",
+    "sha256": "8e8e3324565a15dc1705cffae420d4aeb6f0af9afcaae490691138b1d748905d"
+  },
+  {
+    "repository": "frida-forks/libxml2",
+    "commit": "cc05411555804869bcd28613a37992021b1ca974",
+    "path": "libxml2",
+    "url": "https://codeload.github.com/frida-forks/libxml2/tar.gz/cc05411555804869bcd28613a37992021b1ca974",
+    "archive": "frida-forks--libxml2--cc05411555804869bcd28613a37992021b1ca974.tar.gz",
+    "sha256": "c665d2df47a5204dafcce5c9a7c834a0f07442107a6979f71c5705d876c66df3"
+  },
+  {
+    "repository": "frida-forks/ngtcp2",
+    "commit": "0009518d5ac5e4ce80343fb5f3c719991ffd47af",
+    "path": "ngtcp2",
+    "url": "https://codeload.github.com/frida-forks/ngtcp2/tar.gz/0009518d5ac5e4ce80343fb5f3c719991ffd47af",
+    "archive": "frida-forks--ngtcp2--0009518d5ac5e4ce80343fb5f3c719991ffd47af.tar.gz",
+    "sha256": "fff370e02dda8ddf1e6cf774d0168958829d2251078a944533cec81aa266995c"
+  },
+  {
+    "repository": "ngtcp2/munit",
+    "commit": "cb04288a5225645be005a521c537b83c51934ef6",
+    "path": "ngtcp2/tests/munit",
+    "url": "https://codeload.github.com/ngtcp2/munit/tar.gz/cb04288a5225645be005a521c537b83c51934ef6",
+    "archive": "ngtcp2--munit--cb04288a5225645be005a521c537b83c51934ef6.tar.gz",
+    "sha256": "9268af820439cdd54d4ee5c6043fe235e94686d1eb7e3564a1549edfd40d2662"
+  },
+  {
+    "repository": "ngtcp2/urlparse",
+    "commit": "c8168839c89fc5c5917c375e1bd6ffeddf3f7f88",
+    "path": "ngtcp2/third-party/urlparse",
+    "url": "https://codeload.github.com/ngtcp2/urlparse/tar.gz/c8168839c89fc5c5917c375e1bd6ffeddf3f7f88",
+    "archive": "ngtcp2--urlparse--c8168839c89fc5c5917c375e1bd6ffeddf3f7f88.tar.gz",
+    "sha256": "8b638ee2fd2bd4d1633a8ed10bc090101ccb8050a9ff22444b7404fe21d8e8f1"
+  },
+  {
+    "repository": "ngtcp2/munit",
+    "commit": "11e8e3466b2d6a8bdfd4b05a3d1ee7805c5d3442",
+    "path": "ngtcp2/third-party/urlparse/munit",
+    "url": "https://codeload.github.com/ngtcp2/munit/tar.gz/11e8e3466b2d6a8bdfd4b05a3d1ee7805c5d3442",
+    "archive": "ngtcp2--munit--11e8e3466b2d6a8bdfd4b05a3d1ee7805c5d3442.tar.gz",
+    "sha256": "19b7d4291a92ea0d94bed710362163adeb6f5affa031068e05573a34c4583c97"
+  },
+  {
+    "repository": "nodejs/http-parser",
+    "commit": "ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d",
+    "path": "ngtcp2/third-party/urlparse/http-parser",
+    "url": "https://codeload.github.com/nodejs/http-parser/tar.gz/ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d",
+    "archive": "nodejs--http-parser--ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d.tar.gz",
+    "sha256": "765a21444322ea2476ca1e3cfeb74d280eeb37f4713cf52d2bf398dabf6e4128"
+  },
+  {
+    "repository": "frida-forks/nghttp2",
+    "commit": "3e516202a0df939d6ab6bab47780fa35c5c4662b",
+    "path": "nghttp2",
+    "url": "https://codeload.github.com/frida-forks/nghttp2/tar.gz/3e516202a0df939d6ab6bab47780fa35c5c4662b",
+    "archive": "frida-forks--nghttp2--3e516202a0df939d6ab6bab47780fa35c5c4662b.tar.gz",
+    "sha256": "d4b67963cdcdcff894e7d6b33c88dccdb97ef2ecb6e0ad16761677b32e11f1d4"
+  },
+  {
+    "repository": "mruby/mruby",
+    "commit": "831da26b9021de0369d17b71b5667e2941a1a32d",
+    "path": "nghttp2/third-party/mruby",
+    "url": "https://codeload.github.com/mruby/mruby/tar.gz/831da26b9021de0369d17b71b5667e2941a1a32d",
+    "archive": "mruby--mruby--831da26b9021de0369d17b71b5667e2941a1a32d.tar.gz",
+    "sha256": "e4fb1bbad8276878e84e3c3b6161ac35a4216853de404f8463675aa2d1920b4f"
+  },
+  {
+    "repository": "tatsuhiro-t/neverbleed",
+    "commit": "c9515906909cbc33251d3fc2a140d43feae89680",
+    "path": "nghttp2/third-party/neverbleed",
+    "url": "https://codeload.github.com/tatsuhiro-t/neverbleed/tar.gz/c9515906909cbc33251d3fc2a140d43feae89680",
+    "archive": "tatsuhiro-t--neverbleed--c9515906909cbc33251d3fc2a140d43feae89680.tar.gz",
+    "sha256": "c9e7b46a7e80fe6ff36b56f66ed7ccf6a25f936e084965e82d19b734ec8935ee"
+  },
+  {
+    "repository": "ngtcp2/munit",
+    "commit": "cb04288a5225645be005a521c537b83c51934ef6",
+    "path": "nghttp2/tests/munit",
+    "url": "https://codeload.github.com/ngtcp2/munit/tar.gz/cb04288a5225645be005a521c537b83c51934ef6",
+    "archive": "ngtcp2--munit--cb04288a5225645be005a521c537b83c51934ef6.tar.gz",
+    "sha256": "9268af820439cdd54d4ee5c6043fe235e94686d1eb7e3564a1549edfd40d2662"
+  },
+  {
+    "repository": "ngtcp2/urlparse",
+    "commit": "59b068a7618a256c6823b0b9801b61d1d04677a3",
+    "path": "nghttp2/third-party/urlparse",
+    "url": "https://codeload.github.com/ngtcp2/urlparse/tar.gz/59b068a7618a256c6823b0b9801b61d1d04677a3",
+    "archive": "ngtcp2--urlparse--59b068a7618a256c6823b0b9801b61d1d04677a3.tar.gz",
+    "sha256": "22af85926429ecda2cb30543a6b207a6550dd6bc8dcdfa35fe9b0c75be42735b"
+  },
+  {
+    "repository": "ngtcp2/munit",
+    "commit": "3cf9c79f3a76f313d560dedd5b47c0416a0fbb6e",
+    "path": "nghttp2/third-party/urlparse/munit",
+    "url": "https://codeload.github.com/ngtcp2/munit/tar.gz/3cf9c79f3a76f313d560dedd5b47c0416a0fbb6e",
+    "archive": "ngtcp2--munit--3cf9c79f3a76f313d560dedd5b47c0416a0fbb6e.tar.gz",
+    "sha256": "9baefc03ae1f51afcd3ab0230b14a023c12320bb78c67d316afba5324a080ba4"
+  },
+  {
+    "repository": "nodejs/http-parser",
+    "commit": "ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d",
+    "path": "nghttp2/third-party/urlparse/http-parser",
+    "url": "https://codeload.github.com/nodejs/http-parser/tar.gz/ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d",
+    "archive": "nodejs--http-parser--ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d.tar.gz",
+    "sha256": "765a21444322ea2476ca1e3cfeb74d280eeb37f4713cf52d2bf398dabf6e4128"
+  },
+  {
+    "repository": "frida-forks/libsoup",
+    "commit": "2537f36926436ef7ac7e2430c25755216ed54ca5",
+    "path": "libsoup",
+    "url": "https://codeload.github.com/frida-forks/libsoup/tar.gz/2537f36926436ef7ac7e2430c25755216ed54ca5",
+    "archive": "frida-forks--libsoup--2537f36926436ef7ac7e2430c25755216ed54ca5.tar.gz",
+    "sha256": "5354de2f9ffbe416295b95879bcf7c0efd2f6cb266ad87f445a4b36c18bd6cc0"
+  },
+  {
+    "repository": "frida-forks/capstone",
+    "commit": "f919a03a5417e1c7ea3af7035225073437030ef2",
+    "path": "capstone",
+    "url": "https://codeload.github.com/frida-forks/capstone/tar.gz/f919a03a5417e1c7ea3af7035225073437030ef2",
+    "archive": "frida-forks--capstone--f919a03a5417e1c7ea3af7035225073437030ef2.tar.gz",
+    "sha256": "eea8f5a8bcc19737aff017091085c1a3222bc455669d5925a977c74646663cc9"
+  },
+  {
+    "repository": "frida-forks/quickjs",
+    "commit": "b3362371b6ebadbd97777977a01cc7bf07495750",
+    "path": "quickjs",
+    "url": "https://codeload.github.com/frida-forks/quickjs/tar.gz/b3362371b6ebadbd97777977a01cc7bf07495750",
+    "archive": "frida-forks--quickjs--b3362371b6ebadbd97777977a01cc7bf07495750.tar.gz",
+    "sha256": "704d627a515edfdd22e797006f9f5faf26943f67b02588c5bf8f140019849348"
+  },
+  {
+    "repository": "frida-forks/tinycc",
+    "commit": "34569171b0204e4805d597cc3d6342e49b7784a4",
+    "path": "tinycc",
+    "url": "https://codeload.github.com/frida-forks/tinycc/tar.gz/34569171b0204e4805d597cc3d6342e49b7784a4",
+    "archive": "frida-forks--tinycc--34569171b0204e4805d597cc3d6342e49b7784a4.tar.gz",
+    "sha256": "03ad2551dfcdaaef25dfdc3562f2a5b1d3705db46d22146ca92f94985a0d09d3"
+  },
+  {
+    "repository": "frida-forks/openssl",
+    "commit": "a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8",
+    "path": "openssl",
+    "url": "https://codeload.github.com/frida-forks/openssl/tar.gz/a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8",
+    "archive": "frida-forks--openssl--a94348d1cd4fb009e7c590fe4e193c2ea89f5ab8.tar.gz",
+    "sha256": "d7afb0aafd09e3d0c1b919bc97c8a71e9f17b7a81c19732c4e29b390888412bd"
+  },
+  {
+    "repository": "frida-forks/v8",
+    "commit": "f6d7f6610f2f21e2817ed180b72ea750a3f63ce8",
+    "path": "v8",
+    "url": "https://codeload.github.com/frida-forks/v8/tar.gz/f6d7f6610f2f21e2817ed180b72ea750a3f63ce8",
+    "archive": "frida-forks--v8--f6d7f6610f2f21e2817ed180b72ea750a3f63ce8.tar.gz",
+    "sha256": "b5599f804abb663588c7746416f1419a75cbae68a5f2c3cf23fa3fbbb14243b6"
+  },
+  {
+    "repository": "abseil/abseil-cpp",
+    "commit": "9f6e15d59ef994a25481ba8a428588f698cb96d8",
+    "path": "v8/third_party/abseil-cpp/src",
+    "url": "https://codeload.github.com/abseil/abseil-cpp/tar.gz/9f6e15d59ef994a25481ba8a428588f698cb96d8",
+    "archive": "abseil--abseil-cpp--9f6e15d59ef994a25481ba8a428588f698cb96d8.tar.gz",
+    "sha256": "42fc3088723c372874af14cd16865ee8aad94d54bf77672ae21aac9a1ec463da"
+  },
+  {
+    "repository": "https://chromium.googlesource.com/chromium/src/third_party/simdutf",
+    "commit": "f7356eed293f8208c40b3c1b344a50bd70971983",
+    "path": "v8/third_party/simdutf/src",
+    "url": "https://chromium.googlesource.com/chromium/src/third_party/simdutf/+archive/f7356eed293f8208c40b3c1b344a50bd70971983.tar.gz",
+    "archive": "chromium--chromium--src--third_party--simdutf--f7356eed293f8208c40b3c1b344a50bd70971983.tar.gz",
+    "sha256": "252c2b9f57876475e9e140fcb0b3dc0a44bdbe480abf43f8e73340c52f1f86ad",
+    "archive_root": "."
+  },
+  {
+    "repository": "google/highway",
+    "commit": "2607d3b5b0113992fe84d3848859eae13b3b52c1",
+    "path": "v8/third_party/highway/src",
+    "url": "https://codeload.github.com/google/highway/tar.gz/2607d3b5b0113992fe84d3848859eae13b3b52c1",
+    "archive": "google--highway--2607d3b5b0113992fe84d3848859eae13b3b52c1.tar.gz",
+    "sha256": "741d705781e0b3e406beda8f1f994fbae01321237ce8023a1ad90fbaf7940c25"
+  },
+  {
+    "repository": "jk-jeon/dragonbox",
+    "commit": "beeeef91cf6fef89a4d4ba5e95d47ca64ccb3a44",
+    "path": "v8/third_party/dragonbox/src",
+    "url": "https://codeload.github.com/jk-jeon/dragonbox/tar.gz/beeeef91cf6fef89a4d4ba5e95d47ca64ccb3a44",
+    "archive": "jk-jeon--dragonbox--beeeef91cf6fef89a4d4ba5e95d47ca64ccb3a44.tar.gz",
+    "sha256": "2646de322a13cdabeeff52863665a492adbd68242c66b5279a5cfefbaa301e39"
+  },
+  {
+    "repository": "fastfloat/fast_float",
+    "commit": "f3f02c8ad0afd8181166dabce6a9e69f8aec24de",
+    "path": "v8/third_party/fast_float/src",
+    "url": "https://codeload.github.com/fastfloat/fast_float/tar.gz/f3f02c8ad0afd8181166dabce6a9e69f8aec24de",
+    "archive": "fastfloat--fast_float--f3f02c8ad0afd8181166dabce6a9e69f8aec24de.tar.gz",
+    "sha256": "459efe3b4dd8846f7412cb356dba7f8e65f0aa8632a8c062e3eb937a06342028"
+  },
+  {
+    "repository": "Maratyszcza/FP16",
+    "commit": "782eea126dc5c755827be751a099eb01826175cf",
+    "path": "v8/third_party/fp16/src",
+    "url": "https://codeload.github.com/Maratyszcza/FP16/tar.gz/782eea126dc5c755827be751a099eb01826175cf",
+    "archive": "Maratyszcza--FP16--782eea126dc5c755827be751a099eb01826175cf.tar.gz",
+    "sha256": "6ca2e8bdb337c80984a3fa2d4900e6957bba4f2a1c15e7a40cc74dce38040741"
+  },
+  {
+    "repository": "https://chromium.googlesource.com/chromium/src/third_party/jinja2",
+    "commit": "c3027d884967773057bf74b957e3fea87e5df4d7",
+    "path": "v8/third_party/jinja2",
+    "url": "https://chromium.googlesource.com/chromium/src/third_party/jinja2/+archive/c3027d884967773057bf74b957e3fea87e5df4d7.tar.gz",
+    "archive": "chromium--chromium--src--third_party--jinja2--c3027d884967773057bf74b957e3fea87e5df4d7.tar.gz",
+    "sha256": "65293dcb324ab0eb66306629ef0572992cdee581ad9bda8d52015ccf371fd152",
+    "archive_root": "."
+  },
+  {
+    "repository": "https://chromium.googlesource.com/chromium/src/third_party/markupsafe",
+    "commit": "4256084ae14175d38a3ff7d739dca83ae49ccec6",
+    "path": "v8/third_party/markupsafe",
+    "url": "https://chromium.googlesource.com/chromium/src/third_party/markupsafe/+archive/4256084ae14175d38a3ff7d739dca83ae49ccec6.tar.gz",
+    "archive": "chromium--chromium--src--third_party--markupsafe--4256084ae14175d38a3ff7d739dca83ae49ccec6.tar.gz",
+    "sha256": "9811942a498c37ca88213df3e23afab4db4a383fe7f0c89df38bac581e93e960",
+    "archive_root": "."
+  },
+  {
+    "repository": "https://chromium.googlesource.com/chromium/src/third_party/zlib",
+    "commit": "456ae730017b9b4bd3371927abc82627fd51feef",
+    "path": "v8/third_party/zlib",
+    "url": "https://chromium.googlesource.com/chromium/src/third_party/zlib/+archive/456ae730017b9b4bd3371927abc82627fd51feef.tar.gz",
+    "archive": "chromium--chromium--src--third_party--zlib--456ae730017b9b4bd3371927abc82627fd51feef.tar.gz",
+    "sha256": "93be2d7639a5283ac9c4f8fa194d4b81c3af7a7ae155aec1f392ac77996c89ed",
+    "archive_root": "."
+  },
+  {
+    "repository": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libc",
+    "commit": "d653cddea7c7b01a931fe3f22e34275c0057afe7",
+    "path": "v8/third_party/llvm-libc/src",
+    "url": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libc/+archive/d653cddea7c7b01a931fe3f22e34275c0057afe7.tar.gz",
+    "archive": "chromium--external--github.com--llvm--llvm-project--libc--d653cddea7c7b01a931fe3f22e34275c0057afe7.tar.gz",
+    "sha256": "cd56a15f145e436413ed5824de787ac3172b56eb10d63731a4ffcb0ee275cc6e",
+    "archive_root": "."
+  },
+  {
+    "repository": "frida-forks/libcxx",
+    "commit": "9301ff05c054596196491a388498c06a71e2a0cd",
+    "path": "libcxx",
+    "url": "https://codeload.github.com/frida-forks/libcxx/tar.gz/9301ff05c054596196491a388498c06a71e2a0cd",
+    "archive": "frida-forks--libcxx--9301ff05c054596196491a388498c06a71e2a0cd.tar.gz",
+    "sha256": "5731e083f6cc608ab2c917111bcbb62948008be3700bf0cb748fc5cd30b85848"
+  },
+  {
+    "repository": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxx",
+    "commit": "102b45d46632b1661c8b60a81f886f8ca3a004b6",
+    "path": "libcxx/libcxx",
+    "url": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxx/+archive/102b45d46632b1661c8b60a81f886f8ca3a004b6.tar.gz",
+    "archive": "chromium--external--github.com--llvm--llvm-project--libcxx--102b45d46632b1661c8b60a81f886f8ca3a004b6.tar.gz",
+    "sha256": "b1ec8972ba856a6548237e14a756553d1b6907429d77eeac2575f44a4de5f1a9",
+    "archive_root": "."
+  },
+  {
+    "repository": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxxabi",
+    "commit": "61b88081ed05ac91bc56ed26871eff7eb3e0e0e9",
+    "path": "libcxx/libcxxabi",
+    "url": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libcxxabi/+archive/61b88081ed05ac91bc56ed26871eff7eb3e0e0e9.tar.gz",
+    "archive": "chromium--external--github.com--llvm--llvm-project--libcxxabi--61b88081ed05ac91bc56ed26871eff7eb3e0e0e9.tar.gz",
+    "sha256": "4e703d33861fde841152288c070cf2efd7f715d8e33efd8f9e645cd6ffd1973d",
+    "archive_root": "."
+  },
+  {
+    "repository": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libc",
+    "commit": "b0b55307c8b70652f38938f052eb7547bbb5c581",
+    "path": "libcxx/llvm-libc",
+    "url": "https://chromium.googlesource.com/external/github.com/llvm/llvm-project/libc/+archive/b0b55307c8b70652f38938f052eb7547bbb5c581.tar.gz",
+    "archive": "chromium--external--github.com--llvm--llvm-project--libc--b0b55307c8b70652f38938f052eb7547bbb5c581.tar.gz",
+    "sha256": "df12f93c67dae6f47e14554f39137063b347069a3affb1cd1bd3a53677478334",
+    "archive_root": "."
+  }
+]

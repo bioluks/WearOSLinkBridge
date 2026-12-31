@@ -1,0 +1,490 @@
+[
+  {
+    "repository": "frida/frida",
+    "commit": "ada423e3cf18b204ff5df3713a6622b4f511023a",
+    "path": ".",
+    "url": "https://codeload.github.com/frida/frida/tar.gz/ada423e3cf18b204ff5df3713a6622b4f511023a",
+    "archive": "frida--frida--ada423e3cf18b204ff5df3713a6622b4f511023a.tar.gz",
+    "sha256": "9512fec67b6c11becebf62b3e8e511f9f6868a09b6e48cf8f1b898379ec5ddaf"
+  },
+  {
+    "repository": "frida/frida-gum",
+    "commit": "0041efde7cab741610a72338f98b39bd396901f4",
+    "path": "subprojects/frida-gum",
+    "url": "https://codeload.github.com/frida/frida-gum/tar.gz/0041efde7cab741610a72338f98b39bd396901f4",
+    "archive": "frida--frida-gum--0041efde7cab741610a72338f98b39bd396901f4.tar.gz",
+    "sha256": "03e4dbb6f130406df8abe6db7e9f6aacceecba52b7fff4c24688c67f7d4e8a5f"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-gum/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-gum/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-gum/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-gum/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/frida-core",
+    "commit": "b9fcda74ace24d3b68a8841510f2f056cdc9f2bb",
+    "path": "subprojects/frida-core",
+    "url": "https://codeload.github.com/frida/frida-core/tar.gz/b9fcda74ace24d3b68a8841510f2f056cdc9f2bb",
+    "archive": "frida--frida-core--b9fcda74ace24d3b68a8841510f2f056cdc9f2bb.tar.gz",
+    "sha256": "9a5533fb9ece899798fd69381a8fd8a65ff5fa43139d12a284f3cd6ec6bd00fa"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-core/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-core/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-core/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-core/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/frida-python",
+    "commit": "fa1532e25b7d7a199f94fa28fbbf1668478a97f0",
+    "path": "subprojects/frida-python",
+    "url": "https://codeload.github.com/frida/frida-python/tar.gz/fa1532e25b7d7a199f94fa28fbbf1668478a97f0",
+    "archive": "frida--frida-python--fa1532e25b7d7a199f94fa28fbbf1668478a97f0.tar.gz",
+    "sha256": "87ed352aa634ad402ba4a417b8bac420285027bbcecfd222eebc1bf59fe549ef"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-python/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-python/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-python/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-python/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/frida-bindgen",
+    "commit": "eace04901ef6300429e8c343095297df042dba0e",
+    "path": "subprojects/frida-python/frida-bindgen",
+    "url": "https://codeload.github.com/frida/frida-bindgen/tar.gz/eace04901ef6300429e8c343095297df042dba0e",
+    "archive": "frida--frida-bindgen--eace04901ef6300429e8c343095297df042dba0e.tar.gz",
+    "sha256": "95cb4f597d0b3fa4fb957e37ad9fa21ce143ec30644754b1c6a5ba3d81f76279"
+  },
+  {
+    "repository": "frida/frida-node",
+    "commit": "1cf513252525b971ccffb30868d7d592388d78e9",
+    "path": "subprojects/frida-node",
+    "url": "https://codeload.github.com/frida/frida-node/tar.gz/1cf513252525b971ccffb30868d7d592388d78e9",
+    "archive": "frida--frida-node--1cf513252525b971ccffb30868d7d592388d78e9.tar.gz",
+    "sha256": "890cd8c95647d12a1186fa4c4e464882ada290a5387ba674c0338a5d3e66fd59"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-node/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-node/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-node/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-node/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/frida-bindgen",
+    "commit": "eace04901ef6300429e8c343095297df042dba0e",
+    "path": "subprojects/frida-node/frida-bindgen",
+    "url": "https://codeload.github.com/frida/frida-bindgen/tar.gz/eace04901ef6300429e8c343095297df042dba0e",
+    "archive": "frida--frida-bindgen--eace04901ef6300429e8c343095297df042dba0e.tar.gz",
+    "sha256": "95cb4f597d0b3fa4fb957e37ad9fa21ce143ec30644754b1c6a5ba3d81f76279"
+  },
+  {
+    "repository": "frida/frida-swift",
+    "commit": "99db8911f745a9d78620583d5270ee940283c2c0",
+    "path": "subprojects/frida-swift",
+    "url": "https://codeload.github.com/frida/frida-swift/tar.gz/99db8911f745a9d78620583d5270ee940283c2c0",
+    "archive": "frida--frida-swift--99db8911f745a9d78620583d5270ee940283c2c0.tar.gz",
+    "sha256": "46889e224b64ff74f049b8915c88718abb86b3d82ad5ccb8009e7269a7965aea"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-swift/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-swift/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-swift/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-swift/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/frida-bindgen",
+    "commit": "eace04901ef6300429e8c343095297df042dba0e",
+    "path": "subprojects/frida-swift/frida-bindgen",
+    "url": "https://codeload.github.com/frida/frida-bindgen/tar.gz/eace04901ef6300429e8c343095297df042dba0e",
+    "archive": "frida--frida-bindgen--eace04901ef6300429e8c343095297df042dba0e.tar.gz",
+    "sha256": "95cb4f597d0b3fa4fb957e37ad9fa21ce143ec30644754b1c6a5ba3d81f76279"
+  },
+  {
+    "repository": "frida/frida-net",
+    "commit": "c9483b330a02f95b16c24669f91ffa9bb629a950",
+    "path": "subprojects/frida-net",
+    "url": "https://codeload.github.com/frida/frida-net/tar.gz/c9483b330a02f95b16c24669f91ffa9bb629a950",
+    "archive": "frida--frida-net--c9483b330a02f95b16c24669f91ffa9bb629a950.tar.gz",
+    "sha256": "eb4f4f6af742a36b88e585aafb01190b5a005dc12fb5eb0495ae262c17c67fc0"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-net/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-net/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-net/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-net/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "gircore/gir.core",
+    "commit": "a70b1f3414bc3a317be14b81dfdfb67216e4e1b1",
+    "path": "subprojects/frida-net/gir.core",
+    "url": "https://codeload.github.com/gircore/gir.core/tar.gz/a70b1f3414bc3a317be14b81dfdfb67216e4e1b1",
+    "archive": "gircore--gir.core--a70b1f3414bc3a317be14b81dfdfb67216e4e1b1.tar.gz",
+    "sha256": "db9462d0ff61bb226888d1576a2fda2bb6bea6b775cbbe7b0935b26341dcf2e1"
+  },
+  {
+    "repository": "Gir-Core/gir-files",
+    "commit": "3482df4422e91d6d3e70a2376ea056ceec830347",
+    "path": "subprojects/frida-net/gir.core/ext/gir-files",
+    "url": "https://codeload.github.com/Gir-Core/gir-files/tar.gz/3482df4422e91d6d3e70a2376ea056ceec830347",
+    "archive": "Gir-Core--gir-files--3482df4422e91d6d3e70a2376ea056ceec830347.tar.gz",
+    "sha256": "ce68ffd4de8b30c8173edd40d29a3426d9034b783ef925cd62ef7e87cfa7f5bf"
+  },
+  {
+    "repository": "frida/frida-qml",
+    "commit": "07e073974e44db73d723914e20d707bdcb899f5e",
+    "path": "subprojects/frida-qml",
+    "url": "https://codeload.github.com/frida/frida-qml/tar.gz/07e073974e44db73d723914e20d707bdcb899f5e",
+    "archive": "frida--frida-qml--07e073974e44db73d723914e20d707bdcb899f5e.tar.gz",
+    "sha256": "ecaadd7468b65330bcfd3ad1dddd4fbdc7663ad862107cef0c6c94736d4b01bc"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-qml/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-qml/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-qml/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-qml/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/frida-tools",
+    "commit": "2d410df7bbb8d31ad78d779312ba7e7f22c5eb58",
+    "path": "subprojects/frida-tools",
+    "url": "https://codeload.github.com/frida/frida-tools/tar.gz/2d410df7bbb8d31ad78d779312ba7e7f22c5eb58",
+    "archive": "frida--frida-tools--2d410df7bbb8d31ad78d779312ba7e7f22c5eb58.tar.gz",
+    "sha256": "a658762e747a27de5f7b961e5d8ed6e901ccc0d112b757a488e56b0050cc0ba4"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/frida-tools/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/frida-tools/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/frida-tools/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/frida-tools/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/frida-go",
+    "commit": "fd52f64f49fbbde2820e02e6e6dd3aafd1ac0ce6",
+    "path": "subprojects/frida-go",
+    "url": "https://codeload.github.com/frida/frida-go/tar.gz/fd52f64f49fbbde2820e02e6e6dd3aafd1ac0ce6",
+    "archive": "frida--frida-go--fd52f64f49fbbde2820e02e6e6dd3aafd1ac0ce6.tar.gz",
+    "sha256": "3be23385e2e6d81b58159b55b424edf494ba9e1c8267f12d896f75d2ad501edb"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/efni",
+    "commit": "d0a03c2b32cc4a96b0294991983bf1fda8c49535",
+    "path": "subprojects/efni",
+    "url": "https://codeload.github.com/frida/efni/tar.gz/d0a03c2b32cc4a96b0294991983bf1fda8c49535",
+    "archive": "frida--efni--d0a03c2b32cc4a96b0294991983bf1fda8c49535.tar.gz",
+    "sha256": "eee8c80bcae26f5556c574c34526a044cfbfe9a111145abe8182608ea88301b1"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/efni/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/efni/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/efni/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/efni/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  },
+  {
+    "repository": "frida/idun",
+    "commit": "c4530b4bf2a6f30dfac0df23eb35bd0608641c9a",
+    "path": "subprojects/idun",
+    "url": "https://codeload.github.com/frida/idun/tar.gz/c4530b4bf2a6f30dfac0df23eb35bd0608641c9a",
+    "archive": "frida--idun--c4530b4bf2a6f30dfac0df23eb35bd0608641c9a.tar.gz",
+    "sha256": "5dc403f1a81c4b521f9ed8c360cadc3a31bbbfbe1590635e1518d19d9efed881"
+  },
+  {
+    "repository": "frida/releng",
+    "commit": "c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "path": "subprojects/idun/releng",
+    "url": "https://codeload.github.com/frida/releng/tar.gz/c710aeeba3a6d4e00864acb354760f9ea2f7d991",
+    "archive": "frida--releng--c710aeeba3a6d4e00864acb354760f9ea2f7d991.tar.gz",
+    "sha256": "6ad01a5c7e1ca7541fcd87bd675e462d6f88a9a9582aa1bf1c387ed10b281b54"
+  },
+  {
+    "repository": "frida-forks/meson",
+    "commit": "145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "path": "subprojects/idun/releng/meson",
+    "url": "https://codeload.github.com/frida-forks/meson/tar.gz/145667c57ed2649ddcc6fbb11b6008e0d451df1d",
+    "archive": "frida-forks--meson--145667c57ed2649ddcc6fbb11b6008e0d451df1d.tar.gz",
+    "sha256": "ea5b1e009a402d58d15ffed3a402260a68138a60fae81c3369265194cf530630"
+  },
+  {
+    "repository": "python-poetry/tomlkit",
+    "commit": "911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "path": "subprojects/idun/releng/tomlkit",
+    "url": "https://codeload.github.com/python-poetry/tomlkit/tar.gz/911cccd630965ff423316e25b4685ecf7df0ec0a",
+    "archive": "python-poetry--tomlkit--911cccd630965ff423316e25b4685ecf7df0ec0a.tar.gz",
+    "sha256": "2f9e579cb4f88c4425554e74451e0cedefe39b3f8e9fc04407f196c62a8eff74"
+  },
+  {
+    "repository": "BurntSushi/toml-test",
+    "commit": "27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "path": "subprojects/idun/releng/tomlkit/tests/toml-test",
+    "url": "https://codeload.github.com/BurntSushi/toml-test/tar.gz/27837d38aa7cc9ff385ed1316a8fef68394395dd",
+    "archive": "BurntSushi--toml-test--27837d38aa7cc9ff385ed1316a8fef68394395dd.tar.gz",
+    "sha256": "b66818209c61319304fd6f23939a924db32d8cb45b484aea82d65a701d38a03e"
+  }
+]
